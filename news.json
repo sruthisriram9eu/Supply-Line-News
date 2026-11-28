@@ -1,5 +1,65 @@
 [
   {
+    "headline": "Hong Kong passes tax concessions for shipping and commodities",
+    "continent": "Asia",
+    "country": "China",
+    "category": "international_relations",
+    "date": "2026-11-28",
+    "summary": "Hong Kong has enacted legislative amendments to introduce a half-rate profits tax concession targeted at physical commodity trading while broadening existing tax incentives for maritime shipping operations. Scheduled for official publication in December 2026, these policy changes aim to strengthen the region's competitiveness as a major hub for international trade, logistics, and supply chain services. The concessions will apply to qualifying corporate profits starting from upcoming assessment years, supporting industry growth and attracting global trading businesses.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/hong-kong-passes-tax-concessions-for-shipping-and-commodity-trading/"
+  },
+  {
+    "headline": "MSC Restructures Far East and Indian Subcontinent Network",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-11-28",
+    "summary": "Mediterranean Shipping Company is adjusting its maritime network operations between the Far East and the Indian Subcontinent. Scheduled for December, the carrier will introduce the new Shaheen service connecting major Chinese ports with Mundra and Karachi. Simultaneously, the suspended Clanga service will be reinstated, and the existing Shikra route will be shortened. These operational shifts involve vessels ranging from 4,000 to 6,000 TEU capacities, reflecting ongoing adjustments to container shipping schedules and regional trade lanes by major ocean carriers.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/msc-to-launch-shaheen-and-restore-clanga-as-it-shortens-shikra/"
+  },
+  {
+    "headline": "CMA CGM restructures Baltic feeder loop and expands EGAL",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-11-28",
+    "summary": "Ocean carrier CMA CGM is restructuring its weekly BALT1 feeder network by removing calls at Klaipėda and Antwerp while maintaining services to Helsinki, Tallinn, Riga, Teesport, Zeebrugge, and Rotterdam. In a separate network adjustment, the shipping company has integrated the port of Antalya in Türkiye into its Egypt Greece Algeria Line, which recently added Annaba. These operational changes reflect ongoing schedule optimization efforts by major container lines across European and Mediterranean trade lanes to improve vessel utilization and port rotation efficiency.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/cma-cgm-streamlines-baltic-feeder-and-adds-antalya-to-egal/"
+  },
+  {
+    "headline": "Wan Hai Drops Hong Kong from Kanto Major Service",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-11-28",
+    "summary": "Wan Hai Lines has eliminated Hong Kong from its Kanto Major Service connecting Japan, Taiwan, and Southeast Asia. This network adjustment follows the previous removal of Shenzhen's Shekou port call from the rotation. The updated schedule maintains a call at Nansha following Kaohsiung and preceding Singapore, reflecting ongoing route optimization efforts by the ocean carrier within the intra-Asia and Southeast Asia trades.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/wan-hai-drops-hong-kong-from-kanto-major-service/"
+  },
+  {
+    "headline": "Shipping Corporation of India tenders for six new containerships",
+    "continent": "Asia",
+    "country": "India",
+    "category": "logistics",
+    "date": "2026-11-28",
+    "summary": "The Shipping Corporation of India has launched new tenders to acquire second-hand vessels and commission six large 18,000 TEU containerships. Four of the newly built ships will be constructed domestically within India. Under the current plans, two of the vessels will be directly operated by the shipping firm, while the remaining four are designated for a planned joint venture entity named Bharat Container Line, involving the state-backed company and external partners.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/shipping-corporation-of-india-seeks-six-18000-teu-containerships/"
+  },
+  {
+    "headline": "MSC Expands Asian Coverage on Zephyr Loop and Launches Gazelle",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-11-28",
+    "summary": "Mediterranean Shipping Company has broadened its Zephyr service loop eastward to encompass China and Vietnam, integrating Ningbo, Nansha, and Cai Mep alongside existing stops at King Abdullah Port and Jeddah. Concurrently, Colombo and Djibouti will be removed from the Zephyr rotation in December and transitioned to a newly established Far East to Djibouti route named the Gazelle service, optimizing maritime connectivity and vessel deployment across these key international trade corridors.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/msc-extends-zephyr-to-china-and-vietnam-plans-gazelle-service/"
+  },
+  {
     "headline": "CU Lines Expands Intra-Asia Service with Thailand-Malaysia Link",
     "continent": "Asia",
     "country": "Multiple",
@@ -38,6 +98,66 @@
     "summary": "Gulftainer container shipping subsidiary GT Lines has partnered with CU Lines on the China–Gulf Express route, marketing the maritime connection under the KCX5 designation. This strategic alliance supports an increase in frequency from a departure every twenty-three days to a regular weekly schedule. The route utilizes large-capacity vessels to handle trade volumes between Asian manufacturing hubs and the Middle East, enhancing supply chain connectivity and liner service reliability for regional freight forwarders and shippers.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/gt-lines-joins-cu-lines-china-gulf-express-as-service-goes-weekly/"
+  },
+  {
+    "headline": "New ConTex Container Ship Index Rises in Week 48",
+    "continent": "Europe",
+    "country": "Germany",
+    "category": "logistics",
+    "date": "2026-11-27",
+    "summary": "The New ConTex container ship time charter assessment index saw a minor increase of five points during the forty-eighth week, reaching a total of 1,697. This adjustment reflects a fractional upward movement of 0.3 percent compared to the previous week and a 1.1 percent rise overall. The index tracks charter rate trends across major vessel classes within the maritime transport sector, offering insights into shifting conditions within global ocean freight markets and carrier capacity demand.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/vhbs-new-contex-container-ship-time-charter-assessment-index-week-48-3/"
+  },
+  {
+    "headline": "IMO negotiators race to finalize global maritime climate framework",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "category": "sustainability",
+    "date": "2026-11-27",
+    "summary": "Representatives from more than 120 national governments are engaged in intensive negotiations at the International Maritime Organization in London to finalize the Net-Zero Framework. This proposed agreement aims to establish the shipping industry's first mandatory global carbon pricing mechanism. Following a week of technical discussions, delegates are working urgently to bridge policy gaps and reach a consensus ahead of the upcoming decisive ministerial meetings.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/frantic-back-room-haggling-as-climate-deal-for-global-shipping-goes-down-to-the-wire/"
+  },
+  {
+    "headline": "Drewry World Container Index Drops Three Percent",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-11-27",
+    "summary": "The Drewry World Container Index recorded a three percent decline over the past week, according to the latest market assessment. This widely utilized benchmark serves as a primary reference for global procurement teams and logistics operators navigating index-linked ocean freight contracts across major international trade lanes. The weekly tracking provides critical visibility into fluctuating container shipping costs and helps stakeholders assess current pricing trends within the maritime transport sector.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/drewry-world-container-index-down-3-last-week-9/"
+  },
+  {
+    "headline": "Russian attacks on grain ships threaten Ukraine maritime corridor",
+    "continent": "Europe",
+    "country": "Ukraine",
+    "category": "international_relations",
+    "date": "2026-11-27",
+    "summary": "Russian military strikes targeted two foreign civilian vessels loaded with over 100,000 metric tons of grain near the Black Sea port of Odesa. The bulk carriers had departed from Pivdennyi and were navigating Ukraine's established maritime export corridor. These assaults threaten the ongoing recovery of agricultural shipping routes from the region, creating fresh uncertainty for international grain supply chains and maritime logistics operating within the Black Sea basin.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/russia-attacks-grain-ships-near-odesa-clouding-ukraine-corridor-recovery/"
+  },
+  {
+    "headline": "IMO prepares to review energy efficiency and CII frameworks at MEPC 85",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-11-27",
+    "summary": "Preparations are underway for the upcoming International Maritime Organization discussions at MEPC 85, scheduled for late 2026. The meetings will focus on evaluating and refining key operational measures within the broader energy efficiency framework, including the ongoing review of the Carbon Intensity Indicator and related components of ship management plans. As these sustainability regulations enter their fourth year of implementation, stakeholders are looking at potential adjustments to enhance their effectiveness in reducing maritime emissions.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/countdown-setting-the-stage-for-the-imo-energy-efficiency-framework-discussions-at-mepc-85/"
+  },
+  {
+    "headline": "Strait of Hormuz Disruptions Cut Gulf Oil Supply",
+    "continent": "Middle East",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-11-27",
+    "summary": "Ongoing disruptions affecting maritime trade routes through the Strait of Hormuz have resulted in a significant loss of 2.8 billion barrels of oil supply originating from the Persian Gulf. This maritime bottleneck forces commercial vessels and tankers to alter traditional routes, impacting global energy logistics, transit timelines, and international shipping strategies. Industry analysts continue to monitor the cascading effects of these geopolitical and geographic choke points on worldwide petroleum distribution networks.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/gibson-tanker-report-long-haul-by-default/"
   },
   {
     "headline": "ZIM Resumes Levant Black Sea Express Service",
@@ -1550,6 +1670,26 @@
     "sourceUrl": "https://container-news.com/eu-targets-shadow-fleet-and-russian-insured-tankers-in-new-sanctions-package/"
   },
   {
+    "headline": "Driver-Created Trucking Directory Reaches 12,000 Listings",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-11-24",
+    "summary": "A complimentary digital directory developed by an experienced commercial driver has expanded to encompass over 12,000 entries. The platform provides crucial operational resources for the freight sector, featuring locations for secure vehicle parking, specialized tire maintenance, and heavy towing services. This growth highlights the increasing reliance on peer-developed tools to support fleet operations and address critical infrastructure gaps along freight corridors, ultimately improving roadside assistance availability for commercial transport professionals.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/trucker-built-directory-tops-12000-listings-as-roadside-repair-network-expands"
+  },
+  {
+    "headline": "Air cargo rates surge 30 percent in 2026 amid capacity pressures",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-11-24",
+    "summary": "Air cargo markets experienced a significant rate increase of roughly thirty percent throughout 2026, defying expectations for lower pricing. Industry stakeholders faced unexpected demand surges, tight capacity constraints, and shifting carrier and forwarder earnings. Analysts are evaluating remaining system slack and ongoing operational risks to forecast market trajectories and capacity availability heading into 2027.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/why-air-cargo-rates-rose-in-2026-and-what-comes-next"
+  },
+  {
     "headline": "Uber Freight withdraws participation from Gartner Magic Quadrant",
     "continent": "North America",
     "country": "United States",
@@ -2530,26 +2670,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/asia-us-container-rates-lower-tanker-rates-ex-usg-higher-possible-strike-at-la-lb-ports-this-weekend/"
   },
   {
-    "headline": "Capesize Dry Bulk Market Experiences Mixed, Softer Week",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-22",
-    "summary": "The dry bulk shipping market faced a downward trend for Capesize vessels over the week, driven by initial weakness in the Pacific region. Despite a temporary midweek recovery that helped stabilize sentiment, the Baltic Capesize Index fluctuated and ultimately closed lower than its Monday opening level. Market conditions remained generally softer as fluctuating rates weighed on overall performance.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/dry-bulk-market-capesizes-trending-lower/"
-  },
-  {
-    "headline": "IEA Highlights Extreme Weather Vulnerabilities in Energy Shipping",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-22",
-    "summary": "The International Energy Agency reports that global energy transport relies heavily on maritime routes, with a significant portion of crude oil, petroleum products, and natural gas moving by water. However, these vital maritime supply chains face growing disruptions from extreme weather events and natural hazards. Such environmental factors threaten the steady flow of international energy commodities from producers to consumers, highlighting vulnerabilities in the global energy distribution network.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/iea-extreme-weather-risks-to-international-oil-and-natural-gas-shipping/"
-  },
-  {
     "headline": "Middle East Clean Tanker Rates Show Mixed Regional Trends",
     "continent": "Asia",
     "country": "Multiple",
@@ -2690,26 +2810,6 @@
     "sourceUrl": "https://container-news.com/port-of-los-angeles-releases-environmental-impact-report/"
   },
   {
-    "headline": "MSC Updates Ecuador-NWC-USA Service Port Rotation",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-21",
-    "summary": "MSC has announced updates to its Ecuador-Northwest Continent-USA shipping service, reinstating calls at St. Petersburg, Rotterdam, and Jacksonville. These three ports were previously cut from the route in July of the current year. Under the revised schedule, Jacksonville will be integrated into the westbound transatlantic portion of the voyage, while Klaipeda has been removed entirely from the port rotation. This adjustment alters the connectivity between South American production points, European hubs, and United States ports.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/msc-reinstates-three-calls-on-ecuador-nwc-usa-service/"
-  },
-  {
-    "headline": "Lloyd's Register Clears Nuclear Ship Rules",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-21",
-    "summary": "New classification standards have been established to govern the integration of nuclear power systems into commercial vessels and offshore assets. Developed by Lloyd's Register, this framework provides essential evaluation guidelines for adopting nuclear energy across various ship types, representing a notable development for maritime logistics and propulsion technology in the shipping sector.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/lloyds-register-approves-new-classification-rules-for-nuclear-powered-ships/"
-  },
-  {
     "headline": "Maersk Postpones Australia-New Zealand Shipping Policy",
     "continent": "Oceania",
     "country": "Australia",
@@ -2848,16 +2948,6 @@
     "summary": "Rail freight operations across Italy are scheduled to halt entirely for 23 hours due to a nationwide labor strike. The stoppage will begin in the evening and last nearly a full day, causing significant disruptions to domestic and cross-border rail logistics networks, freight transit schedules, and supply chain movements throughout the country until normal operations resume the following evening.",
     "sourceName": "RailFreight.com",
     "sourceUrl": "https://www.railfreight.com/railfreight/2026/11/20/italian-rail-freight-halts-for-23-hours-due-to-strikes/"
-  },
-  {
-    "headline": "Mexico Introduces Digital Trucking Compliance Rules",
-    "continent": "North America",
-    "country": "Mexico",
-    "category": "logistics",
-    "date": "2026-11-20",
-    "summary": "Mexico has launched new regulatory requirements for trucking operators pursuing voluntary certification. The initiative is designed to enhance highway safety standards and ensure stricter operational compliance across the domestic freight sector. Transport companies must now adhere to updated digital protocols to achieve and maintain their certified status under the program, reflecting ongoing efforts to modernize logistics oversight and improve transport security throughout the country's extensive highway network.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/mexico-tightens-trucking-oversight-with-new-digital-compliance-rules"
   },
   {
     "headline": "Geodis Secures WHO GDP Certification for APAC Healthcare",
@@ -3858,55 +3948,5 @@
     "summary": "Liquefied natural gas bunker prices at ARA Rotterdam decreased week-on-week to $1,630 per metric ton. This reduction was primarily driven by falling Title Transfer Facility prices early in the period. Market sentiment shifted as optimism surrounding potential progress in diplomatic talks involving the United States and Iran helped alleviate longstanding concerns regarding stability and energy supplies in the Middle East region, according to reporting from the Japan Organization for Metals and Energy Security.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/lng-bunker-snapshot-singapore-price-drops-as-jkm-moves-to-january/"
-  },
-  {
-    "headline": "France Approves Major Rail Network Modernization Investment",
-    "continent": "Europe",
-    "country": "France",
-    "category": "logistics",
-    "date": "2026-11-16",
-    "summary": "The French government has greenlit a significant financial program aimed at upgrading and modernizing the national railway infrastructure. The initiative includes a substantial increase in annual spending dedicated to the regeneration of rail assets, signaling a strategic effort to enhance the reliability and capacity of the country's freight and passenger transportation corridors.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/policy/2026/11/16/france-signs-off-unprecedented-investment-programme-for-rail-network/"
-  },
-  {
-    "headline": "Georgia tenders €183m rail link for Anaklia port",
-    "continent": "Europe",
-    "country": "Georgia",
-    "category": "logistics",
-    "date": "2026-11-16",
-    "summary": "Georgian Railway has issued an international tender to construct a new 17.7-kilometre electrified rail connection linked to the Anaklia deep-sea port. The infrastructure project, valued at approximately €183 million, aims to improve freight connectivity and support maritime logistics development in the region.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/11/16/georgia-tenders-e183m-rail-link-to-anaklia-deep-sea-port/"
-  },
-  {
-    "headline": "Dutch Rail Freight Operator RRF Seeks Restructuring",
-    "continent": "Europe",
-    "country": "Netherlands",
-    "category": "logistics",
-    "date": "2026-11-16",
-    "summary": "Rotterdam Rail Feeding, a rail freight operator based in the Netherlands, has received a suspension of payments as it attempts to restructure its operations and prevent bankruptcy. The company has faced severe financial pressure resulting from increasing operating expenses, compressed profit margins, and other unspecified market challenges. This financial restructuring effort highlights the ongoing economic difficulties impacting European rail logistics and freight transport providers as they navigate rising cost structures within the intermodal supply chain network.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/11/16/rotterdamse-spoorvervoerder-rrf-wil-reorganiseren-om-faillissement-te-voorkomen/"
-  },
-  {
-    "headline": "UK rail watchdog investigates freight train derailment at Barking",
-    "continent": "Europe",
-    "country": "United Kingdom",
-    "category": "logistics",
-    "date": "2026-11-16",
-    "summary": "The British Rail Accident Investigation Branch has released additional findings regarding an intermodal freight train derailment operated by GB Railfreight in Barking. Investigators revealed that a derailed wagon continued traveling along the tracks for over a kilometer before coming to a stop. The incident highlights ongoing concerns regarding rail infrastructure safety and the operational integrity of freight networks, prompting closer scrutiny from regulatory authorities to prevent similar disruptions to freight logistics and rail transport operations.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/11/16/raib-reveals-barking-freight-trains-derailed-wagon-travelled-for-1-1km/"
-  },
-  {
-    "headline": "Turkish Cargo launches Istanbul-Yerevan freighter route",
-    "continent": "Asia",
-    "country": "Armenia",
-    "category": "logistics",
-    "date": "2026-11-16",
-    "summary": "Turkish Cargo has expanded its operational network by initiating scheduled freighter flights between Istanbul and Yerevan. The new air cargo connection establishes a direct trade lane linking Turkey and Armenia, enhancing regional logistics capabilities. The inaugural round-trip flight successfully completed operations, marking a notable development in cross-border freight transport for the carrier.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/airlines/2026/11/turkish-cargo-adds-yerevan-to-network/"
   }
 ]
