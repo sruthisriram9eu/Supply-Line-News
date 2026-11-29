@@ -1,5 +1,65 @@
 [
   {
+    "headline": "HHLA concludes stock exchange delisting following shareholder buyout",
+    "continent": "Europe",
+    "country": "Germany",
+    "category": "strategy",
+    "date": "2026-11-29",
+    "summary": "Hamburger Hafen und Logistik AG has officially terminated its public stock exchange listing after the completion of a minority shareholder squeeze-out. The formal entry into the commercial register transferred all remaining minority shares to the majority shareholder, Port of Hamburg Beteiligungsgesellschaft SE. Consequently, public trading of the company's shares has been permanently halted.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/hhla-ends-stock-exchange-listing-after-minority-shareholder-squeeze-out/"
+  },
+  {
+    "headline": "ONE reduces inland fuel charges for Thailand carrier haulage",
+    "continent": "Asia",
+    "country": "Thailand",
+    "category": "logistics",
+    "date": "2026-11-29",
+    "summary": "Ocean Network Express has announced a significant reduction in its Inland Fuel Charge for carrier haulage operations in Thailand, effective early December 2026. The rate adjustments apply to both import and export shipments across non-FMC, FMC-regulated, and Canadian trade lanes. According to the announcement, the associated fees will decrease by approximately 22 percent across all specified container categories, impacting inland logistics movements within the region.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/one-cuts-inland-fuel-charges-in-thailand-again/"
+  },
+  {
+    "headline": "Ocean Alliance reroutes FAL1 service through Suez Canal",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-11-29",
+    "summary": "The Ocean Alliance is shifting the westbound leg of its Far East to North Europe FAL1 service back through the Suez Canal, matching its eastbound transits that resumed previously. This operational adjustment brings both directions of the route back through the crucial Middle Eastern waterway, altering transit times and shipping patterns between Asia and Europe after a period of diversions around alternative paths.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/ocean-alliance-set-to-route-fal1-via-suez-in-both-directions/"
+  },
+  {
+    "headline": "Tokyo’s Ohi Container Terminals Secure Carbon Neutral Status",
+    "continent": "Asia",
+    "country": "Japan",
+    "category": "sustainability",
+    "date": "2026-11-29",
+    "summary": "Terminals No. 1 and No. 2 at the Ohi Container Wharf in Tokyo have achieved Japan's Carbon Neutral Port certification, marking a first for both the port and the lessee's corporate group. Operated by a subsidiary and leased by a major shipping enterprise, these facilities reached the milestone through emission-reduction initiatives. The certification highlights ongoing efforts within the maritime logistics sector to advance environmental sustainability goals across port operations and terminal infrastructure.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/ohi-container-terminals-earn-tokyos-first-carbon-neutral-port-certification/"
+  },
+  {
+    "headline": "ESL Introduces New India-Red Sea Maritime Service",
+    "continent": "Asia",
+    "country": "India",
+    "category": "logistics",
+    "date": "2026-11-28",
+    "summary": "Carrier ESL is expanding its maritime network with the introduction of the India Red Sea Connector 2 service, set to begin operations in late December 2026. The new route will establish direct connections from the Indian ports of Mundra and Nhava Sheva to Jeddah in Saudi Arabia and Aqaba in Jordan. Additionally, the Nhava Sheva port will function as a transshipment hub, facilitating cargo movement toward the Red Sea region originating from East Asia, Southeast Asia, and East Africa, thereby enhancing trade connectivity across these key international corridors.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/esl-launches-irc2-service-linking-india-with-jeddah-and-aqaba/"
+  },
+  {
+    "headline": "CSSC Hong Kong Shipping to acquire two containerships",
+    "continent": "Asia",
+    "country": "Hong Kong",
+    "category": "logistics",
+    "date": "2026-11-28",
+    "summary": "CSSC Hong Kong Shipping, via its CA Shipping subsidiary, has agreed to assume shipbuilding contracts for two 5,300 TEU containerships. The vessels are valued at $61.4 million each, totaling $122.8 million. The transaction involves taking over the rights and obligations from the original buyer, expanding the company's maritime asset portfolio and vessel capacity for international container freight operations.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/cssc-hong-kong-shipping-to-acquire-two-5300-teu-containerships/"
+  },
+  {
     "headline": "Hong Kong passes tax concessions for shipping and commodities",
     "continent": "Asia",
     "country": "China",
@@ -98,6 +158,36 @@
     "summary": "Gulftainer container shipping subsidiary GT Lines has partnered with CU Lines on the China–Gulf Express route, marketing the maritime connection under the KCX5 designation. This strategic alliance supports an increase in frequency from a departure every twenty-three days to a regular weekly schedule. The route utilizes large-capacity vessels to handle trade volumes between Asian manufacturing hubs and the Middle East, enhancing supply chain connectivity and liner service reliability for regional freight forwarders and shippers.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/gt-lines-joins-cu-lines-china-gulf-express-as-service-goes-weekly/"
+  },
+  {
+    "headline": "NGOs Urge IMO to Maintain Maritime Climate Goals",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-11-27",
+    "summary": "Ahead of the upcoming International Maritime Organization committee meetings, environmental groups are pressing member states to uphold their previously established greenhouse gas reduction targets. The coalitions are urging governments to resist any dilution of maritime climate commitments, emphasizing the importance of adhering to the 2023 strategy for cutting shipping emissions while ensuring a fair transition across the global shipping sector.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/with-uncertainty-shrouding-un-shipping-climate-talks-ngos-call-on-governments-to-avoid-backsliding-on-ambition/"
+  },
+  {
+    "headline": "India invests $8B in maritime sector to boost domestic shipbuilding",
+    "continent": "Asia",
+    "country": "India",
+    "category": "manufacturing",
+    "date": "2026-11-27",
+    "summary": "India has launched an ambitious maritime package valued at approximately $8 billion alongside a pipeline order exceeding 150 vessels worth $1.7 billion. The strategic initiative aims to elevate the nation into the top five global shipbuilding countries by the year 2047. However, this heavy domestic push encounters significant operational and structural hurdles as the country attempts to scale its maritime manufacturing capacity and compete on the international stage.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/indias-shipbuilding-push-faces-a-reality-check/"
+  },
+  {
+    "headline": "Singapore Fuel Oil Inventories Increase in November",
+    "continent": "Asia",
+    "country": "Singapore",
+    "category": "storage_distribution",
+    "date": "2026-11-27",
+    "summary": "Data from Enterprise Singapore indicates that residual fuel oil inventories in Singapore rose by approximately nine percent in November compared to the previous month, reaching 20.14 million barrels. Conversely, middle distillate stocks experienced a decline of 520,000 barrels during the same period. These inventory shifts highlight ongoing fluctuations in regional fuel availability and storage levels within a critical Asian bunkering and trading hub, impacting maritime logistics and bunker fuel supply dynamics.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/singapore-fuel-oil-inventories-rise-9-this-month/"
   },
   {
     "headline": "New ConTex Container Ship Index Rises in Week 48",
@@ -1670,6 +1760,16 @@
     "sourceUrl": "https://container-news.com/eu-targets-shadow-fleet-and-russian-insured-tankers-in-new-sanctions-package/"
   },
   {
+    "headline": "Port of Oakland Launches Tesla Semi Charging Hub",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-11-24",
+    "summary": "The Port of Oakland has established a new charging facility to support a fleet of 300 Tesla Semi electric trucks. This infrastructure development is designed to facilitate zero-emission freight transport, extending sustainable trucking routes throughout Northern California and stretching into Nevada. The initiative marks a significant step forward in regional logistics decarbonization, providing the necessary power capacity for heavy-duty electric commercial vehicles operating along vital trade and distribution corridors.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/port-of-oakland-buying-300-tesla-semi-trucks-for-zero-emission-freight-corridor"
+  },
+  {
     "headline": "Driver-Created Trucking Directory Reaches 12,000 Listings",
     "continent": "North America",
     "country": "United States",
@@ -2230,6 +2330,16 @@
     "sourceUrl": "https://container-news.com/why-alternative-corridors-add-flexibility-but-not-resilience/"
   },
   {
+    "headline": "FedEx-led consortium completes $9.2B acquisition of InPost",
+    "continent": "Europe",
+    "country": "Poland",
+    "category": "logistics",
+    "date": "2026-11-23",
+    "summary": "A consortium spearheaded by FedEx has successfully finalized a major $9.2 billion acquisition of InPost, a prominent European parcel delivery and courier company. This strategic transaction significantly expands the buyer's operational footprint and delivery capabilities within the European logistics market, integrating InPost's extensive parcel network into broader regional distribution operations.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/fedex-led-consortium-finalizes-9-2b-deal-for-polish-delivery-company"
+  },
+  {
     "headline": "Dualog launches maritime AI service to secure seafarer data",
     "continent": "Europe",
     "country": "Norway",
@@ -2610,16 +2720,6 @@
     "sourceUrl": "https://container-news.com/one-to-launch-new-korea-china-jakarta-service/"
   },
   {
-    "headline": "Maersk announces blank sailing on Asia-Latin America route",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-23",
-    "summary": "Container shipping line Maersk has scheduled a blank sailing on its ASAS service, which links Far East Asia with the East Coast of South America. The carrier stated that the capacity reduction is a response to cargo seasonality and shifting demand patterns. The disruption impacts westbound voyage 652W, originating in Shanghai in December 2026, alongside the corresponding eastbound voyage, as part of ongoing network adjustments to manage fluctuating trade volumes.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/maersk-announces-asas-blank-sailing/"
-  },
-  {
     "headline": "Semaf cancels Renfe driver strike following Spanish ministry agreement",
     "continent": "Europe",
     "country": "Spain",
@@ -2648,16 +2748,6 @@
     "summary": "Maersk has updated its intermodal fuel fee structures for full-container-load landside transportation across the United Kingdom and Ireland for December 2026. The adjusted fees apply to domestic logistics operations. In the United Kingdom, the surcharge for cargo moved by either truck or rail is set at 11.6 percent. Meanwhile, logistics transport conducted via truck within Ireland will incur a fuel fee of 8.1 percent. These adjustments impact shippers utilizing combined transport modes within the two regions.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/maersk-raises-uk-and-ireland-intermodal-fuel-fees/"
-  },
-  {
-    "headline": "Weakening Refining Margins Pressure Global Tanker Freight Rates",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-22",
-    "summary": "Cracks are beginning to emerge in the tanker freight market as declining refining margins make elevated shipping costs increasingly difficult to absorb. According to recent industry reports, refining margins have dropped significantly this month, with Asian gasoline margins hovering near three-year lows and approaching negative territory. This compression in profitability is squeezing the room available for charterers to pay current freight rates, signaling potential shifts in maritime transport demand and pricing dynamics across the energy supply chain.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/tanker-market-lower-refining-margins-leaving-less-room-to-pay-for-freight/"
   },
   {
     "headline": "Asia-US container rates drop amid LA/LB strike threat",
@@ -2898,16 +2988,6 @@
     "summary": "Icelandic shipping and logistics provider Eimskip has placed an order for a new Konecranes Gottwald ESP.8 Mobile Harbor Crane destined for the port of Reyðarfjörður. Booked during the final quarter of the year, the equipment delivery is planned for the third quarter of the following year. The infrastructure addition is designed to enhance cargo handling capabilities at the facility, supporting the processing of containerized shipments as well as general and project cargo operations.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/eimskip-orders-new-konecranes-mobile-harbor-crane-for-icelandic-port/"
-  },
-  {
-    "headline": "Union Pacific and Norfolk Southern merger faces scrutiny",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-11-20",
-    "summary": "Union Pacific and Norfolk Southern are actively defending their proposed coast-to-coast railroad merger amidst ongoing regulatory review. The consolidation effort has received backing from labor unions, yet it continues to draw significant apprehension from shippers regarding potential impacts on service quality, competition, and operational efficiency across the rail network. Federal regulators are currently weighing these competing interests as the review process moves forward.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-draws-labor-support-shipper-concerns"
   },
   {
     "headline": "West London Orbital proposal threatens freight rail capacity",
@@ -3888,65 +3968,5 @@
     "summary": "Ship recycling operations in Bangladesh are experiencing financial strain as local currency acquisition costs for vessels increase while market prices for recovered steel decline. According to industry reports, local steel plate values dropped by six dollars per tonne and scrap prices fell by eight dollars per tonne within a single week, squeezing profitability for shipbreakers dependent on these raw material sales.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/bangladesh-ship-recyclers-face-rising-costs-as-steel-prices-fall/"
-  },
-  {
-    "headline": "Nigerian port terminals operated on expired concession licenses",
-    "continent": "Africa",
-    "country": "Nigeria",
-    "category": "logistics",
-    "date": "2026-11-17",
-    "summary": "Terminal operators in Nigeria have continued managing port facilities for more than ten years past the official expiration of their concession licenses. Delays in the renewal process and a failure to publish required performance audits, despite regulatory mandates, have raised concerns among industry stakeholders. This prolonged regulatory uncertainty threatens to cause significant revenue losses for the country, undermine investor confidence, and exacerbate existing infrastructure challenges within the national maritime supply chain.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/chaos-at-nigerian-ports-as-firms-operate-terminals-with-decade-old-expired-licences/"
-  },
-  {
-    "headline": "China's October iron ore imports decline MoM and YoY",
-    "continent": "Asia",
-    "country": "China",
-    "category": "procurement",
-    "date": "2026-11-17",
-    "summary": "Official trade data reveals that China's inbound shipments of iron ore and concentrates dropped in October compared to both the previous month and the same period last year. Despite the monthly contraction, cumulative import volumes for the first ten months of the year still registered a modest year-over-year increase. Analysts project that import activity is likely to rebound as overseas arrivals recover in November.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/chinas-iron-ore-oct-imports-down-3-79-mom-turn-lower-yoy-nov-arrivals-recover-imports-may-rebound/"
-  },
-  {
-    "headline": "Russian crude exports drop 36.6% in October amid shifting trade flows",
-    "continent": "Europe",
-    "country": "Russia",
-    "category": "international_relations",
-    "date": "2026-11-17",
-    "summary": "Russian crude exports declined significantly in October, falling to 2.794 million barrels per day. This sharp month-over-month decrease was primarily driven by a dramatic drop in shipments to India, despite increased purchasing from China and some relief from United States sanctions. Overall export volumes also saw a substantial year-over-year decline compared to the same period in the previous year, highlighting ongoing disruptions and shifts in global energy supply chains and international trade routes.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/russian-october-crude-exports-fall-36-6-on-month-despite-us-sanctions-waiver/"
-  },
-  {
-    "headline": "Iron Ore Hits Four-Year Low on Weak Demand",
-    "continent": "Asia",
-    "country": "China",
-    "category": "procurement",
-    "date": "2026-11-17",
-    "summary": "Iron ore futures dropped toward CNY 640 per ton, hovering near four-year lows due to a deteriorating demand outlook and rising global supplies. The key steelmaking ingredient faced persistent downward pressure from declining domestic steel consumption and production. Additionally, narrowing profit margins among steel mills in China weighed heavily on market sentiment, reflecting broader industrial headwinds and subdued manufacturing activity in the region.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/iron-ore-languishes-at-four-year-low/"
-  },
-  {
-    "headline": "ICS warns geopolitical tensions threaten maritime trade and navigation",
-    "continent": "Asia",
-    "country": "China",
-    "category": "international_relations",
-    "date": "2026-11-16",
-    "summary": "The International Chamber of Shipping has highlighted growing concerns over how rising geopolitical tensions and global fragmentation present severe risks to international trade networks and freedom of navigation. Speaking at an industry summit in Hong Kong, leadership urged for a reinforced global commitment to maintaining a secure, rules-based maritime system to safeguard the continuity of worldwide supply chains against escalating disruptions.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/ics-chair-warns-rising-geopolitical-risks-threaten-global-trade-and-freedom-of-navigation-at-hong-kong-global-maritime-trade-summit/"
-  },
-  {
-    "headline": "LNG bunker prices decline in ARA Rotterdam amid easing tension",
-    "continent": "Europe",
-    "country": "Netherlands",
-    "category": "logistics",
-    "date": "2026-11-16",
-    "summary": "Liquefied natural gas bunker prices at ARA Rotterdam decreased week-on-week to $1,630 per metric ton. This reduction was primarily driven by falling Title Transfer Facility prices early in the period. Market sentiment shifted as optimism surrounding potential progress in diplomatic talks involving the United States and Iran helped alleviate longstanding concerns regarding stability and energy supplies in the Middle East region, according to reporting from the Japan Organization for Metals and Energy Security.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/lng-bunker-snapshot-singapore-price-drops-as-jkm-moves-to-january/"
   }
 ]
