@@ -1,5 +1,135 @@
 [
   {
+    "headline": "Hengli invests billions in Chinese shipbuilding expansion",
+    "continent": "Asia",
+    "country": "China",
+    "category": "manufacturing",
+    "date": "2026-11-29",
+    "summary": "Hengli Heavy Industries plans a massive capacity expansion in Dalian with a substantial capital investment to build a new manufacturing complex. The parent company announced that the board approved the multi-billion dollar project, with construction slated to begin in December and reach completion over a two-year timeline. This development highlights ongoing efforts within the region to scale up heavy industrial production capabilities and expand commercial maritime manufacturing infrastructure to meet future demand.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/hengli-pours-billions-more-into-chinese-shipbuilding-capacity/"
+  },
+  {
+    "headline": "MSC Implements Peak Season Surcharge on European Short-Sea Routes",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-11-29",
+    "summary": "Mediterranean Shipping Company is set to introduce a peak season surcharge covering short-sea shipments connecting Scandinavia, the Baltic region, the North West Continent, the United Kingdom, northern Spain, Málaga, and Portugal. The additional fee applies to all bills of lading issued from December 7, 2026, onwards and will stay active until further notice. This move affects regional maritime freight operations and logistics costs across major European shipping corridors.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/msc-to-apply-peak-season-surcharge-on-european-short-sea-trades/"
+  },
+  {
+    "headline": "Nirint Shipping starts direct Spain-Cuba container route",
+    "continent": "Europe",
+    "country": "Spain",
+    "category": "logistics",
+    "date": "2026-11-29",
+    "summary": "Nirint Shipping is introducing a monthly container shipping route connecting Sagunto in Spain directly to the port of Mariel in Cuba. Operations are set to begin with the inaugural vessel departure scheduled for the final week of November 2026. This new maritime link aims to facilitate trade between the Mediterranean and the Caribbean by providing regular, direct freight transportation capabilities for regional exporters and importers.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/nirint-shipping-launches-direct-sagunto-mariel-service/"
+  },
+  {
+    "headline": "Maersk maintains Mexico inland fuel surcharge",
+    "continent": "North America",
+    "country": "Mexico",
+    "category": "logistics",
+    "date": "2026-11-29",
+    "summary": "Container shipping line Maersk has announced it will keep its temporary 2% fuel surcharge on inland haulage services in Mexico unchanged. The continuation of the fee is driven by elevated fuel expenses resulting from geopolitical disruptions in the Middle East. The updated rate schedule will take effect for non-FMC shipments in December 2026 and for FMC-regulated shipments starting January 2027. The carrier stated that it will continue monitoring fuel price trends and regularly review the surcharge level.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersk-keeps-mexico-inland-fuel-surcharge-unchanged/"
+  },
+  {
+    "headline": "UNCTAD Forecasts Stalling Global Seaborne Trade in 2026",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-11-29",
+    "summary": "Global seaborne trade is projected to stall by 2026, despite anticipated growth in containerised trade. According to UN Trade and Development data, container trade growth is expected to slow down compared to previous periods while still outpacing the broader maritime sector. Total seaborne trade reached 12.3 billion tonnes following modest gains. This trend highlights shifting dynamics in international shipping, ocean freight volumes, and maritime logistics as the industry adapts to changing global economic conditions and moderating demand across major trade corridors.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/unctad-sees-maritime-trade-stalling-as-container-volumes-grow/"
+  },
+  {
+    "headline": "CMA CGM reinstates Karachi on EPIC shipping route",
+    "continent": "Asia",
+    "country": "Pakistan",
+    "category": "logistics",
+    "date": "2026-11-29",
+    "summary": "Ocean carrier CMA CGM is updating its EPIC service route by bringing back direct calls to Karachi starting in December. This adjustment replaces the Colombo port stop that was initially added to the rotation in May 2025. The revised journey schedule begins with the arrival of the CMA CGM Centaurus in Karachi. The change alters maritime logistics pathways between South Asia and Europe, impacting transit times and port connectivity for regional shippers.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/cma-cgm-restores-karachi-call-on-epic-service/"
+  },
+  {
+    "headline": "CMA CGM Announces New FAK Rates from South Asia to Europe",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-11-29",
+    "summary": "Container shipping line CMA CGM has announced a scheduled revision to its Freight All Kinds rates covering dry cargo shipments originating from India, Pakistan, and Sri Lanka. The updated pricing structure applies to destinations across Northern Europe, the Mediterranean, and North Africa. The new rates are set to take effect starting mid-December, with identical pricing applied across standard 20-foot and 40-foot dry containers depending on the specific origin and destination corridors.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/cma-cgm-sets-new-fak-rates-from-south-asia-to-europe-and-north-africa/"
+  },
+  {
+    "headline": "DP World and H.Essers win logistics award for rail freight",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-11-29",
+    "summary": "DP World's Multimodal Solutions and Belgian logistics provider H.Essers have been honored with the 2026 Trailblazing Logistics Service Provider Award by the Flanders Institute for Logistics. The accolade recognizes their collaborative rail freight corridor connecting Zeebrugge in Belgium with La Llagosta near Barcelona in Spain. The successful route demonstrates the effectiveness of combining cargo volumes to establish viable and sustainable commercial rail solutions across European transport networks.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/dp-world-win-logistics-service-provider-award-for-rail-freight-service/"
+  },
+  {
+    "headline": "Messina Line integrates Sohar port stop into Jolly Line service",
+    "continent": "Middle East",
+    "country": "Oman",
+    "category": "logistics",
+    "date": "2026-11-29",
+    "summary": "Carrier Messina Line has updated its northbound Jolly Line maritime route to include a scheduled stop at Sohar, Oman. Situated between the Nhava Sheva and Jeddah port calls, this routing change enhances connectivity on the return journey transporting cargo from India through to the Mediterranean region.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/messina-line-adds-sohar-call-to-jolly-line-service/"
+  },
+  {
+    "headline": "US military strikes vessel in Gulf of Oman over Iran blockade",
+    "continent": "Middle East",
+    "country": "Iran",
+    "category": "international_relations",
+    "date": "2026-11-29",
+    "summary": "United States Central Command forces targeted a Palau-flagged cargo ship in the Gulf of Oman using precision munitions. The military action was taken because the vessel allegedly breached ongoing trade restrictions and naval blockades enforced against Iranian ports. This escalation in Middle Eastern waters highlights growing geopolitical tensions impacting maritime trade routes, international shipping security, and global logistics operations in the region.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/us-disables-ship-in-gulf-of-oman-under-iran-blockade/"
+  },
+  {
+    "headline": "Port of Bilbao Highlights Atlantic Europe Gateway in Colombia",
+    "continent": "Europe",
+    "country": "Spain",
+    "category": "logistics",
+    "date": "2026-11-29",
+    "summary": "Representatives from the Bilbao Port Authority and its multimodal logistics cluster participated in the FITAC International Congress in Colombia to promote the port as a primary maritime gateway connecting South America with Atlantic Europe. The delegation engaged with logistics and international trade officials to strengthen bilateral trade routes and enhance multimodal supply chain connectivity between the two regions.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/the-port-of-bilbao-presents-itself-in-colombia-as-the-gateway-between-south-america-and-atlantic-europe/"
+  },
+  {
+    "headline": "Port of Barcelona tenders shore power system for berthed ships",
+    "continent": "Europe",
+    "country": "Spain",
+    "category": "sustainability",
+    "date": "2026-11-29",
+    "summary": "The Port of Barcelona has initiated a public tender to contract a single provider for the design, construction, operation, and maintenance of an onshore power supply system. This infrastructure will enable docked vessels to turn off their engines and utilize shore-based electricity, eliminating the need to burn bunker fuel while in port. The initiative supports maritime decarbonization efforts by reducing port emissions and improving air quality through sustainable shore-side energy integration.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/barcelona-launches-tender-for-company-to-build-and-operate-shore-power-system-at-port/"
+  },
+  {
+    "headline": "Tariffs Pressure North American Automakers Amid Chinese Growth",
+    "continent": "North America",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2026-11-29",
+    "summary": "Automotive industry leaders emphasize the necessity for a unified trade and industrial strategy across North America to effectively counter rising competition from Chinese manufacturers. Current tariff measures are placing significant pressure on regional automakers, creating a challenging operating environment. Experts argue that closer regional cooperation is essential to safeguard the competitiveness of the automotive supply chain against intensifying global market pressures.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground"
+  },
+  {
     "headline": "HHLA concludes stock exchange delisting following shareholder buyout",
     "continent": "Europe",
     "country": "Germany",
@@ -2330,6 +2460,16 @@
     "sourceUrl": "https://container-news.com/why-alternative-corridors-add-flexibility-but-not-resilience/"
   },
   {
+    "headline": "Final mile delivery rates surge 10.5% in third quarter",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-11-23",
+    "summary": "Courier and local freight shipping costs experienced significant growth during the third quarter, with overall final mile delivery prices increasing by 10.5 percent according to industry data. Specifically, courier services and local freight rates jumped 10.2 percent and 10.7 percent respectively. These increases substantially outpaced broader consumer price inflation, which rose by 3.5 percent over the identical timeframe, highlighting ongoing cost pressures within the final leg of the distribution network.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/geodis-final-mile-index-delivery-prices"
+  },
+  {
     "headline": "FedEx-led consortium completes $9.2B acquisition of InPost",
     "continent": "Europe",
     "country": "Poland",
@@ -2600,16 +2740,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/fuel-switch-snapshot-rotterdams-b100-loses-its-discount-to-vlsfo/"
   },
   {
-    "headline": "IMO renews push for green shipping amid regulatory hurdles",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "sustainability",
-    "date": "2026-11-23",
-    "summary": "The International Maritime Organization is reviving efforts to achieve net-zero emissions in the maritime transport sector following a previous setback involving the U.S. administration. The renewed push encompasses various alternative technologies and fuels, including wind power, battery systems, e-methanol, and liquefied natural gas. As global logistics networks face mounting pressure to reduce their carbon footprint, international regulators continue to debate viable pathways to decarbonize hard-to-abate maritime freight operations and transition toward sustainable shipping standards.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/wind-sails-e-methanol-and-a-stalled-global-deal-can-hard-to-decarbonise-shipping-go-green/"
-  },
-  {
     "headline": "Belgian Air Traffic Strike Disrupts Peak Cargo Operations",
     "continent": "Europe",
     "country": "Belgium",
@@ -2668,16 +2798,6 @@
     "summary": "Retail businesses are transforming their operational approaches by moving away from traditional peak season preparations in favor of continuous, year-round supply chain optimization. Organizations possessing robust and adaptable fulfillment networks are better positioned to handle unexpected disruptions and successfully navigate high-demand periods. This strategic shift emphasizes the importance of building resilience and flexibility into inventory and distribution operations to maintain a competitive advantage throughout the entire annual cycle.",
     "sourceName": "Supply Chain Dive",
     "sourceUrl": "https://www.supplychaindive.com/spons/peak-season-optimization-is-out-year-round-optimization-is-in/875297/"
-  },
-  {
-    "headline": "AI Adoption in Air Cargo Drives Margin Optimization",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-23",
-    "summary": "Following successful data digitization efforts, the air cargo sector is increasingly adopting artificial intelligence to enhance operational decision-making. Industry stakeholders are leveraging these advanced technologies to reduce operating costs, increase revenue potential, and mitigate risks that impact profit margins across freight networks.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/why-ai-is-paramount-to-optimizing-air-cargo"
   },
   {
     "headline": "Lufthansa Cargo acquires second ground handler at Frankfurt",
@@ -2880,26 +3000,6 @@
     "sourceUrl": "https://container-news.com/jsv-logistic-reconnects-turkiye-with-canary-islands/"
   },
   {
-    "headline": "Backup carriers raise rates as market tightens for shippers",
-    "continent": "North America",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-22",
-    "summary": "Shippers utilizing contingency carriers as part of their backup strategies are facing rising costs. As market conditions tighten, secondary transportation providers are no longer readily available on standby without increased pricing. Organizations relying on alternative logistics networks must navigate higher expenditures to secure capacity when primary carriers face disruptions, impacting overall freight and distribution budgets.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/shippers-backup-plan-is-getting-more-expensive"
-  },
-  {
-    "headline": "Port of LA issues environmental report for terminal upgrade",
-    "continent": "North America",
-    "country": "United States",
-    "category": "sustainability",
-    "date": "2026-11-21",
-    "summary": "The Port of Los Angeles has published a draft environmental impact assessment concerning proposed upgrades at the Wilmington marine oil terminal managed by Phillips 66. The document serves to gather stakeholder feedback prior to the development of a final environmental report. This infrastructure initiative involves specific modifications at Berths 148 to 151 aimed at improving facility operations and environmental compliance within the key maritime shipping hub.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/port-of-los-angeles-releases-environmental-impact-report/"
-  },
-  {
     "headline": "Maersk Postpones Australia-New Zealand Shipping Policy",
     "continent": "Oceania",
     "country": "Australia",
@@ -2938,16 +3038,6 @@
     "summary": "Maersk announced a temporary 15 percent fuel surcharge on all truck transportation services within Cyprus, effective late November 2026. The carrier stated that the adjustment is a direct response to escalating fuel expenses driven by ongoing geopolitical tensions in the Middle East. The fee will be designated on customer billing invoices as either an Export Fuel Surcharge or an Import Fuel Surcharge based on shipment direction.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/maersk-sets-cyprus-truck-fuel-surcharge-at-15/"
-  },
-  {
-    "headline": "Tentative union agreement avoids strike at major US container port",
-    "continent": "North America",
-    "country": "United States",
-    "category": "strategy",
-    "date": "2026-11-21",
-    "summary": "A provisional labor accord has successfully prevented a potential work stoppage at the nation's largest container port hub. This breakthrough follows more than twelve months of intense contract discussions and federally facilitated mediation, ultimately removing a significant disruption threat to domestic import and export operations on the West Coast.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/tentative-union-deal-averts-strike-at-port-of-la-long-beach"
   },
   {
     "headline": "Akkon Lines introduces Türkiye-Levant container route",
@@ -3858,115 +3948,5 @@
     "summary": "Shippers moving freight between India and the Middle East are encountering mounting financial pressure due to persistent high ocean freight rates, new booking restrictions from major container lines, and landside supply chain bottlenecks in the conflict-affected region. Operators such as Maersk and Hapag-Lloyd have implemented fresh booking curbs, tightening available vessel capacity for cargo moving from India to the Persian Gulf. Additionally, complications surrounding container box returns are compounding the financial strain for exporters and importers navigating these vital trade routes.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/more-pain-for-india-gulf-shippers-as-costly-box-returns-add-to-rising-rates/"
-  },
-  {
-    "headline": "UPS acquires healthcare logistics provider Smartway Logistics",
-    "continent": "Oceania",
-    "country": "Australia",
-    "category": "storage_distribution",
-    "date": "2026-11-17",
-    "summary": "UPS has announced an agreement to purchase Smartway Logistics, an Australian specialist in healthcare supply chain services. This strategic acquisition highlights the company's ongoing expansion and investment within the critical healthcare logistics sector, extending its specialized distribution capabilities into the Australian market. Financial terms and the expected closing date were not disclosed in the initial announcement.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/ups-to-acquire-australian-healthcare-specialist-smartway-logistics"
-  },
-  {
-    "headline": "StealthGas LPG Carrier Crew Rescued After Suspected Attack",
-    "continent": "Europe",
-    "country": "Bulgaria",
-    "category": "logistics",
-    "date": "2026-11-17",
-    "summary": "All 19 crew members aboard a StealthGas LPG carrier were airlifted to safety following a suspected drone strike off the coast of Bulgaria in the western Black Sea. This incident marks the second serious maritime emergency affecting commercial shipping in the region within a 24-hour window, raising growing concerns over navigational safety and regional shipping lane stability for cargo vessels operating in Black Sea waters.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/stealthgas-crew-airlifted-from-stricken-lpg-carrier-off-bulgaria/"
-  },
-  {
-    "headline": "Semco Maritime and PTSC win Taiwan wind substation contract",
-    "continent": "Asia",
-    "country": "Taiwan",
-    "category": "procurement",
-    "date": "2026-11-17",
-    "summary": "Denmark-based Semco Maritime and Vietnam's PTSC Mechanical and Construction have been awarded a major contract for the Fengmiao II offshore wind project in Taiwan. Commissioned by Copenhagen Infrastructure Partners, the agreement encompasses the complete engineering, procurement, fabrication, and installation of an offshore substation. This critical infrastructure component will support the transmission network for the 600MW renewable energy development, highlighting cross-border collaboration in clean energy supply chains.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/semco-maritime-and-ptsc-bag-taiwan-offshore-wind-deal/"
-  },
-  {
-    "headline": "African Nations Agree to Develop Shipping Carbon Charges",
-    "continent": "Africa",
-    "country": "Multiple",
-    "category": "sustainability",
-    "date": "2026-11-17",
-    "summary": "Several African nations have formed an agreement to implement carbon fees on international shipping operations. Signed at a recent climate summit, the pact involves countries such as Guinea, Ivory Coast, and Mauritania, aiming to establish a coordinated environmental framework. This regional initiative presents an additional regulatory layer for shipowners, who must already navigate compliance with existing European environmental laws targeting maritime emissions and sustainability.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/african-nations-join-forces-to-impose-carbon-charges-on-shipping/"
-  },
-  {
-    "headline": "China Surges as Global Dry Bulk Export Powerhouse",
-    "continent": "Asia",
-    "country": "China",
-    "category": "logistics",
-    "date": "2026-11-17",
-    "summary": "China is shifting rapidly from its traditional role as a primary dry bulk importer into a major global exporter. Recent data indicates that outbound cargo volumes have more than doubled since 2020, currently driving nearly two-thirds of worldwide dry bulk shipment growth. This structural shift in maritime trade patterns is reshaping shipping lanes and altering global commodity flows, according to recent vessel-tracking analytics.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/china-emerges-as-dry-bulk-export-powerhouse/"
-  },
-  {
-    "headline": "Merchant ship lost in Black Sea drone attack near Bulgaria",
-    "continent": "Europe",
-    "country": "Bulgaria",
-    "category": "logistics",
-    "date": "2026-11-17",
-    "summary": "A commercial merchant vessel sank in the Black Sea after a suspected naval drone strike off the coast of Bulgaria, highlighting escalating security risks for international shipping lanes near NATO territory. The ship capsized within Bulgaria's exclusive economic zone, intensifying concerns regarding maritime logistics, freight safety, and the vulnerability of commercial transport operating in conflict-adjacent waters.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/another-merchant-ship-lost-in-black-sea-drone-onslaught/"
-  },
-  {
-    "headline": "EU Expands Sanctions on Russia's Shadow Fleet and Oil Buyers",
-    "continent": "Europe",
-    "country": "Multiple",
-    "category": "international_relations",
-    "date": "2026-11-17",
-    "summary": "The European Union has intensified its sanctions targeting Russia's maritime energy exports by expanding restrictions to encompass tanker owners, ship managers, insurers, and oil buyers in multiple jurisdictions. The newly enacted measures add 12 individuals and 101 entities to the official sanctions registry, incorporating companies based in countries such as China and the United Arab Emirates. This coordinated regulatory enforcement aims to further restrict revenue generation by disrupting key nodes within the illicit transport network.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/eu-widens-shadow-fleet-crackdown-to-tanker-managers-and-oil-buyers/"
-  },
-  {
-    "headline": "Maersk Adjusts UK Port Emergency Fuel Surcharges",
-    "continent": "Europe",
-    "country": "United Kingdom",
-    "category": "logistics",
-    "date": "2026-11-17",
-    "summary": "Maersk has revealed its upcoming Emergency Fuel Surcharge rates for laden import containers passing through the UK ports of Felixstowe and London Thamesport for the final two months of 2026. The surcharge for Felixstowe will remain steady at four pounds and forty-four pence per container across November and December. Meanwhile, the fee for London Thamesport is scheduled to drop to five pounds and fifty-one pence per container starting the first of November, reflecting recent adjustments in fuel cost recovery measures implemented by the carrier.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/maersk-lowers-thamesport-efs-and-holds-felixstowe-charge/"
-  },
-  {
-    "headline": "Boluda Towage Expands Into Ecuador With Cititug Acquisition",
-    "continent": "South America",
-    "country": "Ecuador",
-    "category": "logistics",
-    "date": "2026-11-17",
-    "summary": "Boluda Towage has established its presence in Ecuador by acquiring local maritime assistance and towage provider Cititug. The transaction incorporates a five-vessel tugboat fleet alongside the acquired company's workforce. Financial details regarding the purchase were not disclosed by the involved parties. This move enhances Boluda's operational capabilities within the regional maritime services sector.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/boluda-towage-enters-ecuador-with-cititug-acquisition/"
-  },
-  {
-    "headline": "MSC consolidates operations with new headquarters in Abidjan",
-    "continent": "Africa",
-    "country": "Côte d'Ivoire",
-    "category": "logistics",
-    "date": "2026-11-17",
-    "summary": "Container carrier MSC has inaugurated a new regional headquarters in Abidjan, Côte d'Ivoire, bringing together its core shipping, logistics, and terminal operations under one roof. The facility opening coincides with the company's 30th anniversary of operations in the country. This consolidation aims to enhance administrative efficiency, support long-term regional development, and strengthen connectivity for local businesses operating through the major ports of Abidjan and San Pedro.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/msc-opens-new-headquarters-in-abidjan/"
-  },
-  {
-    "headline": "Bangladesh Ship Recyclers Face Margin Pressure from Falling Steel",
-    "continent": "Asia",
-    "country": "Bangladesh",
-    "category": "manufacturing",
-    "date": "2026-11-17",
-    "summary": "Ship recycling operations in Bangladesh are experiencing financial strain as local currency acquisition costs for vessels increase while market prices for recovered steel decline. According to industry reports, local steel plate values dropped by six dollars per tonne and scrap prices fell by eight dollars per tonne within a single week, squeezing profitability for shipbreakers dependent on these raw material sales.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/bangladesh-ship-recyclers-face-rising-costs-as-steel-prices-fall/"
   }
 ]
