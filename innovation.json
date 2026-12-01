@@ -1,5 +1,53 @@
 [
   {
+    "headline": "MassRobotics, AWS, and NVIDIA launch AI startup fellowship",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "use_case",
+    "status": "news",
+    "date": "2026-11-30",
+    "summary": "MassRobotics, Amazon Web Services, and NVIDIA have launched the third iteration of their Physical AI Fellowship. The program aims to help robotics startups accelerate their development and commercialization processes. Selected participants will receive hands-on engineering support, guidance from industry experts, and up to $200,000 in AWS credits to help build and test their robotic systems.",
+    "whyItMatters": "This initiative could eventually yield new robotics tools to automate warehouse operations and fulfillment centers.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/"
+  },
+  {
+    "headline": "Everstar deploys robotics to speed up US nuclear reactor manufacturing",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "technology",
+    "status": "news",
+    "date": "2026-11-30",
+    "summary": "The United States is currently facing challenges in building nuclear reactors as quickly as China. To help close this gap, Everstar is exploring the use of industrial robotics. By automating complex assembly and construction processes, the company aims to reduce build times and increase efficiency in the heavily regulated nuclear supply chain, potentially modernizing how heavy energy infrastructure is produced.",
+    "whyItMatters": "This early-stage approach could eventually help Western energy manufacturers overcome skilled labor shortages and accelerate complex heavy-industry supply chains.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/"
+  },
+  {
+    "headline": "Startup Enact Intelligence raises $30M to give robots touch",
+    "continent": "Europe",
+    "country": "Switzerland",
+    "kind": "technology",
+    "status": "news",
+    "date": "2026-11-30",
+    "summary": "Zurich-based startup Enact Intelligence has secured $30 million in pre-seed funding to develop tactile sensing technology for robots. While current computer vision allows robots to quickly identify objects like drinking glasses, they still struggle with the tactile feedback needed to grip items with the correct amount of pressure. This early-stage funding will support the development of physical AI systems capable of delicate manipulation.",
+    "whyItMatters": "This early-stage technology could eventually improve robotic sorting and handling in warehouses by enabling delicate, human-like touch.",
+    "sourceName": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+  },
+  {
+    "headline": "New machine learning method adapts to changing supply chains",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-11-27",
+    "summary": "Researchers have developed a new continual learning approach that allows supply chain machine learning models to adapt to shifting business conditions without waiting for external outcome labels. Tested on material delivery-delay predictions across four different domains, the method significantly improved prediction performance after domain changes occurred. This helps maintain model reliability even when historical data is no longer fully relevant to current operating environments.",
+    "whyItMatters": "This early-stage research could help logistics teams keep their predictive AI accurate despite unexpected disruptions and shifting market conditions.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2611.37206v1"
+  },
+  {
     "headline": "Vention uses AI to slash factory programming time",
     "continent": "North America",
     "country": "Canada",
