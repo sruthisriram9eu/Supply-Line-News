@@ -1,5 +1,17 @@
 [
   {
+    "headline": "Proception Unveils Pro-1 Robot for Advanced Bimanual Tasks",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "technology",
+    "status": "news",
+    "date": "2026-12-01",
+    "summary": "Proception has introduced the Pro-1, a $65,000 research robot designed for complex two-handed manipulation tasks. The system features tendon-driven dexterous hands equipped with tactile sensing capabilities. It is trained using human demonstration data to help the robot learn intricate physical movements and object handling, focusing heavily on hand dexterity rather than mobility.",
+    "whyItMatters": "This early-stage research hardware could eventually lead to more adaptable warehouse robots capable of handling delicate or complex picking tasks.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/"
+  },
+  {
     "headline": "MassRobotics, AWS, and NVIDIA launch AI startup fellowship",
     "continent": "North America",
     "country": "United States",
