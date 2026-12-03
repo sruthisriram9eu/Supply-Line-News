@@ -1,5 +1,345 @@
 [
   {
+    "headline": "PowerCell Secures SEK 73 Million Contract for Hydrogen Cargo Ships",
+    "continent": "Europe",
+    "country": "Norway",
+    "category": "sustainability",
+    "date": "2026-12-03",
+    "summary": "PowerCell Group has finalized a follow-on agreement valued at approximately SEK 73 million with Norway-based LH2 Shipping AS. The contract entails providing fuel cell systems to power two new liquid hydrogen cargo ships. Specifically, the order comprises 26 Marine System 225 units, delivering a combined installed capacity of about 5.9 MW. Shipments of these hydrogen propulsion systems are scheduled to conclude in the initial phase, supporting decarbonization efforts within maritime logistics and freight operations.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/powercell-secures-sek-73-million-contract-for-two-hydrogen-powered-cargo-vessels/"
+  },
+  {
+    "headline": "PSA Singapore and Mitsui O.S.K. Lines Open New Ro-Ro Terminal",
+    "continent": "Asia",
+    "country": "Singapore",
+    "category": "logistics",
+    "date": "2026-12-03",
+    "summary": "PSA Singapore and Mitsui O.S.K. Lines have officially launched operations at their joint venture roll-on/roll-off facility, the MOL ACE-PSA Terminal in Singapore. This strategic development is designed to strengthen Singapore's status as a premier automotive transhipment center. The new terminal aims to address the evolving operational requirements of both regional and international automobile supply chains, building upon the established partnership between the two companies.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/psa-singapore-and-mitsui-o-s-k-lines-begin-operations-at-ro-ro-terminal/"
+  },
+  {
+    "headline": "ABB to Upgrade Automated Cranes at Rotterdam Port",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "category": "storage_distribution",
+    "date": "2026-12-03",
+    "summary": "ABB has secured a contract to modernize eleven ship-to-shore quay cranes at the automated container terminal operated by Rotterdam World Gateway in the Netherlands. The modernization initiative encompasses the enhancement of control, drive, and automation technologies to boost overall equipment reliability and operational efficiency. The project is slated for completion by 2027 and aims to extend the productive lifecycle of the terminal's heavy handling infrastructure.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/abb-to-modernize-11-quay-cranes-at-rotterdam-world-gateway/"
+  },
+  {
+    "headline": "Major Container Shipping Lines Report Surge in Q3 Revenue and EBIT",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-03",
+    "summary": "Financial results for eleven major ocean carriers reveal significant growth in the third quarter, driven primarily by elevated freight rates. Combined revenue increased 39.1 percent year-over-year to reach 62.37 billion US dollars, while combined earnings before interest and taxes surged 176.4 percent to 14.15 billion US dollars. Individual carrier revenues spanned from 1.87 billion to 12.58 billion US dollars, with year-over-year growth rates ranging between 23.7 percent and 62.8 percent across the reporting companies.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/sea-intelligence-q3-carrier-financials-rate-driven-earnings/"
+  },
+  {
+    "headline": "Freightmate launches AI platform for freight forwarders",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-03",
+    "summary": "A newly launched artificial intelligence platform aims to automate freight forwarding operations, allowing logistics companies to double their shipment capacity without expanding their workforce. Developed by industry veterans, the technology is designed to streamline administrative workflows and improve overall profitability. Early evaluations indicate that the system can reduce combined labor and software expenses by fifty dollars per shipment during the first year of implementation, helping operators scale efficiently in a competitive market.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/freightmate-puts-freight-forwarding-on-autopilot-with-new-ai-native-platform/"
+  },
+  {
+    "headline": "Tsakos Energy Navigation Expands Shuttle Tanker Fleet",
+    "continent": "Asia",
+    "country": "South Korea",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Greek shipowner Tsakos Energy Navigation is growing its footprint in the offshore loading sector by commissioning a new dynamic positioning suezmax shuttle tanker in South Korea. The vessel, scheduled for delivery in the first half of 2029, is secured with a long-term employment contract, reinforcing the company's commitment to specialized maritime logistics capacity in the energy transportation market.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/tsakos-deepens-shuttle-tanker-play-with-fresh-order/"
+  },
+  {
+    "headline": "Botas expands LNG fleet capacity through Mercuria agreement",
+    "continent": "Europe",
+    "country": "Turkey",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Turkey's national energy corporation, Botas, has finalized a three-year charter agreement for a liquefied natural gas carrier with Swiss trading firm Mercuria. The contract was formally established during the World LNG Summit held in Istanbul. This strategic move supports the Turkish energy firm's ongoing efforts to expand and strengthen its proprietary gas shipping operations. Financial details regarding the vessel charter rate and the specific ship assigned to the agreement have not been publicly disclosed by the ministry.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/botas-bolsters-lng-shipping-capacity-with-mercuria-deal/"
+  },
+  {
+    "headline": "Malaysian liner MTT orders four newbuilds in China",
+    "continent": "Asia",
+    "country": "Malaysia",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Malaysian ocean carrier MTT Shipping and Logistics has expanded its active vessel acquisition strategy by placing orders for four additional feeder containerships at a Chinese shipyard. This latest contract brings the company's total ongoing newbuilding program to 16 vessels. The agreement includes two 1,092 TEU ships and two 1,400 TEU vessels, which will collectively increase the carrier's operating capacity by nearly 5,000 TEU to support its growing regional logistics network.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/malaysian-liner-mtt-books-four-more-newbuilds-in-china/"
+  },
+  {
+    "headline": "Norwegian Offshore Logistics Base Workers Resolve Wage Dispute",
+    "continent": "Europe",
+    "country": "Norway",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Operations at a key Norwegian offshore logistics hub have normalized following a successful wage agreement between management and union representatives. Workers at the Coast Center Base in Ågotnes concluded a two-week work-to-rule slowdown after securing a new compensation package and better on-call working conditions through negotiations with trade union Styrke. The resolution restores normal supply chain and support activities for offshore energy operations in the region.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/norwegian-offshore-supply-base-workers-end-two-week-dispute/"
+  },
+  {
+    "headline": "Next Geosolutions secures $54m Mediterranean survey contract",
+    "continent": "Europe",
+    "country": "Italy",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Italian subsea specialist Next Geosolutions has been awarded a $54.3 million contract to support a major electricity interconnection project in the Eastern Mediterranean. The agreement involves conducting comprehensive geophysical, geotechnical, and unexploded ordnance surveys along the planned submarine cable pathway. Commissioned by an international power infrastructure provider, the project aims to facilitate critical subsea energy transmission infrastructure development across the region.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/nextgeo-bags-54m-offshore-survey-deal-in-mediterranean/"
+  },
+  {
+    "headline": "Australian regulator clears Saipem and Subsea 7 merger",
+    "continent": "Oceania",
+    "country": "Australia",
+    "category": "strategy",
+    "date": "2026-12-02",
+    "summary": "Australia's competition authority has cleared the planned merger between Italian engineering firm Saipem and offshore contractor Subsea 7. The decision follows a detailed second-phase review initiated to assess potential impacts on competition within the domestic market for specialized offshore engineering services. The approval removes a key regulatory hurdle for the major international consolidation, allowing the companies to proceed with integration plans that will reshape the competitive landscape for offshore infrastructure development.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/australian-watchdog-approves-saipem-subsea-7-megamerger/"
+  },
+  {
+    "headline": "EU expands shadow fleet crackdown to Arabian Sea",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2026-12-02",
+    "summary": "The European Union has broadened its maritime enforcement operations targeting vessels circumventing sanctions against Russian petroleum, extending patrols into the Arabian Sea. Utilizing a naval mission originally deployed against piracy, authorities boarded a suspected vessel. Meanwhile, ongoing disruptions to processing facilities have severely impacted domestic refining output, altering traditional energy trade flows and maritime logistics networks for petroleum products originating from the region.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/europe-opens-new-front-in-shadow-fleet-crackdown/"
+  },
+  {
+    "headline": "New Section 301 Tariffs Likely to Accelerate Cargo Frontloading",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2026-12-02",
+    "summary": "Following findings regarding excess manufacturing capacity in China, the European Union, and twelve other nations, the USTR has proposed reinstating tariffs. This impending policy shift is expected to drive shippers to accelerate cargo frontloading to bypass the upcoming duty increases, impacting international freight flows and shipping schedules as supply chain managers adjust their import timelines to mitigate rising costs.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/freightos-weekly-update-new-tariffs-could-spur-more-frontloading/"
+  },
+  {
+    "headline": "Copenhagen Malmö Port opens fossil-free container terminal",
+    "continent": "Europe",
+    "country": "Denmark",
+    "category": "storage_distribution",
+    "date": "2026-12-02",
+    "summary": "Copenhagen Malmö Port has launched a new container terminal at Ydre Nordhavn capable of managing over 200,000 TEU annually. Equipped with modern cargo-handling machinery, the facility maintains the port operator's commitment to running entirely on fossil-free energy. Serving a dominant share of the eastern Danish container market, the expansion significantly boosts regional maritime logistics capacity and reinforces sustainable infrastructure practices within the Scandinavian shipping network.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/cmp-opens-new-copenhagen-container-terminal-at-ydre-nordhavn/"
+  },
+  {
+    "headline": "Ocean Network Express Restructures AIM Service Rotation",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Ocean Network Express has announced changes to its weekly Africa, India and Middle East shipping service. The carrier is dropping Jebel Ali and Mundra from the vessel rotation. The updated schedule now begins and ends in Kandla, continuing through ports including Hazira, Nhava Sheva, Colombo, Durban, Tema, Tincan, Apapa, and Cape Town before looping back. This network adjustment alters transit routes between the Middle East, South Asia, and African markets, impacting cargo schedules for shippers utilizing this specific maritime trade corridor.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/one-removes-jebel-ali-and-mundra-from-aim-rotation/"
+  },
+  {
+    "headline": "UNCTAD Forecasts Containerized Trade Growth Despite Stalls",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "According to the latest review by the United Nations Conference on Trade and Development, global seaborne trade is projected to remain flat this year due to geopolitical conflict, trade policy uncertainty, and key chokepoint disruptions. However, despite these broader maritime stagnation trends, containerized trade defies the wider industry slowdown with an expected expansion of 3.3 percent. This contrast highlights shifting dynamics within global shipping networks as container volumes continue to grow amidst persistent operational hurdles and regional conflicts affecting traditional maritime routes.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/why-container-trade-outran-a-stalled-ocean/"
+  },
+  {
+    "headline": "Onboard carbon capture proves viable at sea, but hurdles remain",
+    "continent": "Europe",
+    "country": "Greece",
+    "category": "sustainability",
+    "date": "2026-12-02",
+    "summary": "Recent operational evidence from an Athens-based maritime research center demonstrates that onboard carbon capture systems are technically feasible on commercial vessels. However, economic viability is not yet supported by carbon savings alone. Widespread adoption will depend heavily on addressing high energy demands, developing necessary shoreside reception infrastructure, and establishing favorable regulatory frameworks. The findings highlight both the potential and the current barriers facing maritime decarbonization efforts.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/onboard-carbon-capture-works-at-sea-with-energy-demand-shore-infrastructure-and-regulation-instrumental-to-unlock-its-potential-merc-finds/"
+  },
+  {
+    "headline": "Ship Recycling Markets Face Downward Price Pressure",
+    "continent": "Asia",
+    "country": "India",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Global ship recycling markets experienced a downturn recently, driven primarily by falling local steel prices in India. This economic correction has reduced buying indications across the sector, despite steady interest from potential buyers. The ongoing softening highlights the direct link between regional steel values and maritime asset dismantling activity, impacting pricing strategies for cash buyers and sellers operating within key South Asian ship-breaking hubs.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/ship-recycling-markets-come-under-pressure/"
+  },
+  {
+    "headline": "Capesize shipping rates climb on Pacific market rebound",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Large bulk carrier earnings rose during the forty-eighth week, driven primarily by strength in the Pacific basin. The key West Australia to China shipping route experienced double-digit growth, outpacing the more modest gains seen on the Brazil to China corridor. Transpacific timecharter rates also saw a significant surge, narrowing the traditional premium held by Atlantic routes as Asian iron ore trade activity picked up pace.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/pacific-capesize-recovery-narrows-the-atlantic-premium/"
+  },
+  {
+    "headline": "Baltic Dry Index Rebounds on Stronger Capesize Rates",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "The global dry bulk freight index reversed a recent downward trend, climbing three percent to reach its highest level in nearly a week. This recovery was primarily driven by the capesize segment, which experienced a 4.5 percent rebound. The index monitors shipping costs for major dry bulk commodities such as coal and iron ore, serving as a key indicator of maritime logistics demand and global raw material transportation trends across international trade routes.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/baltic-dry-index-rises-to-near-1-week-high/"
+  },
+  {
+    "headline": "ONEX Group Highlights Greek Shipyard Revitalization Strategy",
+    "continent": "Europe",
+    "country": "Greece",
+    "category": "manufacturing",
+    "date": "2026-12-02",
+    "summary": "ONEX Shipyards & Technologies Group outlined its strategic vision for Greece's shipbuilding sector at an economic summit. The initiative, centered on Project TRIDENT, focuses on constructing complete vessels, fostering international partnerships, and expanding local employment. Leadership emphasized returning shipyards to their core manufacturing purpose through targeted industrial development and regional cooperation, strengthening the country's position within maritime supply chains and heavy manufacturing.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/panos-xenokostas-shipyards-are-for-building-ships/"
+  },
+  {
+    "headline": "Vale expects sustained ocean freight pressure through 2027",
+    "continent": "South America",
+    "country": "Brazil",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Brazilian mining company Vale anticipates that ocean freight markets for iron ore will remain constrained throughout 2027. Executives attribute this anticipated tightness primarily to rising maritime shipping demand driven by expanding iron ore and bauxite export volumes originating from Guinea. Local producers previously encountered margin compression during the latter half of 2026, pressured heavily by escalating transport expenses alongside softer market conditions.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/"
+  },
+  {
+    "headline": "Grounded Russian Boeing 747 freighters face uncertain return",
+    "continent": "Europe",
+    "country": "Russia",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "An analysis of the air cargo industry examines the future of AirBridgeCargo's grounded Boeing 747 freighter fleet. Industry experts question whether these aircraft can ever successfully reintegrate into international operations due to ongoing sanctions and geopolitical tensions, suggesting their engines may ultimately outlive the airframes themselves as the jets remain isolated from the global aviation network.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/a-queen-without-heirs-why-moscows-jumbos-are-lost-to-the-world/"
+  },
+  {
+    "headline": "Premier Alliance shifts Asia-Europe shipping lanes back to Suez Canal",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Container shipping lines are progressively restoring traditional maritime routes through the Suez Canal and Red Sea corridor. Members of the Premier Alliance, including ONE, Yang Ming, and HMM, alongside vessel-sharing partner MSC, plan to transition the Asia-North Europe FE3 service back through the Egyptian waterway by January. This move marks a notable step among major ocean carriers as the industry inches closer to normalizing transit paths between Asian manufacturing hubs and European consumer markets after months of avoiding the region due to security concerns.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/premier-alliance-to-route-two-more-asia-europe-services-through-suez/"
+  },
+  {
+    "headline": "FMC anticipates surge in shipper complaints following time limit removals",
+    "continent": "North America",
+    "country": "United States",
+    "category": "international_relations",
+    "date": "2026-12-02",
+    "summary": "United States maritime regulators are preparing for an ongoing influx of charge-related grievances from shippers after regulatory time constraints were eliminated. The Federal Maritime Commission notes that complaint volumes have remained steady since the implementation of the Ocean Shipping Reform Act. Industry stakeholders are increasingly utilizing regulatory frameworks to challenge carrier fees, prompting agencies to brace for expanded administrative caseloads regarding maritime shipping practices.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/fmc-braced-for-flood-of-shipper-complaints-after-time-limits-are-lifted/"
+  },
+  {
+    "headline": "Hapag-Lloyd CEO dismisses container shipping overcapacity fears",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "The chief executive of Hapag-Lloyd has stated that an overcapacity crisis in the container shipping sector is unlikely. During a customer webinar, the executive explained that strong global demand and ongoing port congestion are effectively absorbing excess vessel capacity. Additional tonnage previously required to manage longer routes around the Cape of Good Hope has already been successfully redeployed, even as certain services slowly begin returning to the Suez Canal route.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/no-liner-overcapacity-crisis-looming-assures-hapag-chief/"
+  },
+  {
+    "headline": "IMO delays crucial shipping carbon pricing vote to 2026",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-02",
+    "summary": "The International Maritime Organization has postponed the vote intended to establish a carbon price for the shipping industry. The decision stems from regulatory requirements dictating that substantive modifications to approved texts must circulate for a six-month period prior to formal adoption. Consequently, discussions addressing various compromises regarding direct financial contributions and implementation timelines have been suspended, leaving the future trajectory of the maritime net-zero framework uncertain as procedural reviews continue.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/analysis-the-net-zero-framework-abandoned-or-in-abeyance/"
+  },
+  {
+    "headline": "Latin American perishables exporters face climate and trade hurdles",
+    "continent": "South America",
+    "country": "Brazil",
+    "category": "international_relations",
+    "date": "2026-12-02",
+    "summary": "Exporters of perishable goods across South America are struggling with diminished crop yields caused by El Niño, which has severely impacted international sales. Beyond weather disruptions, agricultural shippers must navigate complex regulatory obstacles and ongoing airport disruptions that threaten supply chain continuity. Compounding these operational challenges, United States trade negotiators have proposed new tariffs on various Brazilian products due to stalled trade negotiations, adding further uncertainty for regional exporters trying to reach global markets.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/the-ill-wind-that-blows-latam-perishables-shippers-no-good/"
+  },
+  {
+    "headline": "Air and ocean freight rates remain elevated amid tight capacity",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Scarce capacity is driving up freight rates across both air and ocean shipping channels as the year concludes. Trade policies and tariffs are primarily rerouting global trade flows rather than reducing overall volume, providing continued upward pressure on short-notice shipping prices. Market watchers are closely monitoring these dynamic factors as spot container rates out of major hubs remain significantly higher than at the start of the period, reflecting ongoing disruptions and shifting logistics patterns across international trade lanes.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/back-and-forth-air-and-sea-supply-chain-sentiment/"
+  },
+  {
+    "headline": "Ford Cologne closure threatens DSV's Schenker acquisition math",
+    "continent": "Europe",
+    "country": "Germany",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Ford's decision to phase out vehicle manufacturing at its Cologne plant by 2028 raises concerns regarding the financial viability of DSV's €14 billion acquisition of DB Schenker. Analysts are questioning whether the integration strategy remains sound as the European automotive logistics sector experiences structural contraction. The closure of the historic assembly facility, which produces electric models and employs thousands, highlights potential headwinds for the combined logistics giant's automotive freight operations in the region.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/dsvs-e14bn-schenker-bet-just-hit-a-ford-in-the-road/"
+  },
+  {
+    "headline": "Dollar Tree Faces Rising Freight Expenses and Driver Shortages",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Dollar Tree is struggling to offset mounting transportation costs driven by a shortage of qualified truck drivers and fluctuating contract rates. The discount retailer finds it increasingly difficult to manage these logistics headwinds within the current freight market environment, impacting overall supply chain efficiency and expense control.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/"
+  },
+  {
+    "headline": "La-Z-Boy Restructures Distribution Network into Three Hubs",
+    "continent": "North America",
+    "country": "United States",
+    "category": "storage_distribution",
+    "date": "2026-12-02",
+    "summary": "Furniture manufacturer La-Z-Boy is executing a comprehensive supply chain overhaul by consolidating 15 regional facilities into three centralized distribution hubs. The strategic initiative, designed to streamline operations and improve efficiency across the network, is slated for completion by fiscal 2028, with the first of these new hubs scheduled to open by next April. This major restructuring reflects the company's efforts to optimize its storage and distribution footprint.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/"
+  },
+  {
+    "headline": "Descartes Reports Record Quarter Amid Global Trade Volatility",
+    "continent": "North America",
+    "country": "Canada",
+    "category": "strategy",
+    "date": "2026-12-02",
+    "summary": "Descartes Systems Group achieved a record quarterly financial performance, driven by heightened geopolitical instability and trade fluctuations. The shifting global environment compelled a greater number of logistics operators to utilize the company's network solutions. Strategic mergers and acquisitions also contributed to the strong financial results, highlighting the growing industry demand for resilient digital infrastructure as supply chain networks navigate complex international trade challenges.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/trade-volatility-strategic-ma-drive-record-quarter-for-descartes"
+  },
+  {
+    "headline": "Werner Enterprises expects $9.5M Q4 insurance impact",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-02",
+    "summary": "Werner Enterprises announced that a significant claim settlement from 2024 will reduce its fourth-quarter financial results by $9.5 million. This unexpected adjustment highlights the rising cost and financial volatility associated with insurance claims within the trucking and logistics sector, impacting overall quarterly performance for the carrier.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/werner-flags-9-5m-insurance-hit-to-q4"
+  },
+  {
     "headline": "CEVA Logistics showcases automated apparel hub in Spain",
     "continent": "Europe",
     "country": "Spain",
@@ -1830,16 +2170,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/tanker-shipping-market-overview-outlook-disruptions-still-dominate-tanker-market-outlook/"
   },
   {
-    "headline": "Baltic Dry Index Rises for Fourth Consecutive Session",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-26",
-    "summary": "The primary benchmark for dry bulk shipping rates climbed by 1.5 percent to reach its highest level since late September. This continuous upward movement across four sessions was driven by reduced vessel availability and increased demand for shipping capacity, most notably for capesize carriers transporting major bulk commodities globally.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/baltic-dry-index-up-for-4th-day-3/"
-  },
-  {
     "headline": "Transpacific ocean rates ease as LA and Long Beach avert strike",
     "continent": "North America",
     "country": "United States",
@@ -1940,16 +2270,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/mol-launches-aqua-safety-and-quality-improvement-initiative-standardizing-group-wide-safety-and-quality-assessment-criteria-to-enhance-vessel-safety-and-quality/"
   },
   {
-    "headline": "AET CEO Highlights Shipping's Role in Clean Energy Supply Chains",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "sustainability",
-    "date": "2026-11-26",
-    "summary": "During climate discussions at COP31, the leader of AET engaged with industry and government stakeholders to emphasize the maritime sector's critical function in building sustainable, global clean-energy supply chains. Serving in leadership roles within the Clean Energy Marine Hubs initiative, the executive addressed the necessity of securing vital investments required to transition these emerging networks from policy concepts into operational market realities.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/from-global-energy-policy-to-practical-innovation-aet-at-cop31/"
-  },
-  {
     "headline": "Durbin Gateway Terminal invests in hybrid straddle carriers",
     "continent": "Africa",
     "country": "South Africa",
@@ -2040,26 +2360,6 @@
     "sourceUrl": "https://theloadstar.com/the-quiet-merger-bnsf-jb-hunt-build-their-case-one-container-at-a-time/"
   },
   {
-    "headline": "Ocean rates surge amid massive port congestion idling 3.6M TEUs",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-26",
-    "summary": "Global container shipping rates remain elevated at 138 percent higher than the previous year, driven by significant congestion that has idled 3.6 million TEUs. According to logistics insights from DHL, these ongoing network disruptions are prompting cargo owners to prioritize supply chain resilience and flexibility over cost considerations as they prepare for upcoming procurement and contracting cycles.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/ocean-rates-still-double-last-year-as-congestion-idles-3-6-million-teus"
-  },
-  {
-    "headline": "New initiative aims to quantify carbon cost of shipbuilding",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "sustainability",
-    "date": "2026-11-26",
-    "summary": "An industry proposal led by BIMCO has entered the International Organization for Standardization process to establish a standardized methodology for calculating greenhouse gas emissions generated during ship construction. While decarbonization efforts in the maritime sector have traditionally concentrated on operational emissions, this initiative addresses the overlooked environmental impact of building vessels, creating a unified framework to measure the total lifecycle carbon footprint of maritime transport infrastructure.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/shipping-moves-to-quantify-the-carbon-cost-of-building-ships/"
-  },
-  {
     "headline": "Abu Dhabi restricts tanker traffic near key energy terminals",
     "continent": "Middle East",
     "country": "United Arab Emirates",
@@ -2068,26 +2368,6 @@
     "summary": "Abu Dhabi has implemented stringent movement restrictions on oil, gas, and chemical tankers close to major export facilities. The directive, issued by the Petroleum Ports Authority under ADNOC, aims to safeguard critical maritime infrastructure following a rise in security threats against commercial shipping in the Gulf region. These measures impact vessel scheduling and operational flows for energy exporters navigating these vital regional waters.",
     "sourceName": "Splash247",
     "sourceUrl": "https://splash247.com/abu-dhabi-restricts-tanker-movements-amid-mounting-gulf-security-concerns/"
-  },
-  {
-    "headline": "Maritime shipping faces workforce challenges amid rapid industry changes",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-26",
-    "summary": "Maritime leaders warn that the accelerated transformation of the global shipping industry risks overwhelming the workforce operating at sea. Seafarers are currently facing unprecedented operational demands, including navigating active conflict zones, adapting to new artificial intelligence systems, and handling alternative marine fuels. Industry executives emphasize that operational strategies must prioritize the well-being and capabilities of crew members to ensure safety and maintain reliable global supply chain logistics.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/bernhard-schulte-shipmanagement-shippings-transformation-is-a-people-challenge/"
-  },
-  {
-    "headline": "IMO Flags 587 Ships for Fraudulent Registrations",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-26",
-    "summary": "The International Maritime Organization reports that vessels operating under false flags have increased to 587, a significant rise from the 470 recorded at the close of 2025. Leadership at the organization has emphasized the urgent need for enhanced international collaboration to address deceptive maritime registries. This issue was highlighted during recent talks held with maritime authorities in Africa, underscoring the widespread impact of fraudulent registration practices on global shipping integrity and oversight.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/imos-false-flag-tally-climbs-to-587-ships/"
   },
   {
     "headline": "Japan green ammonia shipping project lacks financial commitment",
@@ -2180,16 +2460,6 @@
     "sourceUrl": "https://www.freightwaves.com/news/sp-upgrades-cpkc-to-a-on-diversified-growth-mexico-us-corridor"
   },
   {
-    "headline": "KLN Logistics and Hai Robotics Expand Warehouse Automation",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "storage_distribution",
-    "date": "2026-11-25",
-    "summary": "KLN Logistics Group has formalized a strategic alliance with Hai Robotics to scale up automated storage solutions throughout its global network. This expansion follows three successful joint implementations in China and the Middle East, which currently support international footwear supply chain operations. The partnership highlights a growing industry focus on leveraging advanced robotics to enhance efficiency, speed, and accuracy within distribution and fulfillment facilities worldwide.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/kln-logistics-and-hai-robotics-expand-smart-warehousing-partnership/"
-  },
-  {
     "headline": "EU Maritime ETS Revision Sparks Industry Warnings on Port Competitiveness",
     "continent": "Europe",
     "country": "Multiple",
@@ -2208,36 +2478,6 @@
     "summary": "The international ship recycling sector experienced divergent trends recently, with activity in India softening due to currency fluctuations that led to reduced buyer interest. Meanwhile, conditions in other key dismantling regions demonstrated more resilience. Market participants continue to monitor economic variables and currency stability across major recycling hubs to gauge future purchasing momentum and pricing adjustments.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/ship-recycling-showing-signs-of-weakness-in-india-stronger-elsewhere/"
-  },
-  {
-    "headline": "Renewable marine fuel demand set to reach 20 percent by 2030",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "sustainability",
-    "date": "2026-11-25",
-    "summary": "A recent industry report indicates that significant investments in new container vessels and vehicle carriers are creating a growing market for green marine energy. Based on current operational fleets and vessels currently on order, ships equipped with dual-fuel technology capable of running on renewable marine fuels are projected to satisfy over twenty percent of total liner energy requirements by the end of the decade. This transition highlights a major shift in maritime logistics toward sustainable propulsion and reduced carbon emissions across global shipping networks.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/wsc-report-highlights-global-renewable-marine-fuel-opportunities-as-dual-fuel-fleet-set-to-meet-20-of-liner-energy-demand-by-2030/"
-  },
-  {
-    "headline": "Baltic Dry Index Rises to Near Two-Month High",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-25",
-    "summary": "The global dry bulk freight benchmark increased for the third consecutive session, climbing to its highest level in nearly two months. The upward movement was driven by broad-based gains across various vessel categories, including the panamax segment which typically transports commodities like coal and grain. This rise reflects strengthening maritime shipping rates and shifting dynamics in international ocean freight transportation markets.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/baltic-dry-index-scales-near-2-month-peak/"
-  },
-  {
-    "headline": "BIMCO releases new contractual clause for tanker ship-to-ship transfers",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-25",
-    "summary": "A standardized contractual framework has been introduced to govern ship-to-ship transfers and specialized operations for tankers and gas tankers. The newly published provision establishes clear guidelines for distributing operational duties, financial expenses, and inherent risks between involved parties. As these complex transfer activities grow more frequent, the framework aims to streamline agreements and manage liabilities associated with cargo handling outside traditional port terminals.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/new-clause-available-for-tanker-ship-to-ship-transfers-and-special-operations/"
   },
   {
     "headline": "EU biocide ban for marine coatings raises industry concern",
@@ -2328,16 +2568,6 @@
     "summary": "Oslo-listed MPC Container Ships has announced transactions totaling $76.3 million, which include the acquisition of a modern feeder containership and the sale of two older vessels. In addition to these fleet adjustments, the company secured new employment contracts for two of its ships. The strategic moves reflect ongoing fleet modernization efforts within the container shipping sector as operators balance capacity adjustments and vessel deployments in response to market conditions.",
     "sourceName": "Splash247",
     "sourceUrl": "https://splash247.com/mpc-container-ships-strikes-76m-in-fleet-deals/"
-  },
-  {
-    "headline": "Safe Bulkers sells vintage post-panamax vessel for $15m",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-25",
-    "summary": "Safe Bulkers is continuing to divest its older tonnage by agreeing to sell a 20-year-old post-panamax bulk carrier for approximately $14.86 million. The Japanese-built vessel, named Marina and with a capacity of 87,000 deadweight tons, is scheduled to be delivered to its new owner in January. This fleet adjustment highlights the ongoing management of maritime assets and capacity within the dry bulk shipping sector as owners modernize their fleets.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/safe-bulkers-offloads-vintage-post-panamax-for-15m/"
   },
   {
     "headline": "Saipem Secures Two Offshore EPCI Contracts from Aramco",
@@ -2720,26 +2950,6 @@
     "sourceUrl": "https://www.supplychaindive.com/news/tropical-smoothie-powers-expansion-with-strong-supplier-relationships-data/875588/"
   },
   {
-    "headline": "Freight Pricing Power Index Holds at 76 Amid Market Shifts",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-11-24",
-    "summary": "The freight pricing power index remained resilient at seventy-six despite a narrowing rate spread between spot and contract rates. Rail traffic reached a five-year peak, while freight tender rejections experienced a notable increase of ninety-one basis points to reach their highest mark since late October. Meanwhile, the weekly pricing power indicator rose to seventy-three, reflecting ongoing momentum in transportation markets and shifting dynamics across domestic logistics networks.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/sonar-ppi-outlook-holds-strong-at-76-despite-narrowing-rate-spread"
-  },
-  {
-    "headline": "Refrigerated truckload tender rejections double year-over-year",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-11-24",
-    "summary": "Refrigerated truckload tender rejections have surged to 23 percent during Thanksgiving week, doubling the rates seen during the same period last year. This sharp increase indicates a severe supply-driven capacity crunch rather than a shift in consumer demand. The tightening capacity is expected to place upward pressure on spot rates and disrupt contract tenders across the freight market as the holiday season progresses.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/reefer-rejections-double-yoy-holiday-capacity-crisis-looms"
-  },
-  {
     "headline": "Bulker Refloated off French Coast After Four Days",
     "continent": "Europe",
     "country": "France",
@@ -2820,16 +3030,6 @@
     "sourceUrl": "https://container-news.com/port-of-colombo-records-growth-in-transshipment-volumes/"
   },
   {
-    "headline": "Maersk sets North American document amendment fee",
-    "continent": "North America",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-24",
-    "summary": "Container shipping line Maersk has announced a new Transport Document Amendment Fee applicable to specific shipments originating from United States and Canadian ports. Scheduled to take effect in January 2027, the policy imposes a seventy-five dollar charge on qualifying modification requests made three or more calendar days following the loading of containers onto the vessel.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/maersk-introduces-document-amendment-fee-in-north-america/"
-  },
-  {
     "headline": "Seatrium reduces Singapore workforce in shipyard consolidation",
     "continent": "Asia",
     "country": "Singapore",
@@ -2890,16 +3090,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/good-times-bad-times-the-premium-stays-with-the-strait/"
   },
   {
-    "headline": "China Resumes US Soybean Purchases",
-    "continent": "North America",
-    "country": "United States",
-    "category": "procurement",
-    "date": "2026-11-24",
-    "summary": "Chinese imports of US soybeans rebounded during September and October, reaching approximately 4.3 million metric tons compared to minimal volumes during the previous trade dispute period. Projections indicate that overall US soybean shipments to China could increase by roughly 15 percent over the upcoming multi-year agricultural seasons, reflecting a shift toward heavier purchasing activity directly during the harvest period. Concurrently, US wheat exports experienced a significant decline, dropping by approximately one-third.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/china-is-back-buying-us-soybeans-at-harvest-as-us-wheat-exports-fall-by-about-a-third/"
-  },
-  {
     "headline": "Tresco Group expands into maritime shipping with Green Maritime buyout",
     "continent": "Europe",
     "country": "Netherlands",
@@ -2928,16 +3118,6 @@
     "summary": "Supply chain experts warn that shippers compromise their resilience when transport contracts are awarded solely based on lowest price. Analysts note that logistics providers offer minimal protection during capacity crunches or rising costs when operating on unsustainably low margins. While diversifying transport networks is a common strategy to mitigate disruption, experts caution that relying on financially strained providers creates a false sense of security. True commercial value in modern logistics stems from operational flexibility rather than purely cost-driven procurement strategies.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/flexibility-the-real-commercial-value-for-shippers-facing-disruption/"
-  },
-  {
-    "headline": "Artificial Intelligence disrupts logistics capital and freight valuations",
-    "continent": "North America",
-    "country": "United States",
-    "category": "strategy",
-    "date": "2026-11-24",
-    "summary": "Artificial intelligence investments have significantly impacted the logistics sector by competing for financial capital, disrupting traditional freight broker valuations, and driving selective market rotation. While massive venture capital and corporate debt flows heavily favored technology assets, the broader logistics landscape experienced distinct market pressures as investors reassessed the integration and valuation of technology within supply chain operations.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/ai-pulls-logistics-3-ways-sell-off-and-rebound-show-selective-rotation/"
   },
   {
     "headline": "Gulftainer and CULines Partner to Boost China-Gulf Capacity",
@@ -3658,185 +3838,5 @@
     "summary": "Delegates from the International Maritime Organization will gather in London for the Marine Environment Protection Committee meeting to negotiate a landmark agreement on maritime decarbonization. The session takes place amid mounting pressure to bridge existing divisions among member states regarding the sector's climate transition strategy and green shipping targets.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/mepc-85-to-confront-net-zero-divide/"
-  },
-  {
-    "headline": "Container Ship Time Charter Index Holds Steady in Week 47",
-    "continent": "Europe",
-    "country": "Germany",
-    "category": "logistics",
-    "date": "2026-11-20",
-    "summary": "The container shipping charter market experienced overall stability during the forty-seventh week of the year. According to the latest assessment data released by the Hamburg and Bremen shipbrokers association, the market demonstrated only minimal movement and limited week-on-week gains across various vessel segments. This indicates steady demand and ongoing rate equilibrium within global maritime logistics as carriers navigate current trade conditions.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/vhbs-new-contex-container-ship-time-charter-assessment-index-week-47-3/"
-  },
-  {
-    "headline": "IMO Talks Resume Amid High EU Shipping Carbon Costs",
-    "continent": "Europe",
-    "country": "Multiple",
-    "category": "sustainability",
-    "date": "2026-11-20",
-    "summary": "Delegates gather in London for international maritime greenhouse gas negotiations as a new study estimates the annual European Union emissions trading system bill for shipowners will reach approximately nine billion euros. The research highlights that most member states are not mandated to reinvest these carbon revenues back into the maritime sector, with only two exceptions noted. These financial pressures set the backdrop for ongoing discussions to establish a global carbon pricing mechanism for shipping.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/analysis-imo-net-zero-now-or-never-time-draws-near/"
-  },
-  {
-    "headline": "Subsea 7 Seeks Buyer for Vessel Ahead of Saipem Merger",
-    "continent": "Europe",
-    "country": "Norway",
-    "category": "strategy",
-    "date": "2026-11-20",
-    "summary": "Norwegian offshore contractor Subsea 7 is actively seeking a buyer for its pipelay and heavy-lift vessel, the Seven Borealis. The divestment is a mandatory condition for the company's upcoming merger with Saipem, following conditional approval from Brazil's antitrust regulator, CADE. Management confirmed the asset sale process during the release of their third-quarter financial results as part of the regulatory compliance required to clear the corporate combination.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/subsea-7-seeks-buyer-for-pipelay-vessel-ahead-of-saipem-merger/"
-  },
-  {
-    "headline": "Hunter Group targets Jacktel in $168m offshore buyout",
-    "continent": "Europe",
-    "country": "Norway",
-    "category": "strategy",
-    "date": "2026-11-20",
-    "summary": "Oslo-based investment firm Hunter Group has proposed a cash acquisition valued at approximately $168 million for Norwegian offshore accommodation provider Jacktel. The transaction, executed through a wholly-owned subsidiary, represents an 8.6 percent premium per share. Hunter Group intends to reinvest capital gained from successful very large crude carrier charter agreements into this long-term maritime venture, shifting its operational strategy toward the offshore accommodation sector.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/hunter-makes-offshore-move-with-jacktel-buyout-offer/"
-  },
-  {
-    "headline": "Yangzijiang Revives $504 Million Shipyard Project in China",
-    "continent": "Asia",
-    "country": "China",
-    "category": "manufacturing",
-    "date": "2026-11-20",
-    "summary": "Chinese shipbuilder Yangzijiang has restarted a previously stalled expansion initiative by signing an investment agreement valued at $504 million. The project will be developed through its wholly owned subsidiary in partnership with the Taicang Port Economic and Technological Development Zone located in China's Jiangsu province. This strategic move aims to boost the company's shipbuilding capacity and operational footprint within the region, reflecting renewed confidence and investment in maritime manufacturing infrastructure.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/yangzijiang-revives-500m-chinese-shipyard-project/"
-  },
-  {
-    "headline": "Advantage Tankers orders two VLCCs in South Korea",
-    "continent": "Asia",
-    "country": "South Korea",
-    "category": "logistics",
-    "date": "2026-11-20",
-    "summary": "Geneva-based shipping firm Advantage Tankers has invested approximately $272 million to contract two very large crude carriers at South Korea's Hanwha Ocean shipyard. Valued at roughly $136 million each, this transaction represents one of the priciest crude tanker orders recorded in more than ten years. Industry sources linked the Tugrul Tokgoz-led company to the substantial shipbuilding agreement, which was initially disclosed as a high-value contract by the yard.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/advantage-splashes-272m-on-korean-vlcc-pair/"
-  },
-  {
-    "headline": "India removes age limit for national-flagged merchant ships",
-    "continent": "Asia",
-    "country": "India",
-    "category": "logistics",
-    "date": "2026-11-20",
-    "summary": "India has eliminated the mandatory retirement age for vessels operating under its flag, reversing a previous directive aimed at phasing out older ships from the national merchant fleet. Under the updated regulatory framework issued by the maritime administration, currently registered Indian ships may continue commercial operations indefinitely, contingent upon compliance with strict technical and safety standards. This policy shift allows maritime operators to extend the operational lifespan of their existing fleets without facing forced obsolescence based purely on vessel age.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/india-scraps-compulsory-retirement-age-for-ships/"
-  },
-  {
-    "headline": "Ocean Network Express launches four new intra-Asia routes",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-20",
-    "summary": "Ocean Network Express is expanding its regional network by launching four new intra-Asia shipping services linking Japan and Singapore with key markets across Southeast Asia, including Indonesia, Malaysia, Vietnam, Thailand, and the Philippines. Scheduled to begin operations in mid-December, these new routes are designed to enhance connectivity and schedule reliability throughout the region, addressing growing demand within Asian trade lanes.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/one-plans-four-new-intra-asia-services/"
-  },
-  {
-    "headline": "MSC Updates Asia-Pacific Northwest Network",
-    "continent": "Asia",
-    "country": "Vietnam",
-    "category": "logistics",
-    "date": "2026-11-20",
-    "summary": "Mediterranean Shipping Company is restructuring its Asia to Pacific Northwest network by revising the Chinook service and bringing back the Mustang service. The updated Chinook rotation, starting from South Vietnam with the Conti Annapurna in week 50, features a streamlined design with fewer port stops and shorter time spent in port to improve operational efficiency. These adjustments reflect ongoing schedule optimization efforts within trans-Pacific container shipping routes.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/msc-revises-chinook-and-reinstates-mustang-service/"
-  },
-  {
-    "headline": "Lufthansa Cargo Expands Rome-Tel Aviv Air Freight Capacity",
-    "continent": "Middle East",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-20",
-    "summary": "Lufthansa Cargo has increased its air freight capacity between Rome and Tel Aviv by partnering with Poste Air Cargo. The agreement introduces direct flights twice a week on Mondays and Thursdays. These routes are operated using Boeing 737-800BCF freighter aircraft, each providing around 22 metric tons of cargo capacity per flight, thereby strengthening the carrier's Middle East logistics network.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/lufthansa-cargo-adds-rome-tel-aviv-freight-capacity-with-poste-air-cargo/"
-  },
-  {
-    "headline": "GEODIS Achieves GDP Certification for Asia Pacific Healthcare",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "storage_distribution",
-    "date": "2026-11-20",
-    "summary": "Logistics provider GEODIS has secured regional Good Distribution Practices certification aligned with World Health Organization standards across its Asia Pacific network. This credential enhances the company's operational capabilities for handling, storing, and distributing pharmaceutical goods, medical equipment, and healthcare supplies throughout the region, ensuring compliance with strict regulatory frameworks for temperature-sensitive and medical supply chains.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/geodis-strengthens-asia-pacific-healthcare-logistics-with-gdp-certification/"
-  },
-  {
-    "headline": "PSA Singapore Begins Construction on Tuas Port Phase Two",
-    "continent": "Asia",
-    "country": "Singapore",
-    "category": "storage_distribution",
-    "date": "2026-11-20",
-    "summary": "PSA Singapore has officially initiated the second phase of development for Tuas Port, significantly expanding the nation's container handling infrastructure. This expansion introduces 21 ultra-large berths alongside an 8.6-kilometer wharf. Featuring a 23-meter water depth, the newly designed facilities are engineered to accommodate the largest container vessels currently operating globally, reinforcing the hub's long-term maritime logistics and operational capacity.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/psa-singapore-breaks-ground-on-tuas-port-phase-two/"
-  },
-  {
-    "headline": "Hanwha Ocean Secures Orders for Two VLCC Vessels",
-    "continent": "Asia",
-    "country": "South Korea",
-    "category": "manufacturing",
-    "date": "2026-11-20",
-    "summary": "Hanwha Ocean has secured a shipbuilding contract from an Oceania-based client to construct two Very Large Crude Carriers valued at approximately 364.2 billion won. This latest agreement elevates the shipbuilder's total annual performance to 47 vessels, representing a combined value of $8.54 billion. The shipbuilder continues to prioritize the delivery of environmentally friendly and high-value vessels to meet current market demands and maritime industry standards.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/hanwha-ocean-wins-two-vlcc-orders/"
-  },
-  {
-    "headline": "Hong Kong's vital role in global shipping and green shift",
-    "continent": "Asia",
-    "country": "China",
-    "category": "international_relations",
-    "date": "2026-11-20",
-    "summary": "Hong Kong's strategic position as a global maritime hub, combined with mainland China's advanced shipbuilding and sustainable technologies, is crucial for maintaining international shipping stability. According to the International Chamber of Shipping leadership, the region will heavily influence the acceleration of environmental transitions across worldwide maritime networks. The integration of regional manufacturing capabilities and trade infrastructure provides a strong foundation for addressing modern logistics and sustainability challenges in the sector.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/hong-kong-has-key-role-in-keeping-global-shipping-stable-pushing-green-shift-ics-chairman/"
-  },
-  {
-    "headline": "GXO Eyes Asia Expansion and Competes with Amazon",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "storage_distribution",
-    "date": "2026-11-20",
-    "summary": "A senior executive at contract logistics provider GXO has addressed competitive pressures from Amazon while signaling strategic ambitions for growth in the Asian market. Despite ongoing industry scrutiny regarding Amazon's expanding logistics footprint, the leadership remains focused on exploring international investment opportunities across Asia to broaden its operational reach and strengthen its global market position within the warehousing and distribution sector.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/exclusive-gxos-kelleher-relaxed-on-amazon-eyes-asia-investment/"
-  },
-  {
-    "headline": "Intra-Asia Freight Rates Remain Firm Amid Port Congestion",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-20",
-    "summary": "Persisting operational bottlenecks across key Southeast Asian transhipment ports are keeping intra-Asia shipping rates elevated, despite an easing of congestion at Chinese ports. Container shipping indexes and specific route rates, including shipments from Shanghai to Manila and Laem Chabang, experienced upward pricing pressure alongside extended vessel waiting times. This ongoing friction in regional maritime logistics highlights continued challenges within Asian supply chain networks.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/congestion-at-transhipment-hubs-keeps-intra-asia-rates-firm/"
-  },
-  {
-    "headline": "Western France to open new combined transport terminal by 2028",
-    "continent": "Europe",
-    "country": "France",
-    "category": "logistics",
-    "date": "2026-11-19",
-    "summary": "A consortium led by a French road haulage and logistics enterprise is planning to operationalize a new combined transport terminal in western France by 2028. This infrastructure project aims to enhance intermodal logistics capabilities in the region, offering improved freight connectivity between road and rail networks to optimize supply chain efficiency and support sustainable transport initiatives.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/11/19/new-combined-transport-terminal-in-western-france-earmarked-for-launch-in-2028/"
-  },
-  {
-    "headline": "Cathay Cargo Joins Hong Kong Port Community System",
-    "continent": "Asia",
-    "country": "China",
-    "category": "logistics",
-    "date": "2026-11-19",
-    "summary": "Cathay Cargo signed a memorandum of understanding with the Hong Kong government's transport bureau and research entities to integrate into the local Port Community System. This move aims to streamline multimodal transportation processes, enhance data sharing, and improve overall supply chain efficiency for air and maritime freight operations in the region.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/technology/2026/11/cathay-cargo-joins-port-community-system-to-enhance-multimodal-operations/"
   }
 ]

@@ -1,5 +1,65 @@
 [
   {
+    "headline": "Multilayer network framework exposes hidden supply chain vulnerabilities",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-02",
+    "summary": "Researchers developed a new analytical framework that models supply chains not just as simple connections between companies, but as multilayer networks incorporating traded products and operational locations. By applying design rules to determine when entities like manufacturing facilities need their own layer, the team defined five structural vulnerability measures linked to exposure and concentration. Testing this framework on the global COVID-19 vaccine supply chain using large language model-assisted data extraction, the study demonstrated that traditional firm-level analysis misses critical upstream exposures and geographic concentrations.",
+    "whyItMatters": "This early-stage research could help supply chain managers better identify hidden upstream risks by looking beyond simple buyer-supplier relationships.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.03692v1"
+  },
+  {
+    "headline": "SafeWorld partners with NVIDIA to advance robotics safety testing",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "technology",
+    "status": "news",
+    "date": "2026-12-02",
+    "summary": "SafeWorld is working with NVIDIA to develop advanced safety testing workflows and benchmarks for a new generation of autonomous, agentic robots. By combining their tools and testing methodologies, the initiative aims to establish clearer safety policies and performance standards for robots operating in complex environments. This collaboration seeks to address the growing need for reliable verification methods as robots become more capable and widespread in industrial and commercial settings.",
+    "whyItMatters": "This early-stage collaboration could lead to standardized safety protocols, making it easier to deploy autonomous robots safely in warehouses and manufacturing plants.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/"
+  },
+  {
+    "headline": "Motional launches driverless robotaxis in Las Vegas via Uber",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "use_case",
+    "status": "news",
+    "date": "2026-12-02",
+    "summary": "Motional, an autonomous vehicle company majority-owned by Hyundai Motor Group, has rolled out a fully driverless robotaxi service in Las Vegas. Passengers can book the autonomous vehicles directly through the Uber platform. While initially focused on passenger rides rather than freight, this deployment represents a significant real-world milestone for commercial autonomous driving technology on public roads, scaling up the presence of driverless vehicles in a major urban market.",
+    "whyItMatters": "This early-stage consumer rollout could pave the way for broader public acceptance and regulatory trust in autonomous vehicle technology relevant to last-mile logistics.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+  },
+  {
+    "headline": "AI model reconstructs missing supply-chain networks across borders",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-01",
+    "summary": "Researchers developed a machine-learning approach to map firm-level production networks in countries where detailed supply-chain data does not exist. By training an algorithm on economic data from one nation—using only basic company details like sector, sales, and location—the model can successfully infer the supply links of a completely different economy without needing prior local network data. The method was validated using data from Ecuador and Japan, demonstrating that cross-country transfer learning can capture sector-level systemic risk and geographic supply patterns.",
+    "whyItMatters": "This early-stage research could eventually help analysts map hidden supply-chain vulnerabilities in data-scarce regions.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.01820v1"
+  },
+  {
+    "headline": "Flaws in security datasets reveal gaps in software supply chain defense",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-01",
+    "summary": "Researchers conducted the first comprehensive study on the quality of public datasets used to train tools that detect malicious code in the NPM software package ecosystem. They found that existing datasets suffer from severe sample duplication, narrow attack types, and low complexity, meaning many test samples are just slight variations of the same basic attack. When four leading detection systems were re-tested on a cleaner, curated version of the data, their performance dropped significantly, exposing vulnerabilities in how software supply chain security tools are evaluated.",
+    "whyItMatters": "This early-stage research suggests current software supply chain security tools may be less reliable in the wild than previously reported.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.00737v2"
+  },
+  {
     "headline": "Proception Unveils Pro-1 Robot for Advanced Bimanual Tasks",
     "continent": "North America",
     "country": "United States",
@@ -10,6 +70,18 @@
     "whyItMatters": "This early-stage research hardware could eventually lead to more adaptable warehouse robots capable of handling delicate or complex picking tasks.",
     "sourceName": "The Robot Report",
     "sourceUrl": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/"
+  },
+  {
+    "headline": "New multi-agent framework traces supply chain disruptions privately",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-11-30",
+    "summary": "Researchers have developed a multi-agent framework designed to detect and localise supply chain disruptions early without requiring companies to share sensitive raw data. In this approach, individual firms convert their local inventory time series into privacy-preserving lightweight summaries. Firms within the same tier then exchange these summaries to spot rising dynamical similarities through changepoint detection. When a warning is triggered, the system clusters impacted companies and traces evidence upstream to pinpoint the specific disrupted link. Tests using an agent-based simulator on four-tier supply chain instances showed the method can effectively localise disruptions.",
+    "whyItMatters": "This early-stage research could help trading partners spot upstream bottlenecks early while protecting proprietary operational data.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2611.41315v1"
   },
   {
     "headline": "MassRobotics, AWS, and NVIDIA launch AI startup fellowship",
