@@ -1,5 +1,41 @@
 [
   {
+    "headline": "New framework hides sensitive data when using AI for supply chain math",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-03",
+    "summary": "Researchers developed ExAb-OPT, an inference-time framework that allows companies to use powerful external language models for supply chain optimization without exposing sensitive data. Instead of sending raw figures like costs, capacities, and demands to a hosted AI service, a local tool replaces these numbers with symbolic references. An external frontier model then generates the solver code using the abstracted representation, and the client binds the real numeric values back locally for execution. Tests showed this approach maintains high objective accuracy while protecting confidential operational details.",
+    "whyItMatters": "This early-stage research could let companies safely use powerful external AI models for complex optimization without leaking proprietary operational data.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.05290v1"
+  },
+  {
+    "headline": "U.S. Air Force tests Digit humanoid robot for aircraft inspections",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "use_case",
+    "status": "news",
+    "date": "2026-12-03",
+    "summary": "The U.S. Air Force is preparing to test Agility Robotics' Digit humanoid robot to perform detailed, hands-on inspection work. Digit will work alongside existing robotic systems from Asylon Robotics. This early-stage deployment explores how bipedal robots can assist human ground crews with maintenance tasks and physical inspections in constrained aerospace environments.",
+    "whyItMatters": "This early-stage test could pave the way for humanoid robots to handle complex warehouse and maintenance inspection tasks in logistics.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/"
+  },
+  {
+    "headline": "e-con Systems launches Darsi Ultra edge AI compute platform",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "technology",
+    "status": "news",
+    "date": "2026-12-03",
+    "summary": "e-con Systems has introduced the Darsi Ultra, an edge AI compute platform designed to handle heavy AI computing and multi-camera processing workloads. The hardware is built for real-time AI vision applications, enabling devices to process complex visual data directly at the edge rather than relying on remote cloud servers. This capability is particularly useful for automated visual inspection, smart surveillance, and autonomous mobile robots operating in industrial environments.",
+    "whyItMatters": "This technology could help warehouses and factories process high-speed visual data locally for automation and quality control.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/"
+  },
+  {
     "headline": "Multilayer network framework exposes hidden supply chain vulnerabilities",
     "continent": "Global",
     "country": "Multiple",
