@@ -1,5 +1,17 @@
 [
   {
+    "headline": "Inbolt 3D vision now runs on Universal Robots Gen 7 controllers",
+    "continent": "Europe",
+    "country": "France",
+    "kind": "technology",
+    "status": "news",
+    "date": "2026-12-04",
+    "summary": "Inbolt has integrated its 3D vision technology with Universal Robots' new Gen 7 controller platform. This integration allows users to deploy the vision system for common warehouse and factory tasks such as screwdriving, machine tending, rack loading, and depalletizing. By combining Inbolt's guidance software with the updated controller hardware, users can streamline automated processes for various manufacturing and logistics operations.",
+    "whyItMatters": "This integration could make it easier for warehouses to deploy robot guidance for complex tasks like depalletizing and rack loading.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/"
+  },
+  {
     "headline": "New framework hides sensitive data when using AI for supply chain math",
     "continent": "Global",
     "country": "Multiple",
