@@ -1,5 +1,55 @@
 [
   {
+    "headline": "Caribbean Feeder Services Restores Port of Spain Stop",
+    "continent": "South America",
+    "country": "Trinidad and Tobago",
+    "category": "logistics",
+    "date": "2026-12-06",
+    "summary": "Caribbean Feeder Services has reintroduced the Port of Spain stop to its weekly Guyana-Trinidad and Tobago shipping route. The updated vessel rotation now provides a direct weekly connection from Port of Spain to Georgetown in Guyana, following an initial call at Point Lisas. The return journey from Guyana runs directly back to Trinidad and Tobago, enhancing regional maritime logistics, schedule reliability, and direct trade connectivity between the two Caribbean markets.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/caribbean-feeder-services-restores-port-of-spain-call-on-weekly-guyana-loop/"
+  },
+  {
+    "headline": "MTT Shipping commissions four new container vessels from Chinese shipyard",
+    "continent": "Asia",
+    "country": "Malaysia",
+    "category": "logistics",
+    "date": "2026-12-06",
+    "summary": "Malaysian carrier MTT Shipping has placed an order for four feeder containerships with China-based Linhai Huipu Shipbuilding. The agreement includes a pair of 1,100 TEU vessels and two 1,400 TEU ships, representing a total capacity addition of 5,000 TEU. This deal follows a series of previous deliveries made by the shipyard to the shipping company between 2024 and 2025, which included smaller capacity vessels ranging from 500 to 1,200 TEU, further strengthening their ongoing commercial shipbuilding partnership.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/mtt-shipping-orders-four-feeder-ships-from-linhai-huipu/"
+  },
+  {
+    "headline": "Maersk reroutes cargo through inland terminals to bypass Rijeka congestion",
+    "continent": "Europe",
+    "country": "Serbia",
+    "category": "logistics",
+    "date": "2026-12-06",
+    "summary": "Ocean carrier Maersk is temporarily diverting specific container shipments through the Indjija and Leget inland terminals. This strategic adjustment aims to mitigate severe delays caused by ongoing congestion at the Port of Rijeka. By utilizing additional inland capacity, the carrier intends to accelerate cargo clearance and provide customers with faster access to their shipments while port operations remain bottlenecked.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersk-routes-cargo-via-indjija-and-leget-amid-rijeka-congestion/"
+  },
+  {
+    "headline": "Divergence in spot and tender rejection rates signals strategy shift",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-06",
+    "summary": "Recent movements in transportation market metrics indicate a notable separation between spot rates and tender rejection rates. This divergence highlights potential structural changes within freight operations alongside short-term tactical adjustments by shippers. Industry analysts are monitoring these trends closely to understand how transportation networks are adapting to current capacity and demand conditions across the broader logistics sector.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift"
+  },
+  {
+    "headline": "MSC Removes Piraeus from Adriakia Maritime Service Loop",
+    "continent": "Europe",
+    "country": "Greece",
+    "category": "logistics",
+    "date": "2026-12-05",
+    "summary": "Mediterranean Shipping Company has adjusted its Adriakia maritime route, completely cutting out the Greek port of Piraeus. The revised vessel rotation now connects Tekirdag and Izmit directly with Trieste, moving onward through several key Adriatic terminals including Koper, Venice, Ravenna, and Ancona before returning to Turkish ports such as Istanbul and Gemlik. This network realignment alters regional transit pathways and port call frequencies within the carrier's broader service network linking Turkey and the Adriatic Sea.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/msc-drops-piraeus-from-adriakia-service/"
+  },
+  {
     "headline": "Folk Maritime adds Yang Ming and Arkas as Red Sea slot partners",
     "continent": "Middle East",
     "country": "Saudi Arabia",
@@ -108,6 +158,16 @@
     "summary": "A highly anticipated regulatory standard governing freight broker transparency has completed its final review by the Office of Management and Budget. Initiated more than two years ago by the Federal Motor Carrier Safety Administration, the rule is now advancing toward its official public release. The freight and logistics industry has been closely monitoring this development, which is expected to introduce significant changes to compliance and operational standards for brokers and motor carriers.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release"
+  },
+  {
+    "headline": "US trucking employment finally shows year-over-year growth",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-04",
+    "summary": "Employment figures within the United States truck transportation sector have rebounded, showing year-over-year growth that appears sustainable following previous false starts. Earlier positive trends from recent months had initially been wiped out due to subsequent downward revisions in government data. However, the latest figures indicate a more durable recovery in industry hiring demand, suggesting stabilizing conditions within domestic freight movement after an extended period of contraction that began three years ago.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/truck-transportation-jobs-again-more-than-year-ago-may-stick-this-time"
   },
   {
     "headline": "US LNG Exports Surge as Qatari Shipments Face Hormuz Disruptions",
@@ -2810,16 +2870,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/greek-owned-fleet-retains-global-lead-while-greek-flag-remains-outside-the-top-five/"
   },
   {
-    "headline": "Transpacific ocean rates ease as LA and Long Beach avert strike",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-11-26",
-    "summary": "Port operators and watchmen at the ports of Los Angeles and Long Beach reached a tentative labor agreement, successfully averting a disruption that threatened holiday inventory movements. Meanwhile, Transpacific ocean shipping rates experienced a slight easing. Importers are also bracing for an upcoming United States tariff announcement, though implementation of any new duties is anticipated to take several months, providing a brief window for supply chain planning.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/freightos-weekly-update-transpac-ocean-rates-finally-ease-us-tariff-announcement-coming-but-new-duties-could-be-months-away/"
-  },
-  {
     "headline": "Maersk Announces Asia-Europe Peak Season Surcharge Hikes",
     "continent": "Europe",
     "country": "Multiple",
@@ -2928,16 +2978,6 @@
     "summary": "The Baltic Dry Index increased by 45 points to reach 3152 points. Compiled by the Baltic Exchange in London, this metric tracks global shipping costs for dry bulk commodities such as iron ore, grain, and coal. The index reflects daily survey data gathered from shipping agents worldwide, serving as an important indicator for the international maritime freight market and global commodity transport trends.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/baltic-dry-index-climbs-to-3152-up-45-points/"
-  },
-  {
-    "headline": "Jones Act Waiver Shipments Slow Under Case-by-Case Review",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-11-26",
-    "summary": "The volume of Jones Act waiver shipments dropped significantly after the administration transitioned from a blanket waiver approach to a case-by-case evaluation process. Official data indicates that the pace of these shipments declined approximately threefold following the policy shift. The administration subsequently extended the waiver program for an additional 90-day period through mid-February. This regulatory change impacts domestic maritime logistics and the movement of critical cargo restricted by cabotage laws.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/trump-administrations-case-by-case-jones-act-review-slows-waiver-shipments-analysis/"
   },
   {
     "headline": "Eight Japanese Organizations Partner on Vessel GHG Remote Sensing",
