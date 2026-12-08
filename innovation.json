@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Niantic unveils 3D mapping AI model for spatial navigation",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "technology",
+    "status": "news",
+    "date": "2026-12-08",
+    "summary": "Niantic Spatial has introduced Vega, an artificial intelligence model designed to convert ordinary photos and sensor data into precise 3D maps of the physical world. Spun out from the creators of Pokémon Go, the system processes environment data significantly faster than older mapping methods. By building these spatial models quickly, the technology aims to help machines and autonomous systems better understand and navigate complex physical spaces.",
+    "whyItMatters": "This early-stage spatial mapping technology could eventually help autonomous delivery robots and warehouse drones navigate real-world environments more efficiently.",
+    "sourceName": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+  },
+  {
+    "headline": "AMD acquires robotics simulation firm Robotec.ai",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "technology",
+    "status": "news",
+    "date": "2026-12-07",
+    "summary": "Chipmaker AMD has acquired Robotec.ai, a company specializing in robotics simulation software. The purchase follows AMD's recent acquisition of artificial intelligence startup World Labs. Robotec.ai builds simulation environments that help train and test robotic systems in virtual worlds before they are deployed in physical spaces. By integrating these simulation capabilities, AMD aims to strengthen its hardware and software offerings for automated systems, potentially improving how autonomous mobile robots and warehouse automation tools are developed and tested.",
+    "whyItMatters": "This acquisition could accelerate the development and reliability of warehouse automation robots through more advanced virtual testing environments.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/"
+  },
+  {
     "headline": "Wing and DoorDash expand drone delivery to 50 communities",
     "continent": "North America",
     "country": "United States",
