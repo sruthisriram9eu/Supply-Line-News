@@ -1,5 +1,17 @@
 [
   {
+    "headline": "Wing and DoorDash expand drone delivery to 50 communities",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "use_case",
+    "status": "news",
+    "date": "2026-12-07",
+    "summary": "Alphabet's drone delivery service Wing and food delivery platform DoorDash are scaling up their partnership. The companies announced plans to bring aerial delivery to 50 communities across 10 major U.S. metropolitan areas by the year 2027. This expansion marks a significant step toward mainstream commercial adoption for last-mile drone delivery services in densely populated suburban and urban-adjacent markets.",
+    "whyItMatters": "This large-scale commercial rollout could prove whether aerial delivery can handle high-volume last-mile logistics sustainably.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+  },
+  {
     "headline": "Inbolt 3D vision now runs on Universal Robots Gen 7 controllers",
     "continent": "Europe",
     "country": "France",
