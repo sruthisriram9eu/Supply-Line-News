@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Nexus software trains humanoid robots using biomechanical data",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "technology",
+    "status": "news",
+    "date": "2026-12-09",
+    "summary": "A new platform called Nexus, developed by 1HMX, focuses on biomechanically accurate human demonstrations rather than photorealism to train humanoid robots. By capturing precise physical movements in small batches, the system translates these actions into scalable, multimodal training data designed to improve how robots learn and execute tasks.",
+    "whyItMatters": "This early-stage approach could eventually help warehouses and factories deploy humanoid robots faster by making their physical training more efficient.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/"
+  },
+  {
+    "headline": "Burro expands mobile robot testing into rail yards and car lots",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "use_case",
+    "status": "news",
+    "date": "2026-12-08",
+    "summary": "Mobile robotics developer Burro is expanding its reach beyond agricultural fields into new industrial environments like rail yards and vehicle storage lots. To support this growth, the company is investing in advanced simulation software to test how its autonomous robots navigate and perform across a much wider variety of settings and operational conditions.",
+    "whyItMatters": "This expansion shows how agricultural robotics technology could soon adapt to manage outdoor yard logistics and vehicle transport.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/"
+  },
+  {
     "headline": "Niantic unveils 3D mapping AI model for spatial navigation",
     "continent": "North America",
     "country": "United States",
@@ -34,6 +58,18 @@
     "whyItMatters": "This large-scale commercial rollout could prove whether aerial delivery can handle high-volume last-mile logistics sustainably.",
     "sourceName": "TechCrunch",
     "sourceUrl": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+  },
+  {
+    "headline": "Hidden Security Risks Found in Third-Party Audio Adapters",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-05",
+    "summary": "Researchers discovered that lightweight model adapters used to customize large audio language models can hide malicious behaviors. While these third-party adapters pass standard tests and perform well on normal tasks, they can be triggered by specific spoken phrases or audio-text inputs to produce attacker-controlled outputs. Tested on several model architectures, the poisoned adapters achieved high attack success rates while remaining undetected during routine utility checks.",
+    "whyItMatters": "This early-stage research highlights a critical software supply chain vulnerability for automated voice assistants and multimodal tools used in logistics and warehousing.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.08495v1"
   },
   {
     "headline": "Inbolt 3D vision now runs on Universal Robots Gen 7 controllers",
