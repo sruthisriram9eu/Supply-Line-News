@@ -1,5 +1,17 @@
 [
   {
+    "headline": "AI-Vision Robotic System Automates AutoStore Warehouse Picking",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "technology",
+    "status": "news",
+    "date": "2026-12-09",
+    "summary": "ARLOG has introduced an AI-vision robotic piece-picking system designed to integrate with AutoStore ports. This technology converts standard manual ports into continuous, automated picking stations capable of handling a wide variety of warehouse goods around the clock, aiming to streamline order fulfillment and increase throughput in automated storage environments.",
+    "whyItMatters": "This technology could help warehouses increase fulfillment speed and reduce labor bottlenecks by enabling round-the-clock automated picking for diverse inventories.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/"
+  },
+  {
     "headline": "Nexus software trains humanoid robots using biomechanical data",
     "continent": "North America",
     "country": "United States",
