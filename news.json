@@ -1,5 +1,105 @@
 [
   {
+    "headline": "Tropical Shipping Reduces US-Virgin Islands Bunker Surcharge",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-12",
+    "summary": "Ocean carrier Tropical Shipping has announced a reduction to its bunker surcharge for cargo shipments operating between the continental United States or Canada and the US Virgin Islands. The updated rates, scheduled to take effect in January 2027, include decreased fees for both dry and refrigerated containerized shipments, lowering freight transport costs for regional supply chain participants moving goods across these maritime trade lanes.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/tropical-shipping-lowers-bunker-surcharge-on-us-canada-to-virgin-islands/"
+  },
+  {
+    "headline": "Ocean Network Express expands Mediterranean and Asian routes",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-12",
+    "summary": "Ocean Network Express is broadening its Mediterranean footprint by introducing a new feeder connection linking Egypt's Damietta port to Latakia in Syria, scheduled to launch in February 2027. Simultaneously, the carrier is reorganizing and consolidating its maritime shipping network operations between South Korea and Japan. These adjustments reflect ongoing network optimization strategies by major ocean carriers to adapt to changing regional trade demands and improve schedule reliability across their service portfolios.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/one-extends-network-to-syria-and-consolidates-korea-japan-services/"
+  },
+  {
+    "headline": "T.S. Lines expands Manila Bay Express with new vessel and ports",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-12",
+    "summary": "Regional ocean carrier T.S. Lines is scaling up its Manila Bay Express route by adding a fourth vessel to the rotation. The upgrade introduces new port calls at Shanghai and Keelung, plus a second weekly call at Shenzhen (Shekou). This network expansion aims to enhance regional maritime connectivity and cargo capacity within the intra-Asia container shipping market.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/t-s-lines-expands-manila-bay-express-service-with-additional-vessel-and-port-calls/"
+  },
+  {
+    "headline": "Panama Canal Prequalifies Terminal Operators for New Hubs",
+    "continent": "North America",
+    "country": "Panama",
+    "category": "storage_distribution",
+    "date": "2026-12-12",
+    "summary": "The Panama Canal Authority has finalized the prequalification stage for operators vying for concessions to manage two forthcoming container transshipment terminals. Located at Corozal on the Pacific side and Telfers Island on the Atlantic side, the projects attracted three major industry players: Terminal Investment Limited Holding, APM Terminals, and CMA Terminals. These qualified candidates will now advance to participate in the formal concessionaire selection procedures aimed at expanding the waterway's capacity and enhancing international trade logistics.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/panama-canal-prequalifies-til-apm-terminals-and-cma-terminals-for-new-container-terminals/"
+  },
+  {
+    "headline": "Yang Ming overhauls Myanmar shipping network via new slots",
+    "continent": "Asia",
+    "country": "Myanmar",
+    "category": "logistics",
+    "date": "2026-12-12",
+    "summary": "Taiwanese carrier Yang Ming is updating its maritime routing connecting Singapore and Myanmar by terminating its involvement in an existing joint service. Instead, the company is shifting its slot commitments to alternative carrier offerings under a newly designated service. This operational adjustment alters how freight is moved along this regional trade corridor, reflecting broader network optimization strategies among major ocean liners operating in Southeast Asia.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/yang-ming-restructures-myanmar-network-through-new-slot-agreements/"
+  },
+  {
+    "headline": "OOCL Expands Fleet with 27 New Containerships",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-12",
+    "summary": "Orient Overseas Container Line has announced a major fleet expansion initiative encompassing twelve newbuilding orders and fifteen long-term vessel charters. This development adds a combined nominal capacity of over 240,000 TEU to the carrier's operations. In addition to the newly acquired vessels, the company is implementing technical upgrades across fourteen ships currently undergoing construction. Deliveries for the newly ordered and chartered vessels are scheduled to take place over the coming years, significantly boosting the carrier's ocean freight capacity.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/oocl-orders-and-charters-27-containerships-with-combined-capacity-of-240600-teu/"
+  },
+  {
+    "headline": "Arkas to Launch New Greece-Algeria Container Service",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-12",
+    "summary": "Arkas is launching a weekly container shipping service connecting Greece, Spain, and Algeria in January 2027. Operated by two 1,500 TEU containerships, the new Greece-Algeria Service will also feature slot-chartering participation from Evergreen. Simultaneously, the company plans to adjust vessel deployment and reduce frequency on its current Spain-Algeria route to optimize maritime logistics operations in the Mediterranean region.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/arkas-to-launch-greece-algeria-service-and-reduce-sas-frequency/"
+  },
+  {
+    "headline": "Port of Long Beach Projecting Record 10 Million TEU in 2026",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-12",
+    "summary": "The Port of Long Beach is projected to cross the ten million TEU threshold in annual container throughput for the first time, surpassing its prior volume record set in the previous year. Container traffic throughout the year has outpaced earlier performance levels despite ongoing volatility and uncertainty regarding United States trade policies and tariff structures.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/port-of-long-beach-set-to-surpass-10-million-teu-in-2026/"
+  },
+  {
+    "headline": "US Hormuz Transit Stance Accelerates Regional Bypass Projects",
+    "continent": "Middle East",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2026-12-12",
+    "summary": "Recent policy positions from Washington regarding transit through the Strait of Hormuz without increased naval escorts are expected to redirect capital investment across the Gulf region. Rather than funding larger, comprehensive trade corridors, financial resources are likely to prioritize immediate infrastructure alternatives, specifically focusing on the development of new pipelines and port facilities located along the Gulf of Oman. This strategic shift aims to mitigate maritime security risks and maintain export flows by circumventing traditional chokepoints in the near term.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/why-doubts-will-mostly-speed-up-the-near-term-bypass-projects/"
+  },
+  {
+    "headline": "Asia-North America container shipping volumes surge in October",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-12",
+    "summary": "Container shipping volumes moving from Asia to North America hit their highest monthly point since early 2024 during October 2026, touching approximately 2.15 million TEUs according to industry data. However, return cargo flows from North America back to Asia remained weak, causing the transpacific trade imbalance to widen further. This growing asymmetry highlights ongoing challenges in equipment positioning and network balancing for ocean carriers operating across the Pacific trade lanes.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/transpacific-container-trade-imbalance-widens-as-asia-north-america-volumes-strengthen/"
+  },
+  {
     "headline": "ONE Opens Stowage Planning Office in Busan, South Korea",
     "continent": "Asia",
     "country": "South Korea",
@@ -38,6 +138,106 @@
     "summary": "An intra-Asia maritime shipping specialist has updated its Japan-Thailand Express route to incorporate a stop at Subic Bay in the Philippines starting in January 2027. This network redesign introduces a streamlined port rotation aimed at enhancing transit efficiency and overall schedule reliability throughout Japan, South China, and Thailand.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/cnc-adds-subic-bay-to-revamped-jtx-service/"
+  },
+  {
+    "headline": "IMO Advisers Propose New Methane Emissions Factors for Marine Fuels",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-11",
+    "summary": "Scientific advisers to the International Maritime Organization have proposed updated default upstream emissions factors for fossil LNG and e-methane, alongside revisions to methane-slip default factors for LNG engines. The recommendations stem from the latest gathering of the GESAMP Working Group focused on evaluating the life cycle greenhouse gas intensity of marine fuels. These suggested changes aim to better align regulatory assessments with actual environmental performance across maritime supply chains as the industry navigates decarbonization mandates and alternative fuel adoption.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/imo-experts-recommend-new-emissions-factors-for-methane-based-marine-fuels/"
+  },
+  {
+    "headline": "Drewry World Container Index Shows Slight Increase",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-11",
+    "summary": "The widely referenced Drewry World Container Index ticked slightly upward last week, according to the latest market assessment. Serving as a crucial independent benchmark for index-linked ocean freight contracts, the index provides vital visibility into global shipping rates. Supply chain procurement and logistics teams rely on these assessments to navigate pricing trends and manage ocean freight expenditures across major international trade lanes, offering essential market data for ongoing freight negotiations and operational planning.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/"
+  },
+  {
+    "headline": "IMO proposals signal a slower transition for marine fuels",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-11",
+    "summary": "Recent discussions at the International Maritime Organization regarding global shipping emissions suggest a more gradual reduction pathway. Softer regulatory targets could extend the compliance timeline for transitional fuel sources. However, ongoing uncertainty surrounding financial incentives and fluctuating carbon prices continues to complicate long-term strategic planning for alternative marine fuels within the global logistics sector.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/the-week-in-alt-fuels-future-fuel-rethink/"
+  },
+  {
+    "headline": "Maritime KYC and Counterparty Screening Challenges",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "procurement",
+    "date": "2026-12-11",
+    "summary": "Maritime transactions feature complex layers of participants spread across diverse global jurisdictions, creating significant visibility gaps. These operational siloes make it difficult to identify sanctions breaches and manage counterparty default risks. Thorough vetting and robust compliance protocols are essential to safeguard supply chain networks beyond the initial deal-making phase.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/why-counterparty-checks-and-kyc-processes-matter/"
+  },
+  {
+    "headline": "UK Funds Study on Nuclear-Powered Marine Fuel Production",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "category": "sustainability",
+    "date": "2026-12-11",
+    "summary": "Equilibrion is heading a UK-backed feasibility study to investigate utilizing advanced nuclear energy, such as small modular and advanced modular reactors, for manufacturing low-emission marine fuels near British ports. The project involves collaboration with Associated British Ports and the University of Sheffield. This initiative aims to explore sustainable energy alternatives to significantly reduce emissions within the maritime logistics and shipping sector, aligning with broader environmental goals for the transportation industry.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/equilibrion-to-lead-uk-funded-study-into-producing-lower-emission-marine-fuels-with-nuclear-energy/"
+  },
+  {
+    "headline": "Mols vessel installs dual wind-assisted propulsion systems",
+    "continent": "Asia",
+    "country": "Japan",
+    "category": "sustainability",
+    "date": "2026-12-11",
+    "summary": "Anemoi Marine Technologies has successfully integrated two distinct Rotor Sail systems onto a newly constructed bulk carrier operated by MOL Drybulk in Japan. This installation represents a pioneering milestone in the maritime sector, combining multiple wind-assisted propulsion technologies on a single commercial vessel. The initiative aims to enhance fuel efficiency and reduce carbon emissions across the carrier's operations, supporting broader industry efforts toward sustainable ocean freight and maritime decarbonization.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/anemoi-marine-technologies-combines-two-different-types-of-wind-assisted-propulsion-on-japanese-vessel-in-world-first/"
+  },
+  {
+    "headline": "Amazon scales up same-day fresh grocery delivery network",
+    "continent": "North America",
+    "country": "United States",
+    "category": "storage_distribution",
+    "date": "2026-12-11",
+    "summary": "Amazon has significantly broadened its fast delivery capabilities for fresh groceries by scaling the service into hundreds of new markets over the past year. To support this fulfillment expansion and improve customer accessibility, the e-commerce giant integrated a dedicated grocery shopping tab directly into its primary mobile application and website platforms, streamlining the ordering experience for perishables.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/"
+  },
+  {
+    "headline": "Lands' End faces fulfillment costs and delays from WMS rollout",
+    "continent": "North America",
+    "country": "United States",
+    "category": "storage_distribution",
+    "date": "2026-12-11",
+    "summary": "Apparel retailer Lands' End experienced shipment backlogs and elevated labor expenses during the implementation of a new warehouse management system. According to the company's chief executive officer, the disruptions occurred as the organization navigated the complex deployment phase of the digital platform, directly impacting distribution efficiency and operational costs within its supply chain network.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/"
+  },
+  {
+    "headline": "US-Mexico Bilateral Trade Reaches Record $103.7B in October",
+    "continent": "North America",
+    "country": "Mexico",
+    "category": "international_relations",
+    "date": "2026-12-11",
+    "summary": "Bilateral commerce between the United States and Mexico experienced a significant surge, climbing 33 percent to reach a record-breaking $103.7 billion during the month of October. This performance secured Mexico's position as the primary trading partner for the United States, highlighting the growing strength and volume of cross-border supply chain activity between the two North American nations.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/us-mexico-trade-surges-33-to-record-103-7b-in-october"
+  },
+  {
+    "headline": "Global Container Volumes Reach Record 17.89M TEUs in October",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-11",
+    "summary": "Worldwide container liftings achieved a new monthly peak of 17.89 million TEUs during October, contributing to a 5.5 percent increase in volume for the year. This surge in maritime shipping activity occurs alongside persistently high ocean freight rates across major trade routes.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year"
   },
   {
     "headline": "CMT Orders Four New Newcastlemax Vessels",
@@ -1850,36 +2050,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/mepc-85-new-text-redraws-the-path-to-net-zero/"
   },
   {
-    "headline": "Global Container Volumes Reach Record High in October",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-07",
-    "summary": "Worldwide laden container volumes reached a record-breaking 17.89 million TEUs in October, driven by sustained demand over the past six months where volumes consistently exceeded 17 million TEUs per month. Recent data from Container Trade Statistics indicates that year-to-date growth across all global trade lanes has climbed to 5.5%. This ongoing surge highlights robust international shipping activity compared to previous years, reflecting strong maritime freight volumes and consistent carrier utilization.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/global-container-volumes-hit-another-new-high-in-october/"
-  },
-  {
-    "headline": "AI Adoption Could Significantly Reduce Freight Forwarder Headcount",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "strategy",
-    "date": "2026-12-07",
-    "summary": "Artificial intelligence technologies could dramatically decrease workforce requirements within the freight forwarding sector over the next three years. According to industry leadership, companies that successfully integrate AI with the same efficiency as technology firms may experience a fifty to eighty percent reduction in personnel, provided that shipment volumes and overall revenue remain constant. This projection highlights the potential for massive technological disruption and automation within logistics administrative and operational functions.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/ai-could-slash-forwarder-headcount-50-to-80-says-project44-founder/"
-  },
-  {
-    "headline": "Global Airfreight Rates Rise Due to AI Infrastructure Demand",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-07",
-    "summary": "Global airfreight spot rates climbed significantly in November, driven by heavy demand for artificial intelligence infrastructure that kept transpacific capacity constrained. Average global spot rates increased notably compared to the previous month and significantly surpassed levels from the prior year, despite slowing overall volume growth and a muted seasonal peak. The persistent high demand from the high-tech sector continues to exert upward pressure on air cargo pricing across key international trade lanes, maintaining tight market conditions ahead of broader supply and demand shifts.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/hi-tech-still-soaking-up-airfreight-capacity-ahead-of-supply-demand-imbalance/"
-  },
-  {
     "headline": "Chinese operators buy older car-carriers to serve Middle East",
     "continent": "Asia",
     "country": "China",
@@ -1898,16 +2068,6 @@
     "summary": "Ocean and landside operations at Rotterdam’s Maasvlakte port were completely suspended after a hydrogen pipeline leak triggered a fire. The resulting shutdown has caused containers to rapidly accumulate at the facility. Industry associations warn of significant downstream disruptions, noting that drivers and equipment remain immobilized, while scheduled loading and unloading appointments are severely compromised. The incident threatens to create widespread bottlenecks across the broader logistics network as the suspension continues.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/hydrogen-pipeline-fire-shuts-down-port-activity-at-maasvlakte/"
-  },
-  {
-    "headline": "Major legal and regulatory shifts transform global logistics in 2026",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "international_relations",
-    "date": "2026-12-07",
-    "summary": "Global logistics operations faced significant regulatory upheaval through pivotal legal decisions and policy changes enacted across major jurisdictions. Landmark rulings by the Supreme Court, the elimination of the United States duty-free de minimis exemption for commercial shipments, and the implementation of stringent supply chain due diligence requirements in the European Union fundamentally altered compliance landscapes for international trade and freight networks, creating substantial new financial and operational obligations for industry participants.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/five-legal-earthquakes-that-reshaped-logistics-in-2026/"
   },
   {
     "headline": "Mars partners with Terra-Gen on California solar projects",
@@ -2018,26 +2178,6 @@
     "summary": "The Grimaldi Group has committed over $600 million to build five ammonia-ready Pure Car and Truck Carriers, each boasting a capacity of 11,500 Car Equivalent Units. Chinese shipyards Guangzhou Shipyard International and China Shipbuilding Trading secured the contract for these vessels. This capital expenditure expands maritime transport capacity for finished vehicles while aligning fleet operations with future alternative fuel standards.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/grimaldi-orders-five-11500-ceu-car-carriers-in-600-million-plus-investment/"
-  },
-  {
-    "headline": "Potential Maersk-ONE alliance could challenge MSC on select routes",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-07",
-    "summary": "Recent industry poll results indicate that a potential partnership between Maersk and Ocean Network Express might disrupt the competitive landscape for container shipping. Rather than exerting dominance across the entire global market, respondents believe the proposed alliance could specifically challenge MSC's market position on targeted trade routes. Industry stakeholders continue to evaluate how shifting carrier alignments will alter capacity and competition dynamics moving forward.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/readers-speak-maersk-one-alliance-could-challenge-msc-on-selected-trades/"
-  },
-  {
-    "headline": "Importers adopt stablecoins for real-time supplier payments",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "international_relations",
-    "date": "2026-12-07",
-    "summary": "Importers are increasingly turning to stablecoins to overcome the settlement delays of traditional international bank wires. While freight, scheduling, and logistics can be meticulously pre-booked, cross-border payments often face unpredictable processing times that threaten loading windows and supply chain schedules. Utilizing digital currencies allows businesses to settle large supplier balances instantly, ensuring shipments depart on time and preventing bottlenecks in global trade operations.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/how-importers-are-using-stablecoins-to-pay-suppliers-on-time/"
   },
   {
     "headline": "MR Tanker Market Anticipates Gradual Recovery Toward 2026",
@@ -2390,16 +2530,6 @@
     "sourceUrl": "https://www.aircargonews.net/sponsored-content/2026/12/yeg-building-whats-next-in-air-cargo/"
   },
   {
-    "headline": "Air Canada Cargo relies on transpacific demand through 2027",
-    "continent": "North America",
-    "country": "Canada",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "Air Canada Cargo anticipates strong transpacific demand and network expansion to drive business through 2027, despite persistent global market uncertainty and rising operational costs. Following a solid third-quarter performance, the air carrier remains cautious regarding long-term forecasts as the industry navigates a complex economic landscape and fluctuating trade dynamics. Leadership emphasizes strategic growth in key trade lanes to maintain resilience against broader market headwinds.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/interviews/2026/12/air-canada-cargo-has-high-hopes-for-2027/"
-  },
-  {
     "headline": "Logistics UK Urges Freight Focus in Heathrow Expansion",
     "continent": "Europe",
     "country": "United Kingdom",
@@ -2408,16 +2538,6 @@
     "summary": "Logistics UK has raised concerns that the Department for Transport's draft Heathrow Expansion Policy Statement overlooks the critical role of air cargo in economic growth. The organization emphasizes that expanding the airport offers a vital opportunity to alleviate capacity bottlenecks and enhance international trade connections for businesses. However, it argues that current policy frameworks must explicitly address and integrate freight operations to fully support commercial supply chains and maximize the economic benefits of the infrastructure project.",
     "sourceName": "Air Cargo News",
     "sourceUrl": "https://www.aircargonews.net/insights/2026/12/logistics-uk-heathrow-expansion-must-consider-role-of-freight/"
-  },
-  {
-    "headline": "US trucking employment finally shows year-over-year growth",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "Employment figures within the United States truck transportation sector have rebounded, showing year-over-year growth that appears sustainable following previous false starts. Earlier positive trends from recent months had initially been wiped out due to subsequent downward revisions in government data. However, the latest figures indicate a more durable recovery in industry hiring demand, suggesting stabilizing conditions within domestic freight movement after an extended period of contraction that began three years ago.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/truck-transportation-jobs-again-more-than-year-ago-may-stick-this-time"
   },
   {
     "headline": "IMO Postpones Marine Net-Zero Framework Adoption",
@@ -2430,16 +2550,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/climate-deadlock-at-sea-imo-once-again-postpones-net-zero-framework/"
   },
   {
-    "headline": "Panama Canal Reducess Vessel Draft Limits for December",
-    "continent": "North America",
-    "country": "Panama",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "The Panama Canal Authority has announced a reduction in the maximum authorized draft for ships using the Neopanamax locks, setting the new limit to 49 feet starting December 27. This operational adjustment follows an unprecedentedly dry November in Central America, which impacted water levels in Gatun Lake. The restriction reverses a recent temporary increase that had raised the limit to 50 feet following a brief period of improved weather conditions and higher freshwater levels in the vital global trade waterway.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/panama-canal-to-lower-draft-limits-on-27-december-after-dryest-november-on-record/"
-  },
-  {
     "headline": "ClassNK Grants Approval for Ice Class Bulk Carrier Design",
     "continent": "Asia",
     "country": "Japan",
@@ -2448,16 +2558,6 @@
     "summary": "Imabari Shipbuilding, Japan Marine United, and Nihon Shipyard have received an Approval in Principle from ClassNK for a 40,000 DWT bulk carrier design. The vessel integrates ice navigation capabilities with open-water performance and complies with EEDI Phase 3 energy efficiency standards. This development demonstrates that advanced maritime transport can simultaneously achieve heavy-duty operational readiness in ice-bound routes and meet stringent environmental regulations through rigorous model testing.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/classnk-grants-aip-for-ice-class-ic-40000-dwt-bulk-carrier-compliant-with-eedi-phase-3-confirming-that-ice-navigation-capability-and-energy-efficiency-can-be-achieved-together-based-on-ice-model-te/"
-  },
-  {
-    "headline": "Saia Reports November Tonnage Growth Slowdown",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "Saia experienced a deceleration in tonnage growth during November compared to the previous month. Management attributed the slower growth rate primarily to more challenging comparisons against strong performance metrics from the same period in the prior year. This update reflects shifting demand patterns and year-over-year freight volume dynamics within the carrier's network.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/saias-november-tonnage-result-tempered-by-tough-prior-year-comp"
   },
   {
     "headline": "Suez Canal November revenues double amid vessel traffic rebound",
@@ -2498,26 +2598,6 @@
     "summary": "Nvidia has delayed its quarterly report due to identified material weaknesses in internal financial controls. Additionally, the technology firm is actively re-evaluating specific shipments of controlled products originating in Taiwan. This review focuses on ensuring full compliance with United States regulatory rules governing international trade and export controls for sensitive technologies. The filing highlights potential compliance challenges within the company's global supply chain and export operations.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/nvidia-delays-quarterly-filing-identifies-material-weaknesses-in-internal-control-and-re-evaluates-certain-shipments-of-controlled-products/"
-  },
-  {
-    "headline": "UniUni faces U.S. scaling allegations and Gofo acquisition talks",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "Canadian delivery provider UniUni is reportedly considering scaling back its United States operational volume as part of potential acquisition discussions with Gofo. Investor Oakmount Holdings brought forward the allegations through legal action, claiming the company has already begun reducing activity stateside in anticipation of the deal. Meanwhile, UniUni has formally denied these claims, pushing back against the allegations regarding its U.S. footprint and future business strategy.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/uniuni-could-reduce-us-operations-via-potential-gofo-deal-lawsuit-claims/875988/"
-  },
-  {
-    "headline": "Class 8 truck orders surge to four-year high in November",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "North American demand for heavy-duty commercial vehicles experienced a dramatic increase during November. According to recent market data, Class 8 truck orders grew by 147 percent compared to the same period in the previous year. Furthermore, order volumes expanded by 240 percent from the preceding month of October. This sharp upswing marks the highest order volume recorded for this vehicle class in four years, signaling significant shifts in freight industry capacity planning and capital expenditure among fleet operators.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/class-8-truck-orders-skyrocket-147-in-november-hit-four-year-high"
   },
   {
     "headline": "Germany Proposes Offshore Wind Site Relinquishment Legislation",
@@ -3798,75 +3878,5 @@
     "summary": "Medway has introduced a scheduled rail freight service connecting the port of Le Havre directly to MSC's inland container terminal located north of Paris. This launch follows Medway assuming full operational control of the MSC facility. The new regular train service aims to enhance intermodal transport efficiency, streamline the movement of maritime containers inland, and provide a sustainable alternative to road freight for cargo entering and leaving the Paris metropolitan area.",
     "sourceName": "RailFreight.com",
     "sourceUrl": "https://www.railfreight.com/railfreight/2026/11/27/medway-starts-regular-le-havre-paris-trains-for-mscs-inland-terminal/"
-  },
-  {
-    "headline": "Swiss rail freight share drops to historic low",
-    "continent": "Europe",
-    "country": "Switzerland",
-    "category": "logistics",
-    "date": "2026-11-27",
-    "summary": "Switzerland recorded its lowest-ever rail freight modal share in 2025, with railways capturing just 35 percent of the land transport market. This decline highlights a significant shift in freight distribution across the country, as rail transport performance decreased relative to other land transport modes. The drop raises questions about modal shift policies, rail competitiveness, and infrastructure capacity within the Alpine freight corridor, impacting broader European transit logistics and national environmental targets for freight transport.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/11/27/swiss-rail-freight-share-falls-to-lowest-level-ever-recorded/"
-  },
-  {
-    "headline": "Kazakhstan Proposes Broad-Gauge Railway Connection to China",
-    "continent": "Asia",
-    "country": "Kazakhstan",
-    "category": "logistics",
-    "date": "2026-11-27",
-    "summary": "Kazakhstan has introduced a proposal for a broad-gauge railway link with China, highlighting ongoing infrastructural challenges posed by differing international track widths. Railway systems utilize various track standards, such as the standard European gauge and the wider broad gauge prevalent in specific regions, which can create operational bottlenecks at international borders. This initiative aims to address connectivity hurdles and streamline freight transport operations between the two nations, potentially enhancing cross-border trade efficiency and regional logistics capabilities.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/11/27/kazakhstan-proposes-broad-gauge-railway-in-china/"
-  },
-  {
-    "headline": "Spain tenders design for Madrid-Basque Country rail highway",
-    "continent": "Europe",
-    "country": "Spain",
-    "category": "logistics",
-    "date": "2026-11-27",
-    "summary": "Spain's infrastructure manager Adif has initiated the tendering process for the design of a new rail highway connecting Madrid with the Basque Country. Passing through key logistical hubs like Valladolid and Burgos, the project aims to enhance intermodal freight transport capacity and shift more cargo from road to rail, supporting national infrastructure development and improving overall freight distribution efficiency across the Iberian Peninsula.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/11/27/spain-tenders-design-of-madrid-basque-country-rail-highway/"
-  },
-  {
-    "headline": "Brenner Base Tunnel Main Tubes Fully Excavated",
-    "continent": "Europe",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-27",
-    "summary": "The final tunnel boring machine has completed its excavation work, marking a major milestone for the Brenner Base Tunnel project. All mechanised excavation on the main tubes is now finished, bringing the critical trans-Alpine rail corridor closer to completion. This infrastructure development is designed to significantly improve freight logistics and passenger transit capacity through the Alps, enhancing rail connectivity between northern and southern Europe once fully operational.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/infrastructure/2026/11/27/brenner-base-tunnel-main-tubes-now-fully-excavated/"
-  },
-  {
-    "headline": "Korean Air completes Incheon cargo terminal upgrade without downtime",
-    "continent": "Asia",
-    "country": "South Korea",
-    "category": "storage_distribution",
-    "date": "2026-11-27",
-    "summary": "Lödige Industries has finalized a smart terminal modernization project at Korean Air's air cargo facility located at Incheon International Airport. Executed in multiple phases to ensure continuous operations, the upgrade successfully prevented any service interruptions throughout the facility's modernization process. The project involved installing advanced material handling equipment as part of an ongoing effort to improve efficiency and capacity at one of the region's major aviation logistics hubs.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/technology/2026/11/no-downtime-during-korean-airs-incheon-air-cargo-terminal-upgrade/"
-  },
-  {
-    "headline": "Norse Cargo Operations Face Uncertain Future After Fleet Lease Terminations",
-    "continent": "Europe",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-11-27",
-    "summary": "Norse Cargo faces severe disruption as its parent carrier received lease termination notices for its complete twelve-aircraft fleet. The airline had already halted operations in late November due to mounting financial pressures. The cancellation of all aircraft lease agreements by lessors creates significant uncertainty for the future of the cargo division and its air freight capacity.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/editorial/2026/11/norse-cargo-faces-an-uncertain-future/"
-  },
-  {
-    "headline": "Precious Shipping expands dry bulk fleet with five joint ventures",
-    "continent": "Asia",
-    "country": "Thailand",
-    "category": "logistics",
-    "date": "2026-11-27",
-    "summary": "Thailand-based dry bulk operator Precious Shipping is expanding its fleet through five new joint ventures established by its Singapore subsidiary, PSL Energy. The company has partnered with Malaysia's Emstraits Navigation and Singapore-based Lianson Fleet to acquire five vessels. This strategic expansion broadens the firm's maritime operational capacity and strengthens its regional positioning within the international shipping sector through targeted asset acquisitions.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/"
   }
 ]
