@@ -1,5 +1,125 @@
 [
   {
+    "headline": "Emirates Shipping Line Expands Southeast Asian Network",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-13",
+    "summary": "Emirates Shipping Line is broadening its maritime freight connections linking China, Thailand, and Vietnam. By securing slot agreements on two established Japan to Southeast Asia shipping routes managed by SITC, the carrier aims to enhance regional logistics capabilities. The operations will maintain weekly sailings utilizing existing service designations, providing expanded transport options for businesses moving goods across these critical Asian trade corridors.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/emirates-shipping-line-expands-southeast-asian-coverage-through-sitc-services/"
+  },
+  {
+    "headline": "Arkas adjusts Med Africa maritime service rotation for December",
+    "continent": "Africa",
+    "country": "Morocco",
+    "category": "logistics",
+    "date": "2026-12-13",
+    "summary": "Arkas is updating its Mediterranean to West Africa maritime route starting in mid-December 2026. The revised schedule introduces a southbound stop at the port of Casablanca, which replaces Valencia on the southbound leg. Meanwhile, Valencia will remain part of the northbound journey, and the sequence of ports visited in West Africa will also undergo adjustments to optimize network efficiency and transit times.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/arkas-revises-med-africa-service-with-southbound-casablanca-call/"
+  },
+  {
+    "headline": "Valenciaport Grants Concessions for Port Innovation Projects",
+    "continent": "Europe",
+    "country": "Spain",
+    "category": "strategy",
+    "date": "2026-12-13",
+    "summary": "The Port Authority of Valencia has awarded two administrative concessions for innovation initiatives located at former marina facilities. This move supports the expansion of the local innovation hub, aligns with the port's 2035 Strategic Plan, and coincides with the city's upcoming status as the European Capital of Innovation for 2027.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/valenciaport-backs-innovation-and-entrepreneurship-with-two-new-concessions/"
+  },
+  {
+    "headline": "Premier Alliance plans Suez Canal return for FE4 service",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-13",
+    "summary": "The Premier Alliance is preparing to bring its Far East to North Europe services back through the Suez Canal. The FE4 service is scheduled to resume southbound and northbound transits starting in late January 2027, according to industry reporting. This move follows similar decisions to route the FE1, FP2, and FE3 services back through the same waterway, marking a shift away from longer alternative paths as carriers gradually resume traditional transit routes.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/premier-alliance-schedules-fe4-return-via-suez-canal/"
+  },
+  {
+    "headline": "SITC transfers slot allocations to ONE's new JTV route",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-13",
+    "summary": "Regional ocean carrier SITC has modified its intra-Asia service coverage by moving its slot allocations from a retiring Ocean Network Express route to the partner carrier's newly established JTV operation. This network reorganization follows broader adjustments made by the container line to regional services in the area. Consequently, the carrier will no longer provide direct coverage to the ports of Shimizu and Osaka through this specific vessel sharing arrangement.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/sitc-shifts-slot-allocation-to-ones-new-jtv-service/"
+  },
+  {
+    "headline": "Maersk Expands Capacity on MECL Service with Larger Vessels",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-13",
+    "summary": "Maersk is increasing capacity on its MECL trade route connecting the United States, India, and the Middle East. The carrier is replacing vessels of approximately 6,000 TEU capacity with seven larger containerships averaging 9,000 TEU. These newly deployed ships are currently undergoing reflagging and renaming processes to maintain the route's use of United States-flagged tonnage, enhancing overall cargo capacity and operational scale for this key international shipping corridor.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersk-upgrades-mecl-service-with-larger-us-flagged-containerships/"
+  },
+  {
+    "headline": "Darwin Port posts lower 2026 financial results",
+    "continent": "Oceania",
+    "country": "Australia",
+    "category": "logistics",
+    "date": "2026-12-13",
+    "summary": "Darwin Port owner Landbridge reported an EBITDA of US$36.3 million for the 2026 financial year, marking a decrease in financial results compared to previous periods. Despite the lower figures, leadership expressed satisfaction with the facility's overall operational performance. Executives characterized the outcome as indicative of a structural shift in the port's financial trajectory, while emphasizing continued operational stability at the strategic maritime trade hub.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/darwin-port-reports-lower-financial-results/"
+  },
+  {
+    "headline": "GU Shipping launches new Sabah feeder route",
+    "continent": "Asia",
+    "country": "Malaysia",
+    "category": "logistics",
+    "date": "2026-12-13",
+    "summary": "Malaysian maritime carrier GU Shipping is launching a new feeder service linking Tanjung Pelepas and Kota Kinabalu in East Malaysia. Operating on a fortnightly schedule, the route will utilize a single self-propelled deck cargo vessel with a capacity of approximately 9,300 deadweight tonnage. Major container line Maersk plans to market this new maritime connection under its NBS service designation, expanding regional transport capabilities and improving logistics connectivity for domestic freight movement within the country.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/gu-shipping-to-introduce-new-sabah-feeder-connection/"
+  },
+  {
+    "headline": "ZIM Expands ZCX Service with Buenaventura Port Call",
+    "continent": "South America",
+    "country": "Colombia",
+    "category": "logistics",
+    "date": "2026-12-13",
+    "summary": "Ocean carrier ZIM is broadening the route network of its ZCX service, which links the West Coast of South America to the East Coast of North America. Beginning in late February 2027, the maritime service will integrate a fortnightly stop at the port of Buenaventura in Colombia. This new routing adjustment places the Colombian port call after Kingston and prior to subsequent stops on the schedule, enhancing connectivity between the two regions.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/zim-expands-zcx-service-coverage-with-buenaventura-call/"
+  },
+  {
+    "headline": "UK Study Explores Nuclear-Powered Marine Fuel at Ports",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "category": "sustainability",
+    "date": "2026-12-13",
+    "summary": "A government-funded feasibility study will investigate utilizing advanced nuclear energy to generate low-emission marine fuels near British ports. Led by Equilibrion in partnership with Associated British Ports and the University of Sheffield, the project aims to evaluate the technical, regulatory, and commercial viability of integrating nuclear power systems into maritime fuel production infrastructure to support decarbonization efforts within the shipping and logistics sector.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/equilibrion-to-explore-nuclear-powered-marine-fuel-production-at-uk-ports/"
+  },
+  {
+    "headline": "Laredo border bridge extends Saturday operating hours",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-13",
+    "summary": "The World Trade Bridge in Laredo, Texas, has prolonged its Saturday commercial operating hours for an additional 90-day period. This pilot extension relies on ongoing growth in cross-border freight traffic between the United States and Mexico. Authorities and regional stakeholders are monitoring cargo volumes to determine if the temporary adjustment to operating schedules should become a permanent measure to alleviate congestion and support international trade flows across the border.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth"
+  },
+  {
+    "headline": "Warehousing Costs Rise to Pandemic Levels Amid Capacity Crunch",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "storage_distribution",
+    "date": "2026-12-13",
+    "summary": "Storage pricing has climbed back to levels last seen during the pandemic as available capacity contracts across the market. This tightening of physical infrastructure is projected to exert sustained pressure on freight transportation networks and overall supply chain operations for the next several years, influencing strategic planning well into 2027.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks"
+  },
+  {
     "headline": "Tropical Shipping Reduces US-Virgin Islands Bunker Surcharge",
     "continent": "North America",
     "country": "United States",
@@ -718,6 +838,26 @@
     "summary": "A recent cyber incident affecting a major Australian retailer has shifted from a consumer data breach to an operational disruption. Distribution centers in Victoria and New South Wales were forced to process orders manually following the attack on customer databases. Industry legal experts warn that transport operators and freight forwarders must carefully review their contracts, liability clauses, and operational resilience measures to handle potential technological disruptions and supply chain delays effectively.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/alison-cusack-clean-up-in-aisle-cyber-what-the-woolworths-hack-means-for-freight-contracts/"
+  },
+  {
+    "headline": "Amazon pilots delivery-assist robots in Texas facilities",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-10",
+    "summary": "Amazon is evaluating early-stage robotic technology designed to assist delivery drivers during their routes in Texas. The retailer notes that the innovation remains in the preliminary development phase, with potential applications aimed at enhancing worker safety and operational efficiency during the final leg of fulfillment. Further rollout details have not yet been established as testing continues.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/"
+  },
+  {
+    "headline": "Victoria's Secret faces rising freight costs after moving logistics in-house",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-10",
+    "summary": "Victoria's Secret experienced higher freight expenses after taking over store transportation operations following the conclusion of a prior service agreement. This transition compounded existing logistics challenges for the retailer, adding further pressure to its supply chain network. The shift highlights the operational hurdles companies face when restructuring transportation models and managing carrier relationships internally amid broader distribution complexities.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/"
   },
   {
     "headline": "Dutch and German rail managers automate border train handovers",
@@ -2000,16 +2140,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/3-themes-shaping-tanker-vetting-in-2027-lessons-from-intertanko/"
   },
   {
-    "headline": "Port Expansions Adapt to Shifting Marine Fuel Economics",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "sustainability",
-    "date": "2026-12-07",
-    "summary": "Escalating regulatory expenses are shrinking the price disparity between traditional and alternative marine fuels, establishing waste-based biofuels as a viable near-term option for compliance. According to industry reports, maritime hubs are transforming alongside changing fuel economics. Although alternative bunker fuels continue to command a substantial price premium over conventional options, evolving environmental mandates are driving port infrastructure updates and operational changes to support cleaner shipping initiatives globally.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/port-expansion-reflects-shifting-economics-of-marine-fuels/"
-  },
-  {
     "headline": "Gulf of Oman Drives VLCC Market Segmentation",
     "continent": "Middle East",
     "country": "Multiple",
@@ -2018,26 +2148,6 @@
     "summary": "Recent corrections in very large crude carrier freight rates outside the Middle East Gulf highlight a shift back toward core market fundamentals rather than diminishing geopolitical tensions. A significant price spread exceeding twenty dollars per barrel between Middle East Gulf and Gulf of Oman loadings has driven increased market segmentation, with the Gulf of Oman currently dictating pricing trends across the global tanker shipping sector.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/gulf-of-oman-sets-the-pace-for-the-global-vlcc-market/"
-  },
-  {
-    "headline": "Baltic Dry Index Stays Near Two-Month High",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-07",
-    "summary": "The global maritime freight benchmark for dry bulk commodities experienced a slight decline of 0.1 percent, settling at 3,295 points. Despite halting a three-day upward trend, the index remained near its highest level since late September. This movement was influenced by the capesize segment, which tracks large vessels typically carrying major industrial commodities like coal and iron ore after a brief period of consecutive daily gains.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/baltic-dry-index-hovers-around-2-month-high/"
-  },
-  {
-    "headline": "IMO progress on Net-Zero Framework for maritime shipping",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "sustainability",
-    "date": "2026-12-07",
-    "summary": "Recent discussions at the International Maritime Organization indicate that a compromise regarding the revised Net-Zero Framework is beginning to form. Following two weeks of detailed negotiations during the latest working group and committee sessions, stakeholders are moving closer to defining the structure of future greenhouse gas emissions policies for the maritime industry, although a final agreement on the comprehensive framework has not yet been finalized.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/sea-lng-imo-compromise-begins-to-take-shape/"
   },
   {
     "headline": "IMO MEPC 85 Outlines Flexible Path to Maritime Decarbonization",
@@ -2498,36 +2608,6 @@
     "summary": "A recent federal report submitted to Congress suggests updating freight brokerage definitions, bolstering criminal enforcement, and establishing nationwide identity verification training. These proposals emerge as cargo theft losses escalate to $725 million. Officials also recommend introducing a voluntary security certification for transport companies to counter criminals who exploit authentic operating credentials.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/feds-want-to-redefine-freight-brokers-as-cargo-theft-losses-hit-725-million"
-  },
-  {
-    "headline": "Shipduo Integrates Freight Management into AI Workflows",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "Shipduo is transforming how shippers handle parcel and less-than-truckload freight by embedding quoting, booking, and tracking directly into business software and artificial intelligence workflows. Rather than relying on traditional dashboards, the platform utilizes open connections to automate and streamline transportation operations, ultimately aiming to reduce time and costs for users managing their supply chain and logistics activities.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/shipduo-is-building-shipping-into-business-software-and-ai-workflows-to-save-users-time-and-money"
-  },
-  {
-    "headline": "Sunrise Air Cargo Partners with ATI for Network Expansion",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "Miami-based Sunrise Air Cargo has selected Air Transport International to operate two Boeing 767-300 freighters under a long-term agreement. This partnership enables the carrier to broaden its route network and freight capacity across Central America, the Caribbean, and South America, utilizing Miami as its primary operational hub. The dedicated aircraft will support the company's regional logistics operations and meet growing shipping demands throughout these international markets.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/freighter-operator/2026/12/sunrise-air-cargo-looks-to-expand-through-ati-deal/"
-  },
-  {
-    "headline": "Edmonton Airport Positions Itself as Next-Gen Cargo Hub",
-    "continent": "North America",
-    "country": "Canada",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "Edmonton International Airport is promoting its available capacity, operating efficiency, and long-term investments to attract global cargo carriers seeking alternatives to traditional gateways. Positioned in Western Canada, the facility offers enhanced reliability and operating economics designed to support the evolution of international supply chain networks and accommodate future growth for freight operators.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/sponsored-content/2026/12/yeg-building-whats-next-in-air-cargo/"
   },
   {
     "headline": "Logistics UK Urges Freight Focus in Heathrow Expansion",
@@ -3858,25 +3938,5 @@
     "summary": "Global Feeder Shipping has announced a restructuring of its regional feeder service operating out of Djibouti. The updated network re-establishes a stop in Yemen and introduces regular port calls in Oman, while removing Berbera from the route rotation. Operating on a ten-day frequency, the revised vessel schedule now connects Djibouti, Mukalla, and Salalah to maintain maritime connectivity across the region.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/global-feeder-shipping-restructures-djibouti-jsa-feeder-service/"
-  },
-  {
-    "headline": "Navigating Maritime Emissions Regulations and Commercial Strategy",
-    "continent": "Europe",
-    "country": "Multiple",
-    "category": "sustainability",
-    "date": "2026-11-27",
-    "summary": "Maritime operators face mounting pressure to align carbon compliance with commercial decision-making as complex environmental regulations reshape the industry. Frameworks such as the EU Emissions Trading System and FuelEU Maritime are directly impacting operational economics, while upcoming standards from the International Maritime Organization signal further regulatory changes. Stakeholders must carefully balance sustainability mandates with financial performance to manage rising operational costs and maintain profitability within global shipping networks.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/how-emission-reduction-and-commercial-outcomes-go-hand-in-hand/"
-  },
-  {
-    "headline": "Medway launches regular container rail service between Le Havre and Paris",
-    "continent": "Europe",
-    "country": "France",
-    "category": "logistics",
-    "date": "2026-11-27",
-    "summary": "Medway has introduced a scheduled rail freight service connecting the port of Le Havre directly to MSC's inland container terminal located north of Paris. This launch follows Medway assuming full operational control of the MSC facility. The new regular train service aims to enhance intermodal transport efficiency, streamline the movement of maritime containers inland, and provide a sustainable alternative to road freight for cargo entering and leaving the Paris metropolitan area.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/11/27/medway-starts-regular-le-havre-paris-trains-for-mscs-inland-terminal/"
   }
 ]
