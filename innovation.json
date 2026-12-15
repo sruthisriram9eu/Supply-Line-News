@@ -1,5 +1,17 @@
 [
   {
+    "headline": "Kodiak AI launches driverless commercial trucking routes for Ikea",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "use_case",
+    "status": "news",
+    "date": "2026-12-14",
+    "summary": "Autonomous trucking company Kodiak AI has begun operating fully driverless big rigs on public highways in Texas, transporting commercial goods daily for retail giant Ikea without a human safety driver behind the wheel.",
+    "whyItMatters": "This real-world deployment marks a significant early-stage milestone for autonomous highway freight and long-haul logistics.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+  },
+  {
     "headline": "Hai Robotics Doubles Contracted Robots with New High-Reach ASRS",
     "continent": "Global",
     "country": "Multiple",
