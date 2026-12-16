@@ -1,5 +1,77 @@
 [
   {
+    "headline": "Agility Robotics lines up new warehouse deployments for 2026",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "use_case",
+    "status": "news",
+    "date": "2026-12-16",
+    "summary": "Humanoid robot maker Agility Robotics has secured eight new customer facility deployments scheduled for 2026, with five of those signed following its October Investor Day. Despite this growing commercial interest and active facility rollout pipeline, the company anticipates incurring around $183 million in expenses through 2026 alongside minimal revenue as it continues scaling its operations and deploying its robotic systems into real-world warehousing environments.",
+    "whyItMatters": "This early-stage commercial rollout shows humanoid robots are moving closer to warehouse floors, though large-scale adoption remains costly.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/"
+  },
+  {
+    "headline": "Tesla Seeks California Permit for Driverless Testing",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "use_case",
+    "status": "news",
+    "date": "2026-12-16",
+    "summary": "Tesla has submitted an application for a driverless testing permit in California, marking the second step in the regulatory process required to launch a commercial robotaxi service in the state. The application initiates a review phase overseen by local transit and state regulatory authorities to evaluate vehicle safety and autonomous capabilities before any public passenger operations can begin.",
+    "whyItMatters": "This early-stage move could eventually introduce autonomous fleet alternatives for urban logistics and local freight transport.",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+  },
+  {
+    "headline": "Boston Dynamics and Veho test robot last-mile delivery",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "use_case",
+    "status": "news",
+    "date": "2026-12-15",
+    "summary": "Boston Dynamics is partnering with delivery firm Veho to explore using its Spot quadruped robot for last-mile delivery tasks. The collaboration involves human delivery drivers helping train and guide the robot through real-world delivery scenarios to address ongoing technical and economic challenges in automated logistics. This early-stage pilot builds on nearly a decade of previous delivery experiments by the robotics company, testing whether legged robots can successfully navigate complex pedestrian environments and residential drop-offs.",
+    "whyItMatters": "This early-stage pilot could eventually offer a new way to handle complex last-mile drop-offs using legged robots.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/"
+  },
+  {
+    "headline": "ABB opens robot control to mainstream AI languages",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "technology",
+    "status": "news",
+    "date": "2026-12-15",
+    "summary": "ABB has launched a software tool called OmniCore RobotDriver that allows software developers to use standard programming languages like C++, Python, and ROS 2 to control its industrial robots. The system also collects motion data from the robots, which developers can use to train artificial intelligence models. By bridging the gap between traditional industrial robotics and modern AI development, the tool aims to make it easier to integrate advanced automation into industrial environments without requiring proprietary programming knowledge.",
+    "whyItMatters": "This could eventually make warehouse and factory robots easier to program and adapt using modern AI, though it remains a developer-focused tool.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/"
+  },
+  {
+    "headline": "Pixmo robots handle trailer unloading and palletization",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "use_case",
+    "status": "news",
+    "date": "2026-12-15",
+    "summary": "At Saddle Creek’s facility, mobile manipulator robots named Pixmo are performing two distinct warehouse tasks: unloading trailers and building pallets. By using identical machines for both jobs, the facility gains a more flexible robotic workforce that can shift between heavy inbound and outbound labor as needed.",
+    "whyItMatters": "This deployment could help warehouses smooth labor bottlenecks by using the same robots across multiple heavy material handling tasks.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/"
+  },
+  {
+    "headline": "FedEx deploys new AI and robotics to handle holiday surges",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "use_case",
+    "status": "news",
+    "date": "2026-12-14",
+    "summary": "FedEx is integrating advanced robotics and artificial intelligence technologies across its operations to manage the massive volume of packages during the holiday peak season. These systems assist with sorting and handling parcels to improve speed and efficiency within fulfillment and shipping networks when package volumes spike.",
+    "whyItMatters": "This real-world deployment shows how AI and robotics can help logistics networks manage peak-season surges more reliably.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/"
+  },
+  {
     "headline": "Securing software supply chains against autonomous AI coding agents",
     "continent": "Global",
     "country": "Multiple",
