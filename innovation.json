@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Securing software supply chains against autonomous AI coding agents",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-14",
+    "summary": "Researchers proposed a new security standard item for checking software packages before autonomous AI coding agents install them. Because AI agents can hallucinate package names or pull in vulnerable dependencies deep within a tree, the team designed a reference implementation called nlip-depsguard. This tool uses a policy-based guard at the agent's tool boundary to allow, warn, or block installations without relying on language models.",
+    "whyItMatters": "This early-stage research could help prevent software supply chain breaches caused by autonomous AI development tools.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.23238v1"
+  },
+  {
+    "headline": "VSGuard detects malicious IDE extensions using virtual-time sandboxes",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-14",
+    "summary": "Researchers have developed VSGuard, a tool designed to catch malicious extensions in software development environments like VS Code. Because these extensions often run with full operating-system privileges, spotting malware is difficult using standard scanning methods. VSGuard combines static call-shape analysis with a specialized Node.js sandbox that features a 366-day virtual clock and taint tracking to uncover hidden or delayed malicious behavior. Tested on thousands of extensions, the two-stage detector aims to reduce false positives and improve security for software supply chains.",
+    "whyItMatters": "This early-stage research could help software supply chains block malicious developer tools before they compromise source code.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.22547v1"
+  },
+  {
     "headline": "Kodiak AI launches driverless commercial trucking routes for Ikea",
     "continent": "North America",
     "country": "United States",
