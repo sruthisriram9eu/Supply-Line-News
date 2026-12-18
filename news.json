@@ -1,5 +1,125 @@
 [
   {
+    "headline": "Kuehne+Nagel Acquires FREJA to Expand Nordic Network",
+    "continent": "Europe",
+    "country": "Denmark",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Global logistics provider Kuehne+Nagel has signed an agreement to acquire the entirety of Danish transport and logistics group FREJA Transport & Logistics Holding A/S. The transaction aims to enhance Kuehne+Nagel's European road freight capabilities and significantly broaden its operational footprint across Nordic markets. The planned acquisition is designed to address coverage gaps within the company's existing regional distribution network.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/kuehnenagel-to-acquire-freja-to-strengthen-nordic-logistics-network/"
+  },
+  {
+    "headline": "GEODIS and sennder launch electric freight route in Europe",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-18",
+    "summary": "Logistics providers GEODIS and sennder have established a fully electrified road freight corridor for Castrol, linking warehousing sites in Belgium with a destination in Germany. This cross-border initiative transitions Castrol's heavy-duty transport operations from traditional diesel trucks to battery-electric vehicles, marking a significant milestone in regional supply chain sustainability and green logistics deployment across Western Europe.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/geodis-and-sennder-launch-electric-freight-corridor-between-belgium-and-germany/"
+  },
+  {
+    "headline": "Renewi receives transition funding for Amsterdam biogas facility",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "category": "sustainability",
+    "date": "2026-12-18",
+    "summary": "Renewi has secured support from the Port of Amsterdam transition fund to upgrade its biogas and digestate buffer tanks. The project aims to enhance processing efficiency for organic waste byproducts while lowering methane emissions at the port-based facility, contributing to reduced environmental impact and cleaner operations within the regional waste management and energy supply chain.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/port-of-amsterdams-transition-fund-awards-for-biogas-facility-improvement/"
+  },
+  {
+    "headline": "NYC Council Passes Amazon-Directed Delivery Protection Act",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "The New York City Council has successfully approved the Delivery Protection Act following a prolonged legislative effort that drew significant attention from labor groups. Attention now shifts toward the practical execution and enforcement of the new regulations, which are expected to face a complex and difficult rollout. The measure specifically targets major e-commerce operations in the region, introducing new oversight and compliance requirements for last-mile delivery networks operating within the metropolitan area.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road"
+  },
+  {
+    "headline": "Container shipping faces oversupply threat by 2027 and 2028",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-17",
+    "summary": "Record vessel deliveries and the anticipated resumption of routes through the Suez Canal are projected to disrupt the supply and demand balance within the container shipping sector by 2027 and 2028. Even with anticipated annual cargo volume growth reaching up to 5 percent, industry analysis indicates that overall vessel demand will decline below 2026 levels. This impending capacity surplus poses strategic challenges for global logistics networks and ocean freight rates as carriers manage excess fleet capacity.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/bimco-warns-of-significant-container-shipping-oversupply-in-2027-and-2028/"
+  },
+  {
+    "headline": "Mideast-China VLCC freight rates drop amid oversupply",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-17",
+    "summary": "Very Large Crude Carrier freight rates on the Middle East Gulf to China route experienced a sharp weekly decline, falling to $22.31 per barrel. Market analysts attribute the downward movement to a combination of vessel oversupply and a diminishing geopolitical risk premium following an earlier pipeline-attack spike. Despite the significant drop, reaching the lowest level since early September, industry observers view the shift as a market correction rather than an indicator of underlying structural weakness in maritime logistics.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/mideast-gulf-freight-a-correction-not-a-collapse/"
+  },
+  {
+    "headline": "Tanker Fleet Expands Amid Ageing Tonnage and Sanctions",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-17",
+    "summary": "The global tanker sector is experiencing rapid orderbook growth projected to expand the fleet significantly through 2029. However, industry analysts note that an aging existing fleet, sluggish vessel recycling rates, and the presence of sanctioned tonnage are creating complex challenges for future maritime supply dynamics. Shipbrokers highlight that these factors mark a transition period for maritime logistics following years of constrained newbuilding activity.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/tanker-fleet-expansion-accelerates-as-ageing-tonnage-raises-renewal-challenges/"
+  },
+  {
+    "headline": "IMO delays net-zero framework agreement to 2027",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-17",
+    "summary": "Recent discussions by the International Maritime Organization regarding a comprehensive net-zero framework failed to yield a final agreement. Although the parties could not reach an immediate consensus during the latest session, the greenhouse gas working group managed to outline a revised framework. This updated proposal is scheduled for release in January 2027 alongside a newly established timeline for ongoing environmental negotiations within the global shipping sector.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/imo-no-net-zero-framework-agreement-but-prospects-of-a-new-compromise-in-2027/"
+  },
+  {
+    "headline": "Diptyque Partners with Vela for Wind-Powered U.S. Freight",
+    "continent": "Europe",
+    "country": "France",
+    "category": "sustainability",
+    "date": "2026-12-17",
+    "summary": "Luxury fragrance brand Diptyque has announced a partnership with French maritime operator Vela to transport a portion of its transatlantic cargo using wind-powered trimarans. Set to launch in April 2027 when Vela's commercial line opens, this logistics strategy aims to significantly reduce carbon emissions. According to the initiative, the wind-powered transport method will achieve a carbon footprint nearly ten times lower than traditional container shipping, reflecting a growing industry focus on sustainable supply chain operations and eco-friendly freight alternatives.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/diptyque-sets-sail-for-the-u-s-with-vela/"
+  },
+  {
+    "headline": "Container and dry bulk freight markets start 2027 with mixed momentum",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-17",
+    "summary": "Dry bulk and container freight markets head into 2027 driven largely by route disruptions, tight vessel availability, cargo timing, and operational inefficiencies rather than robust fundamental demand growth. While dry bulk sectors have staged an uneven recovery from earlier seasonal lows, both maritime segments demonstrate how supply chain bottlenecks and logistical constraints can significantly elevate freight rates independently of broader economic trade expansion.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/dry-container-freight-markets-enter-2027-with-momentum-not-conviction/"
+  },
+  {
+    "headline": "Surging ship deliveries threaten future container balance",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-17",
+    "summary": "BIMCO projects that unprecedented vessel deliveries combined with the eventual resumption of voyages through the Suez Canal will severely disrupt the container shipping market balance by 2027 and 2028. Despite anticipated annual cargo volume growth of three to five percent, overall fleet demand is expected to decline relative to 2026 levels as capacity significantly outpaces requirements, driven by the combination of high delivery volumes and normalized routing paths.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/record-high-ship-deliveries-dominate-market-outlook/"
+  },
+  {
+    "headline": "US-Mexico Freight Faces Uncertainty After G20 Without Trade Deal",
+    "continent": "North America",
+    "country": "Mexico",
+    "category": "international_relations",
+    "date": "2026-12-17",
+    "summary": "Manufacturers maintain their expansion efforts within Mexico, yet ongoing tariff ambiguity and unresolved trade matters threaten to deter new market entrants, according to industry specialists. This lack of resolution at the G20 summit leaves cross-border logistics and freight operations bracing for potential volatility as businesses weigh regulatory risks against nearshoring benefits.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty"
+  },
+  {
     "headline": "Precious Shipping expands into tankers with $182.4m vessel buy",
     "continent": "Asia",
     "country": "Thailand",
@@ -1980,16 +2100,6 @@
     "sourceUrl": "https://container-news.com/sitc-shifts-slot-allocation-to-ones-new-jtv-service/"
   },
   {
-    "headline": "Maersk Expands Capacity on MECL Service with Larger Vessels",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "Maersk is increasing capacity on its MECL trade route connecting the United States, India, and the Middle East. The carrier is replacing vessels of approximately 6,000 TEU capacity with seven larger containerships averaging 9,000 TEU. These newly deployed ships are currently undergoing reflagging and renaming processes to maintain the route's use of United States-flagged tonnage, enhancing overall cargo capacity and operational scale for this key international shipping corridor.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/maersk-upgrades-mecl-service-with-larger-us-flagged-containerships/"
-  },
-  {
     "headline": "Darwin Port posts lower 2026 financial results",
     "continent": "Oceania",
     "country": "Australia",
@@ -2038,16 +2148,6 @@
     "summary": "The World Trade Bridge in Laredo, Texas, has prolonged its Saturday commercial operating hours for an additional 90-day period. This pilot extension relies on ongoing growth in cross-border freight traffic between the United States and Mexico. Authorities and regional stakeholders are monitoring cargo volumes to determine if the temporary adjustment to operating schedules should become a permanent measure to alleviate congestion and support international trade flows across the border.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth"
-  },
-  {
-    "headline": "Warehousing Costs Rise to Pandemic Levels Amid Capacity Crunch",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "storage_distribution",
-    "date": "2026-12-13",
-    "summary": "Storage pricing has climbed back to levels last seen during the pandemic as available capacity contracts across the market. This tightening of physical infrastructure is projected to exert sustained pressure on freight transportation networks and overall supply chain operations for the next several years, influencing strategic planning well into 2027.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks"
   },
   {
     "headline": "Tropical Shipping Reduces US-Virgin Islands Bunker Surcharge",
@@ -2140,16 +2240,6 @@
     "sourceUrl": "https://container-news.com/why-doubts-will-mostly-speed-up-the-near-term-bypass-projects/"
   },
   {
-    "headline": "Asia-North America container shipping volumes surge in October",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-12",
-    "summary": "Container shipping volumes moving from Asia to North America hit their highest monthly point since early 2024 during October 2026, touching approximately 2.15 million TEUs according to industry data. However, return cargo flows from North America back to Asia remained weak, causing the transpacific trade imbalance to widen further. This growing asymmetry highlights ongoing challenges in equipment positioning and network balancing for ocean carriers operating across the Pacific trade lanes.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/transpacific-container-trade-imbalance-widens-as-asia-north-america-volumes-strengthen/"
-  },
-  {
     "headline": "ONE Opens Stowage Planning Office in Busan, South Korea",
     "continent": "Asia",
     "country": "South Korea",
@@ -2208,26 +2298,6 @@
     "summary": "Members of ILWU Local 26 have successfully ratified a new collective bargaining agreement with the Pacific Maritime Association. This development concludes a contentious labor dispute that had previously posed potential disruptions to cargo movement and operations at the busiest port complex in the United States, securing operational continuity for major maritime trade gateways in Southern California.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay"
-  },
-  {
-    "headline": "IMO Advisers Propose New Methane Emissions Factors for Marine Fuels",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "sustainability",
-    "date": "2026-12-11",
-    "summary": "Scientific advisers to the International Maritime Organization have proposed updated default upstream emissions factors for fossil LNG and e-methane, alongside revisions to methane-slip default factors for LNG engines. The recommendations stem from the latest gathering of the GESAMP Working Group focused on evaluating the life cycle greenhouse gas intensity of marine fuels. These suggested changes aim to better align regulatory assessments with actual environmental performance across maritime supply chains as the industry navigates decarbonization mandates and alternative fuel adoption.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/imo-experts-recommend-new-emissions-factors-for-methane-based-marine-fuels/"
-  },
-  {
-    "headline": "Drewry World Container Index Shows Slight Increase",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-11",
-    "summary": "The widely referenced Drewry World Container Index ticked slightly upward last week, according to the latest market assessment. Serving as a crucial independent benchmark for index-linked ocean freight contracts, the index provides vital visibility into global shipping rates. Supply chain procurement and logistics teams rely on these assessments to navigate pricing trends and manage ocean freight expenditures across major international trade lanes, offering essential market data for ongoing freight negotiations and operational planning.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/"
   },
   {
     "headline": "UK Funds Study on Nuclear-Powered Marine Fuel Production",
@@ -2510,16 +2580,6 @@
     "sourceUrl": "https://www.aircargonews.net/cargo-airport/2026/12/gatwick-announces-7bn-investment-and-aims-for-dual-runways-by-2035/"
   },
   {
-    "headline": "DP World Expands Mexican Airfreight with Avocado Shipments",
-    "continent": "North America",
-    "country": "Mexico",
-    "category": "logistics",
-    "date": "2026-12-11",
-    "summary": "DP World is scaling up its airfreight forwarding operations in Mexico by launching regular avocado shipments to Dubai and Kuwait. Following the initial departure on October 1, the company now facilitates near-daily deliveries to Dubai alongside consistent exports to Kuwait. These operations utilize secure cargo capacity managed by the logistics provider to transport the premium produce to Middle Eastern markets.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/freight-forwarder/2026/12/dp-world-expands-airfreight-operations-in-mexico-by-moving-avocados/"
-  },
-  {
     "headline": "Cathay Cargo Expands IATA ONE Record Standard to Hong Kong PCS",
     "continent": "Asia",
     "country": "China",
@@ -2648,16 +2708,6 @@
     "summary": "A recent cyber incident affecting a major Australian retailer has shifted from a consumer data breach to an operational disruption. Distribution centers in Victoria and New South Wales were forced to process orders manually following the attack on customer databases. Industry legal experts warn that transport operators and freight forwarders must carefully review their contracts, liability clauses, and operational resilience measures to handle potential technological disruptions and supply chain delays effectively.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/alison-cusack-clean-up-in-aisle-cyber-what-the-woolworths-hack-means-for-freight-contracts/"
-  },
-  {
-    "headline": "Amazon pilots delivery-assist robots in Texas facilities",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-10",
-    "summary": "Amazon is evaluating early-stage robotic technology designed to assist delivery drivers during their routes in Texas. The retailer notes that the innovation remains in the preliminary development phase, with potential applications aimed at enhancing worker safety and operational efficiency during the final leg of fulfillment. Further rollout details have not yet been established as testing continues.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/"
   },
   {
     "headline": "Dutch and German rail managers automate border train handovers",
@@ -3878,25 +3928,5 @@
     "summary": "The global shipping sector is heading toward prolonged uncertainty regarding both trading routes and environmental regulations. Recent negotiations at the International Maritime Organization headquarters in London stalled as disagreements prevented the adoption of the Net-Zero Framework. Disputes over decarbonization legislation and future fuel standards continue to delay critical environmental milestones for the maritime industry, exacerbating the lack of regulatory clarity for international shipping operations worldwide.",
     "sourceName": "Splash247",
     "sourceUrl": "https://splash247.com/splash-wrap-another-year-of-uncertainty-beckons/"
-  },
-  {
-    "headline": "China's export growth fuels open-hatch bulker fleet expansion",
-    "continent": "Asia",
-    "country": "China",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "China's rising exports of dry bulk and breakbulk goods are stimulating a resurgence in open-hatch bulker capacity. Recent industry research indicates a growing fleet of large open-hatch vessels, a trend that is increasingly overlapping traditional shipping categories to accommodate evolving trade patterns and cargo demands in the maritime logistics sector.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/open-hatch-bulker-capacity-set-to-double/"
-  },
-  {
-    "headline": "China limestone export surge creates demand for dry bulk vessels",
-    "continent": "Asia",
-    "country": "China",
-    "category": "international_relations",
-    "date": "2026-12-04",
-    "summary": "China has rapidly emerged as a major global limestone exporter, loading over seven million tonnes for international markets during the first eleven months of 2026. This massive volume increase represents a dramatic shift from minimal export levels recorded in the previous year. The trade growth is providing substantial new employment opportunities for panamax and kamsarmax dry bulk vessels, while ongoing geopolitical conflict in the Middle East simultaneously reshapes traditional shipping routes and global dry bulk trade patterns.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/chinas-limestone-export-boom-opens-new-trade-for-panamaxes/"
   }
 ]
