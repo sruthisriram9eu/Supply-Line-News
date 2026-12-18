@@ -1,5 +1,195 @@
 [
   {
+    "headline": "CEVA Logistics Expands Vehicle Network in Chile via Three Deals",
+    "continent": "South America",
+    "country": "Chile",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "CEVA Logistics has finalized three strategic acquisitions in Chile to enhance its finished vehicle logistics capabilities across Latin America. The transactions include securing full ownership of a former joint venture and expanding regional inland transportation and vehicle storage operations. This growth reinforces the company's regional footprint and operational capacity within the automotive transport sector.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/ceva-logistics-expands-latin-american-vehicle-logistics-network-with-three-acquisitions-in-chile/"
+  },
+  {
+    "headline": "IAG Cargo to Double Australian Capacity with Melbourne Route",
+    "continent": "Oceania",
+    "country": "Australia",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "IAG Cargo has announced plans to launch a new daily route connecting London Heathrow and Melbourne through Kuala Lumpur, starting January 2027. This addition will work alongside the existing daily service to Sydney running via Singapore. As a result, the company will double its total weekly frequencies connecting the UK to the Australian market from seven to fourteen. The expansion aims to enhance international freight capacity and improve connectivity for supply chains operating between Europe and the Oceania region.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/iag-cargo-doubles-australian-services-with-new-daily-melbourne-route/"
+  },
+  {
+    "headline": "Asia Container Schedule Reliability Rises to 34.3% in October",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Vessel schedule reliability in Asia experienced a second consecutive monthly increase, reaching 34.3 percent in October following a period of heavy port congestion. This recovery follows reliability figures of 32.1 percent in August and 32.6 percent in September. Additionally, the average wait time for delayed vessel arrivals decreased, dropping to 6.21 days. This stabilization indicates gradual operational improvements across regional maritime networks and international trade corridors after widespread logistical bottlenecks.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/sea-intelligence-oct-2026-asia-reliability-improves-to-34-3/"
+  },
+  {
+    "headline": "Italy integrates ports and energy in logistics strategy",
+    "continent": "Europe",
+    "country": "Italy",
+    "category": "international_relations",
+    "date": "2026-12-18",
+    "summary": "Italy is implementing a strategic initiative to cement its position within the developing international logistics network by combining port infrastructure, nuclear power, and shipbuilding capabilities. This node-capture approach aims to make the nation an indispensable hub for maritime trade and supply chain operations, aligning critical industrial sectors with overarching trade connectivity goals to secure long-term economic and geopolitical influence across regional and global transport corridors.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/explainer-italys-node-capture-strategy/"
+  },
+  {
+    "headline": "Maersk updates peak season surcharges for Far East Asia to Oman",
+    "continent": "Middle East",
+    "country": "Oman",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Container shipping major Maersk has adjusted its Peak Season Surcharge rates for cargo moving from multiple Far East Asian origins to Oman. The revised fees are scheduled to take effect at the beginning of January 2027. Most originating markets across Asia will implement the updated charges on January 1, while shipments originating specifically from South Korea face a rollout date of January 3, 2027. This adjustment impacts freight cost structures for shippers operating along this major regional maritime trade corridor.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersk-revises-peak-season-surcharge-from-far-east-asia-to-oman/"
+  },
+  {
+    "headline": "CMA CGM Introduces MIDAS 3 Shipping Service",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Maritime carrier CMA CGM has established a new fortnightly maritime route called the MIDAS 3 service, designed to link the Indian subcontinent directly with West and Central Africa. Managed entirely by the company, this addition provides expanded shipping capacity and direct port connections to several nations, including Angola, Cameroon, Côte d'Ivoire, and the Republic of Congo, thereby enhancing regional trade infrastructure between South Asia and African markets.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/cma-cgm-launches-midas-3-service-connecting-indian-subcontinent-and-west-africa/"
+  },
+  {
+    "headline": "MSC announces Far East to Europe and Mediterranean FAK rate hikes",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Mediterranean Shipping Company has adjusted its Freight All Kinds tariff rates for cargo moving from the Far East into Northern Europe, the Mediterranean, North Africa, and the Black Sea regions. The revised pricing structure is scheduled to take effect at the beginning of January and will remain in place until subsequent notice. This adjustment impacts major maritime shipping lanes connecting Asian manufacturing hubs with European and neighboring import markets.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/msc-raises-far-east-freight-rates-to-europe-north-africa-and-black-sea-for-january/"
+  },
+  {
+    "headline": "CMA CGM expands shipping network to Afungi in Mozambique",
+    "continent": "Africa",
+    "country": "Mozambique",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Container shipping major CMA CGM has announced the expansion of its global network to include Afungi in Mozambique, driven by regional services designed to support a major liquefied natural gas project. Starting in December 2026, the port will be linked to the carrier's broader network utilizing regional hubs in Mombasa and Nacala. This strategic maritime integration aims to bolster logistics infrastructure and support industrial development in the area by improving cargo connectivity and supply chain capabilities for regional energy projects.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/cma-cgm-expands-shipping-network-to-afungi-in-mozambique/"
+  },
+  {
+    "headline": "Nord Gas Solutions to supply LNG systems for new bunker vessel",
+    "continent": "Asia",
+    "country": "China",
+    "category": "procurement",
+    "date": "2026-12-18",
+    "summary": "Nord Gas Solutions has secured a contract to equip a new 12,000-cubic-meter liquefied natural gas bunkering vessel with its proprietary Cargo Handling and Fuel Gas Supply systems. The vessel is currently under construction at Nantong CIMC Sinopacific Offshore & Engineering in China, commissioned by a domestic shipowner. This booking was officially recorded in the supplier's order book for the fourth quarter of 2026, reinforcing its ongoing involvement in marine gas supply chain infrastructure.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/nord-gas-solutions-selected-to-supply-lng-cargo-handling-and-fuel-gas-supply-systems-for-a-new-12k-lng-bunkering-vessel/"
+  },
+  {
+    "headline": "Imported iron ore margins slip back into negative territory",
+    "continent": "Asia",
+    "country": "China",
+    "category": "procurement",
+    "date": "2026-12-18",
+    "summary": "Profit margins for imported iron ore have dropped back into losses following a decrease in spot prices. Persistent market rumours and mixed sentiment between bullish and bearish participants have kept futures trading directionless. Consequently, most industry players have adopted a cautious approach, choosing to stay on the sidelines as market volatility continues to disrupt standard procurement and pricing strategies within the sector.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/imported-iron-ore-margin-returns-to-loss-as-rumours-keep-market-cautious-shanghai-metals-market-smm/"
+  },
+  {
+    "headline": "Container freight rates from India climbing amid surging export volumes",
+    "continent": "Asia",
+    "country": "India",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Container shipping prices originating from India are projected to increase across major trade lanes heading toward the Persian Gulf and western destinations. Following a brief period of stability, ocean carriers are reintroducing general rate hikes and peak season surcharges. This upward pricing pressure is being driven by strong growth in export volumes from the region, prompting leading shipping lines to publish new tariff increases set to take effect shortly.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/"
+  },
+  {
+    "headline": "Container spot rates surge on Asia-Europe trade lanes",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Ocean shipping lines successfully implemented mid-week price hikes, driving double-digit weekly increases in spot freight rates for Asia-Europe and Asia-Mediterranean routes. According to industry tracking, the Shanghai to Rotterdam and Shanghai to Genoa legs experienced significant gains as carrier surcharges took effect alongside accelerating booking volumes.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
+  },
+  {
+    "headline": "Pre-CNY Shipping Rush Threatens Container Port Congestion",
+    "continent": "Asia",
+    "country": "China",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Surging Chinese exports and tightening vessel capacity are driving concerns over a traditional pre-Chinese New Year shipping rush, which threatens to worsen congestion across already strained container networks. As manufacturers prepare for the annual holiday shutdown, short-term freight rates on major east-west trade routes are experiencing significant upward pressure. Industry analysts note a substantial double-digit year-over-year increase in containerized exports from China, amplifying the risk of widespread supply chain disruptions and delays ahead of the February holiday.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/"
+  },
+  {
+    "headline": "Digital Freight Forwarder Forto Files for Insolvency",
+    "continent": "Europe",
+    "country": "Germany",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Berlin-based digital freight forwarding unicorn Forto has filed for insolvency after running out of money. Audited accounts reveal the company accumulated significant losses totaling €154 million across 2021 and 2022. This financial collapse occurred while traditional forwarding companies were experiencing record-high profitability. The situation highlights deep economic challenges within the digital freight forwarding sector as high valuations clash with substantial operational losses.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/after-forto-how-a-2-1bn-freight-unicorn-ran-out-of-money/"
+  },
+  {
+    "headline": "EU Expands Russia Sanctions and Extends Ukraine Road Deal",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2026-12-18",
+    "summary": "European regulators have introduced a new round of trade sanctions against Russia, banning the transit of specific industrial goods and extending the EU-Ukraine road transport agreement through 2029. These measures continue to significantly impact European transport networks, adding complexity to east-west supply chain operations for forwarders. Meanwhile, regional hauliers have raised concerns regarding potential competition from lower-cost transport providers as trade routes adapt to ongoing geopolitical tensions and regulatory changes stemming from the conflict.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns/"
+  },
+  {
+    "headline": "Core Producer Prices Rise 4.9% Amid Tariffs and AI Shocks",
+    "continent": "North America",
+    "country": "United States",
+    "category": "international_relations",
+    "date": "2026-12-18",
+    "summary": "Core producer prices increased by 4.9 percent, driven by ongoing tariff pressures and supply chain disruptions linked to the artificial intelligence sector. Leadership from the Federal Reserve Bank of New York noted that inflationary pressures remain persistently elevated, with risks skewed toward further increases. This economic climate highlights the continued cost burdens impacting production networks, sourcing operations, and broader industrial pricing strategies as businesses navigate trade barriers and technological demand shifts.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/"
+  },
+  {
+    "headline": "Campbell's Faces Rising Freight Costs Amid Driver Shortage",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Food manufacturer Campbell experienced transportation expenses that surpassed initial double-digit growth forecasts during the first quarter. According to the company's executive leadership, ongoing challenges related to the truck driver shortage are the primary driver behind these escalated freight costs, impacting the firm's overall logistics budget and operational expenditures at the start of the fiscal period.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/"
+  },
+  {
+    "headline": "Moody's Upgrades PS Logistics Outlook to Positive",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Credit rating agency Moody's has revised its outlook for flatbed carrier PS Logistics from stable to positive. This upward adjustment is driven by favorable pricing dynamics within the flatbed sector and a slight increase in cargo demand. The financial assessment highlights the carrier's strengthening market position amid evolving freight conditions, reflecting broader resilience in specialized heavy-haul and open-deck transportation segments.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength"
+  },
+  {
+    "headline": "CMA CGM Invests $1B in Los Angeles Terminal Expansion",
+    "continent": "North America",
+    "country": "United States",
+    "category": "storage_distribution",
+    "date": "2026-12-18",
+    "summary": "CMA CGM and Fenix Marine Services have announced a $1 billion investment project to expand Pier 300 at the Port of Los Angeles. The initiative focuses on upgrading the marine terminal infrastructure to be fully electric, aiming to enhance cargo handling capabilities while improving environmental sustainability at one of North America's busiest maritime gateways.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles"
+  },
+  {
     "headline": "PTTEP sets 2028 target for Malaysian offshore gas fields",
     "continent": "Asia",
     "country": "Malaysia",
@@ -2240,26 +2430,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/latin-americas-growing-crude-exports-set-to-boost-global-tanker-demand/"
   },
   {
-    "headline": "Asia-US Container Freight Rates Decline Further",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "Container shipping rates from East Asia and China to the United States experienced a continued downward trajectory. Rates heading to the West Coast settled between $6,382 and $6,995 per forty-foot equivalent unit, while shipments bound for the East Coast ranged from $7,386 to $9,525 per FEU. In contrast, maritime shipping rates for liquid chemical tankers originating from the US Gulf remained stable or saw upward movement during the same period, reflecting divergent conditions across different sectors of the freight market.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/asia-us-container-rates-continue-falling-liquid-tanker-rates-ex-us-gulf-stable-to-higher/"
-  },
-  {
-    "headline": "Capesize Dry Bulk Market Faces Volatile Week and Correction",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "The Capesize dry bulk shipping sector experienced significant market fluctuations during the week, starting with a brief recovery before shifting into a downward correction. Regional demand in the Pacific was initially supported by active mining companies and market operators. Despite a promising start with steady activity, shipping rates ultimately declined as the week concluded, reflecting shifting market dynamics across key maritime trade routes.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/dry-bulk-market-capesizes-experienced-a-volatile-week/"
-  },
-  {
     "headline": "Asian bunker fuel demand projected to rise by 2027",
     "continent": "Asia",
     "country": "Multiple",
@@ -2430,16 +2600,6 @@
     "sourceUrl": "https://container-news.com/arkas-to-launch-greece-algeria-service-and-reduce-sas-frequency/"
   },
   {
-    "headline": "Port of Long Beach Projecting Record 10 Million TEU in 2026",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-12",
-    "summary": "The Port of Long Beach is projected to cross the ten million TEU threshold in annual container throughput for the first time, surpassing its prior volume record set in the previous year. Container traffic throughout the year has outpaced earlier performance levels despite ongoing volatility and uncertainty regarding United States trade policies and tariff structures.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/port-of-long-beach-set-to-surpass-10-million-teu-in-2026/"
-  },
-  {
     "headline": "US Hormuz Transit Stance Accelerates Regional Bypass Projects",
     "continent": "Middle East",
     "country": "Multiple",
@@ -2490,26 +2650,6 @@
     "sourceUrl": "https://container-news.com/cnc-adds-subic-bay-to-revamped-jtx-service/"
   },
   {
-    "headline": "US Rail Traffic Surges 7.7% in Week 48 on Intermodal Growth",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-11",
-    "summary": "United States rail traffic experienced a significant 7.7% year-over-year increase during the forty-eighth week of the year. This upward trajectory in freight movement was primarily driven by substantial double-digit gains in intermodal volume units alongside steady increases in traditional carloads, reflecting robust activity across the domestic rail network.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/rail-volumes-climb-7-7-in-week-48-led-by-double-digit-intermodal-growth"
-  },
-  {
-    "headline": "ILWU Local 26 watchmen approve new contract at LA-Long Beach ports",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-11",
-    "summary": "Members of ILWU Local 26 have successfully ratified a new collective bargaining agreement with the Pacific Maritime Association. This development concludes a contentious labor dispute that had previously posed potential disruptions to cargo movement and operations at the busiest port complex in the United States, securing operational continuity for major maritime trade gateways in Southern California.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay"
-  },
-  {
     "headline": "UK Funds Study on Nuclear-Powered Marine Fuel Production",
     "continent": "Europe",
     "country": "United Kingdom",
@@ -2528,16 +2668,6 @@
     "summary": "Anemoi Marine Technologies has successfully integrated two distinct Rotor Sail systems onto a newly constructed bulk carrier operated by MOL Drybulk in Japan. This installation represents a pioneering milestone in the maritime sector, combining multiple wind-assisted propulsion technologies on a single commercial vessel. The initiative aims to enhance fuel efficiency and reduce carbon emissions across the carrier's operations, supporting broader industry efforts toward sustainable ocean freight and maritime decarbonization.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/anemoi-marine-technologies-combines-two-different-types-of-wind-assisted-propulsion-on-japanese-vessel-in-world-first/"
-  },
-  {
-    "headline": "Amazon scales up same-day fresh grocery delivery network",
-    "continent": "North America",
-    "country": "United States",
-    "category": "storage_distribution",
-    "date": "2026-12-11",
-    "summary": "Amazon has significantly broadened its fast delivery capabilities for fresh groceries by scaling the service into hundreds of new markets over the past year. To support this fulfillment expansion and improve customer accessibility, the e-commerce giant integrated a dedicated grocery shopping tab directly into its primary mobile application and website platforms, streamlining the ordering experience for perishables.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/"
   },
   {
     "headline": "CMT Orders Four New Newcastlemax Vessels",
@@ -3808,105 +3938,5 @@
     "summary": "Pacific International Lines has christened the Kota Berjaya, marking the introduction of its inaugural 9,000 TEU liquefied natural gas dual-fuel vessel. Built at the Hudong-Zhonghua Shipyard in Shanghai, the ship is the first delivered out of an order for seven similar vessels. This addition supports the company's broader fleet modernization initiative aimed at updating its maritime transport assets and improving operational efficiency across its trade routes.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/pil-names-first-of-seven-9000-teu-lng-dual-fuel-containerships/"
-  },
-  {
-    "headline": "Germany Opens Rastatt Tunnel to Ease Rhine-Alpine Freight Bottleneck",
-    "continent": "Europe",
-    "country": "Germany",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "Germany has officially inaugurated the long-awaited Rastatt tunnel, successfully resolving a critical two-track bottleneck along the vital Rhine Valley railway line situated between Karlsruhe and Offenburg near Strasbourg. This infrastructure upgrade is expected to significantly improve rail freight capacity and fluidity along the major European corridor, enhancing transit times and network reliability for international logistics operators moving goods across the region.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/12/04/rastatt-tunnel-finally-opens-clearing-a-rhine-alpine-freight-bottleneck/"
-  },
-  {
-    "headline": "Bulgarian rail safety questioned after dual derailments",
-    "continent": "Europe",
-    "country": "Bulgaria",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "Bulgarian freight rail reliability faced severe scrutiny following two separate derailment incidents occurring on the same day. An accident involving a cargo train transporting ammonium nitrate in the eastern region of the country disrupted critical rail corridors connecting to the major port of Varna for several days. These incidents highlight pressing infrastructure and operational vulnerabilities within the national rail network, impacting domestic cargo movement and freight logistics efficiency.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/12/04/two-derailments-in-a-single-day-put-bulgarian-rail-safety-in-doubt/"
-  },
-  {
-    "headline": "German Rhine Railway Reopens to Freight",
-    "continent": "Europe",
-    "country": "Germany",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "Freight rail operations are scheduled to restart on the renovated right-bank Rhine railway corridor between Troisdorf and Wiesbaden starting mid-December. Following the initial reopening of the line, regular freight services will gradually resume across this critical transport route, enhancing rail logistics capacity and freight flow efficiency through the region.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/12/04/freight-trains-return-to-germanys-right-bank-rhine-line-from-11-december/"
-  },
-  {
-    "headline": "Paris rail freight terminal remains unused due to parked vehicles",
-    "continent": "Europe",
-    "country": "France",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "A rail freight terminal situated near central Paris has failed to process any cargo operations despite being completed nearly eight years ago. The facility remains blocked due to the presence of parked maintenance vehicles occupying the site, preventing the integration of rail freight into the urban logistics network and delaying the anticipated shift of goods transport from road to rail within the capital region.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/12/04/parked-maintenance-vehicles-keep-freight-trains-out-of-central-paris-terminal/"
-  },
-  {
-    "headline": "Logistics UK Urges Freight Focus in Heathrow Expansion",
-    "continent": "Europe",
-    "country": "United Kingdom",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "Logistics UK has raised concerns that the Department for Transport's draft Heathrow Expansion Policy Statement overlooks the critical role of air cargo in economic growth. The organization emphasizes that expanding the airport offers a vital opportunity to alleviate capacity bottlenecks and enhance international trade connections for businesses. However, it argues that current policy frameworks must explicitly address and integrate freight operations to fully support commercial supply chains and maximize the economic benefits of the infrastructure project.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/insights/2026/12/logistics-uk-heathrow-expansion-must-consider-role-of-freight/"
-  },
-  {
-    "headline": "IMO Postpones Marine Net-Zero Framework Adoption",
-    "continent": "Europe",
-    "country": "United Kingdom",
-    "category": "sustainability",
-    "date": "2026-12-04",
-    "summary": "Member states at the International Maritime Organization's Marine Environment Protection Committee session in London failed to reach a consensus on adopting the Net-Zero Framework. Consequently, the decision has been delayed until at least 2027, leaving global maritime decarbonization targets in limbo. This ongoing deadlock highlights the continuing challenges in aligning international regulatory bodies on sustainability mandates for ocean freight and shipping operations.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/climate-deadlock-at-sea-imo-once-again-postpones-net-zero-framework/"
-  },
-  {
-    "headline": "ClassNK Grants Approval for Ice Class Bulk Carrier Design",
-    "continent": "Asia",
-    "country": "Japan",
-    "category": "manufacturing",
-    "date": "2026-12-04",
-    "summary": "Imabari Shipbuilding, Japan Marine United, and Nihon Shipyard have received an Approval in Principle from ClassNK for a 40,000 DWT bulk carrier design. The vessel integrates ice navigation capabilities with open-water performance and complies with EEDI Phase 3 energy efficiency standards. This development demonstrates that advanced maritime transport can simultaneously achieve heavy-duty operational readiness in ice-bound routes and meet stringent environmental regulations through rigorous model testing.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/classnk-grants-aip-for-ice-class-ic-40000-dwt-bulk-carrier-compliant-with-eedi-phase-3-confirming-that-ice-navigation-capability-and-energy-efficiency-can-be-achieved-together-based-on-ice-model-te/"
-  },
-  {
-    "headline": "Suez Canal November revenues double amid vessel traffic rebound",
-    "continent": "Middle East",
-    "country": "Egypt",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "November 2026 earnings for the Suez Canal reached 780 million US dollars, marking a 105 percent increase compared to the same month in the previous year. Vessel traffic through the maritime trade route experienced a substantial recovery, with 1,550 ships transiting the waterway during the month, up from 1,160 vessels in November 2025. This growth highlights a significant rebound in operational activity for the critical global shipping corridor, according to reports from the national canal authority.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/suez-canal-revenues-surge-105-in-november-as-vessel-traffic-recovers/"
-  },
-  {
-    "headline": "Regional Container Lines Expands Intra-Asia Service",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-04",
-    "summary": "Regional Container Lines has secured slot capacity on Shanghai Jin Jiang Shipping's maritime route connecting China, Vietnam, and Thailand. Branded as the RCV2 service, the loop provides scheduled sailings every 12 days originating from Qingdao and Shanghai, calling at Ho Chi Minh City, and serving two ports in Thailand. The vessel sharing arrangement allows the carrier to strengthen its presence within key intra-Asian trade corridors, enhancing regional connectivity for containerized freight movement.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/rcl-takes-slots-on-china-vietnam-thailand-service-as-yang-ming-reportedly-exits-tps/"
-  },
-  {
-    "headline": "France and UK Rally Allies to Target Russian Oil Shadow Fleet",
-    "continent": "Europe",
-    "country": "France",
-    "category": "international_relations",
-    "date": "2026-12-04",
-    "summary": "France and the United Kingdom are gathering European Union members and international allies for a conference in Paris to address the ongoing transport of Russian oil via shadow fleets. Despite previous Western trade sanctions, these undocumented or aging vessels continue to carry approximately two-thirds of Russian maritime oil exports. Representatives from roughly forty nations will convene to discuss strategies to disrupt this illicit logistics network, curb circumvention of trade restrictions, and limit Moscow's financial capabilities.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-moscow/"
   }
 ]
