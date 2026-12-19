@@ -1,5 +1,45 @@
 [
   {
+    "headline": "JAXPORT accommodates first mega-containership with 205-foot clearance",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-19",
+    "summary": "The Jacksonville Port Authority recently hosted its inaugural mega-containership arrival utilizing a newly certified 205-foot overhead clearance along the St. Johns River. The ultra-large vessel docked following official operational certification by the National Oceanic and Atmospheric Administration. This infrastructure enhancement allows larger cargo vessels to navigate the regional waterway and access local terminal facilities, supporting increased shipping capacity and maritime trade efficiency for the port.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/jaxport-welcomes-first-containership-using-increased-205-foot-air-draft-clearance/"
+  },
+  {
+    "headline": "FS Group €200B Investment Plan Targets Rail Freight",
+    "continent": "Europe",
+    "country": "Italy",
+    "category": "logistics",
+    "date": "2026-12-19",
+    "summary": "Italy's state-owned railway group, Ferrovie dello Stato Italiane, has released its latest business strategy detailing a massive investment program extending through 2036. The multi-billion euro initiative places a heavy emphasis on enhancing rail infrastructure, advancing logistics capabilities, and strengthening intermodal freight transportation networks across the country. The comprehensive framework is designed to upgrade national transport systems and improve connectivity over the coming years.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/fs-group-outlines-e200-billion-investment-plan-with-focus-on-rail-freight-and-intermodal-connectivity/"
+  },
+  {
+    "headline": "CLdN launches direct Santander-Liverpool RoRo route",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "category": "logistics",
+    "date": "2026-12-19",
+    "summary": "Maritime transport provider CLdN is expanding its European freight network by introducing a direct roll-on/roll-off service between Santander in Spain and Liverpool in the United Kingdom. Set to begin operations on February 1, 2027, the new weekly connection aims to enhance maritime logistics and trailer transport efficiency between the Iberian Peninsula and the UK market, supplementing the company's current shipping routes in the region.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/cldn-to-launch-direct-santander-liverpool-roro-service/"
+  },
+  {
+    "headline": "Maersk and Hapag-Lloyd restructure Gemini network for schedule reliability",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-19",
+    "summary": "Carriers Maersk and Hapag-Lloyd are reshaping their Gemini Cooperation network by integrating schedule slack to improve service reliability and predictability. This strategic shift in liner operations aims to give ocean carriers more flexibility against supply chain disruptions, allowing them to offer greater certainty to shippers navigating volatile maritime freight markets. By building buffer time into vessel rotations, the partnership seeks to fundamentally alter how major container shipping lines manage ocean logistics and maintain on-time performance across global trade lanes.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/gemini-cooperation-buying-time-to-sell-certainty/"
+  },
+  {
     "headline": "Ethiopia Relies Heavily on Djibouti Port for Maritime Trade",
     "continent": "Africa",
     "country": "Ethiopia",
@@ -18,6 +58,76 @@
     "summary": "Manufacturing has officially started on 22 new container handling cranes destined for the La Spezia Container Terminal as part of the Ravano quay development project. The equipment order is valued at roughly €90 million and is being produced at facilities in China. This infrastructure investment aims to enhance terminal handling capacity and operational efficiency upon completion of the implementation phase.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/zpmc-begins-production-of-22-new-cranes-for-la-spezia-container-terminal/"
+  },
+  {
+    "headline": "OFAC Sanctions Greek Shipbrokers for Arranging Tanker Charters",
+    "continent": "Europe",
+    "country": "Greece",
+    "category": "international_relations",
+    "date": "2026-12-18",
+    "summary": "The Office of Foreign Assets Control has imposed sanctions on Greek shipbrokers who facilitated charter agreements for previously blacklisted oil tankers. Historically insulated from direct sanctions exposure due to their intermediary role in matching available vessels with cargo without owning ships or transporting goods, these brokerages now face regulatory penalties. This enforcement action highlights an expanded compliance focus by authorities, moving beyond vessel owners and operators to target the financial and brokerage intermediaries that support maritime trade networks linked to sanctioned entities.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/ofac-sanctions-the-greek-shipbrokers-who-arranged-charters-for-already-listed-tankers/"
+  },
+  {
+    "headline": "Drewry World Container Index Rises 6 Percent",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "The widely referenced Drewry World Container Index experienced a six percent increase over the previous week. Serving as a crucial global benchmark for index-linked freight contracts, the index provides vital market visibility across key trade lanes. Procurement teams and logistics operators closely monitor these assessments to track shifting container shipping costs and evaluate rate volatility across international maritime routes.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/drewry-world-container-index-up-6-last-week-2/"
+  },
+  {
+    "headline": "Goldman Sachs: Oil shipping costs to stay high amid U.S.-Iran war",
+    "continent": "Middle East",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2026-12-18",
+    "summary": "Financial analysts at Goldman Sachs project that petroleum maritime transport expenses will stay elevated through the duration of the U.S.-Iran conflict. Security threats within the critical Strait of Hormuz and diminished tanker fleet availability are driving ongoing disruptions across global maritime networks. The ongoing geopolitical tensions have significantly constrained the supply of crude oil carriers, forcing increased reliance on additional vessels to sustain energy transit routes through the affected region.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/goldman-sachs-predicts-oil-shipping-costs-will-remain-high-amid-u-s-iran-war/"
+  },
+  {
+    "headline": "EU adopts 22nd sanctions package targeting Russian tankers",
+    "continent": "Europe",
+    "country": "Russia",
+    "category": "international_relations",
+    "date": "2026-12-18",
+    "summary": "The European Union has approved a fresh round of sanctions against Russia, implementing prohibitions on all oil and liquefied natural gas tankers carrying Russian insurance. This measure also expands the existing roster of restricted vessels to tighten enforcement. Published by the European Council, the directive aims to curtail maritime service provisions supporting the targeted fleet, introducing further compliance and operational challenges for international energy trade routes linked to the region.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/eu-targets-russian-tankers-and-shadow-fleet-in-new-adopted-package/"
+  },
+  {
+    "headline": "East of Suez marine fuel prices surge following Iran conflict",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Very Low Sulphur Fuel Oil prices across major Asian and Middle Eastern bunkering hubs have surged significantly compared to January levels. Following military strikes involving the United States, Israel, and Iran, fuel costs at key refueling locations such as Singapore, Fujairah, and Zhoushan have climbed dramatically, impacting vessel operating expenses and maritime logistics budgets heading into the new year as regional geopolitical tensions continue to affect global shipping markets.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/east-of-suez-bunker-prices-head-into-2027-up-by-more-than-half-on-january/"
+  },
+  {
+    "headline": "CloudTrucks faces operational uncertainty and driver exodus",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Digital freight dispatch platform CloudTrucks is experiencing significant operational distress, evidenced by an inactive federal motor carrier registration. Independent owner-operators utilizing the platform are navigating an uncertain business environment, with reports indicating that drivers are actively transitioning to competing trucking companies to maintain their operations. This disruption highlights the ongoing volatility within tech-enabled freight brokerages and digital-first logistics models that support independent commercial drivers across the domestic transportation network.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/cloudtrucks-turmoil-leaves-owner-operators-facing-uncertain-future"
+  },
+  {
+    "headline": "NTSB Cites Runway Water in FedEx Miami Incident",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "The National Transportation Safety Board released an initial report regarding a FedEx aircraft that overran a runway in Miami last month. According to the investigation, flight crew accounts and preliminary findings indicate that hydroplaning caused by accumulated water on an ungrooved runway surface contributed to the mishap. The incident highlights operational risks related to weather conditions and airfield infrastructure, prompting further review of safety protocols and drainage standards at major cargo hubs.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/fedex-pilots-describe-hydroplaning-on-ungrooved-runway-in-miami-mishap"
   },
   {
     "headline": "Yusen Logistics opens Poland hub for Ukraine reconstruction",
@@ -2270,16 +2380,6 @@
     "sourceUrl": "https://theloadstar.com/global-air-cargo-demand-softens-but-rates-hold-firm/"
   },
   {
-    "headline": "Airlines shift narrowbodies to transatlantic air cargo routes",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Forwarders negotiating contracts for future capacity are raising concerns over airlines deploying narrowbody aircraft on transatlantic routes, traditionally dominated by widebody belly capacity and dedicated freighters. This shift is altering the operational dynamics of a lane historically known for stable rates and steady capacity. Industry participants are closely evaluating how these smaller aircraft configurations will impact freight volume, scheduling, and overall capacity availability across the Atlantic corridor in the coming years.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/freighters-do-the-heavy-lifting-but-narrowbodies-gain-on-transatlantic/"
-  },
-  {
     "headline": "EU Investigates €131M Restructuring Aid for Rail Freight Lineas",
     "continent": "Europe",
     "country": "Belgium",
@@ -2308,16 +2408,6 @@
     "summary": "A recent industry survey indicates that fourth-quarter business sentiment among manufacturing companies is on the rise. However, increasing raw material expenses continue to present a significant operational hurdle for the sector, holding the top spot among current business challenges reported by industrial leaders. Despite these persistent cost pressures, overall sentiment points toward growth and resilience as organizations navigate ongoing financial hurdles within their supply chains and production environments.",
     "sourceName": "Supply Chain Dive",
     "sourceUrl": "https://www.supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/"
-  },
-  {
-    "headline": "Kodiak initiates daily driverless freight service for IKEA in Texas",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Autonomous trucking firm Kodiak has deployed driverless trucks for daily freight transport on a 219-mile public highway route between Dallas and Houston in partnership with IKEA. This marks the company's first commercial driverless highway operation following years of testing in the Permian region. The automated service aims to streamline regional distribution and enhance logistics efficiency along this major freight corridor.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/kodiak-ikea-driverless-highway-launch"
   },
   {
     "headline": "Uzbekistan carrier signs tentative deal for Boeing freighters",
@@ -2418,26 +2508,6 @@
     "summary": "An outbound commercial tanker sustained a projectile strike near Oman in the Strait of Hormuz, resulting in an onboard fire. This incident follows a weekend of escalating tensions and conflicting reports between Washington and Tehran regarding safety and the frequency of attacks on commercial vessels navigating these vital Middle Eastern shipping lanes, posing continued risks to maritime logistics and regional trade flows.",
     "sourceName": "Splash247",
     "sourceUrl": "https://splash247.com/no-respite-for-tankers-in-hormuz/"
-  },
-  {
-    "headline": "Expro acquires Baker Hughes subsea units in $3.5bn deal",
-    "continent": "North America",
-    "country": "United States",
-    "category": "strategy",
-    "date": "2026-12-14",
-    "summary": "Energy technology provider Baker Hughes has agreed to divest its subsea production systems and flexible pipe operations to offshore services firm Expro in a transaction valued at $3.5 billion in cash and shares. The agreement merges Baker Hughes' Subsea and Surface Pressure Systems unit with Expro's well construction, flow management, intervention, and subsea well access capabilities. This strategic consolidation reshapes the competitive landscape for offshore energy supply chain infrastructure and specialized oilfield services operations.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/expro-makes-3-5bn-move-for-baker-hughes-subsea-operations/"
-  },
-  {
-    "headline": "European and Chinese carriers expand containership newbuild orders",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Major shipping operators from Europe and China are moving forward with fleet expansion strategies by placing new orders and planning acquisitions for 14 containerships ranging from 3,200 to 14,200 TEU. Market data indicates that firms such as Peter Döhle, China Merchants Energy Shipping, Stem Shipping, and DryDel Shipping are driving these latest investments, with DryDel entering the container sector for the first time. This wave of shipbuilding activity highlights ongoing capacity adjustments within the global maritime freight industry.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/european-and-chinese-shipowners-advance-containership-newbuilding-plans/"
   },
   {
     "headline": "Contships orders 10 green feeder vessels with options for more",
@@ -2588,16 +2658,6 @@
     "summary": "A government-funded feasibility study will investigate utilizing advanced nuclear energy to generate low-emission marine fuels near British ports. Led by Equilibrion in partnership with Associated British Ports and the University of Sheffield, the project aims to evaluate the technical, regulatory, and commercial viability of integrating nuclear power systems into maritime fuel production infrastructure to support decarbonization efforts within the shipping and logistics sector.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/equilibrion-to-explore-nuclear-powered-marine-fuel-production-at-uk-ports/"
-  },
-  {
-    "headline": "Laredo border bridge extends Saturday operating hours",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "The World Trade Bridge in Laredo, Texas, has prolonged its Saturday commercial operating hours for an additional 90-day period. This pilot extension relies on ongoing growth in cross-border freight traffic between the United States and Mexico. Authorities and regional stakeholders are monitoring cargo volumes to determine if the temporary adjustment to operating schedules should become a permanent measure to alleviate congestion and support international trade flows across the border.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth"
   },
   {
     "headline": "Ocean Network Express expands Mediterranean and Asian routes",
@@ -3888,55 +3948,5 @@
     "summary": "A military coalition initiated a decisive operation against Houthi forces in Yemen in response to ongoing attacks directed at civilian infrastructure in Saudi Arabia. The escalating conflict in the region threatens critical energy facilities, including the Al-Sabaha central station in Sanaa, prompting warnings for civilians to evacuate the area. This military escalation heightens security risks along vital Middle Eastern shipping routes and regional energy supply networks.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/coalition-launches-military-operation-against-houthis-amid-escalating-hostilities/"
-  },
-  {
-    "headline": "Caribbean Feeder Services Restores Port of Spain Stop",
-    "continent": "South America",
-    "country": "Trinidad and Tobago",
-    "category": "logistics",
-    "date": "2026-12-06",
-    "summary": "Caribbean Feeder Services has reintroduced the Port of Spain stop to its weekly Guyana-Trinidad and Tobago shipping route. The updated vessel rotation now provides a direct weekly connection from Port of Spain to Georgetown in Guyana, following an initial call at Point Lisas. The return journey from Guyana runs directly back to Trinidad and Tobago, enhancing regional maritime logistics, schedule reliability, and direct trade connectivity between the two Caribbean markets.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/caribbean-feeder-services-restores-port-of-spain-call-on-weekly-guyana-loop/"
-  },
-  {
-    "headline": "MTT Shipping commissions four new container vessels from Chinese shipyard",
-    "continent": "Asia",
-    "country": "Malaysia",
-    "category": "logistics",
-    "date": "2026-12-06",
-    "summary": "Malaysian carrier MTT Shipping has placed an order for four feeder containerships with China-based Linhai Huipu Shipbuilding. The agreement includes a pair of 1,100 TEU vessels and two 1,400 TEU ships, representing a total capacity addition of 5,000 TEU. This deal follows a series of previous deliveries made by the shipyard to the shipping company between 2024 and 2025, which included smaller capacity vessels ranging from 500 to 1,200 TEU, further strengthening their ongoing commercial shipbuilding partnership.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/mtt-shipping-orders-four-feeder-ships-from-linhai-huipu/"
-  },
-  {
-    "headline": "Maersk reroutes cargo through inland terminals to bypass Rijeka congestion",
-    "continent": "Europe",
-    "country": "Serbia",
-    "category": "logistics",
-    "date": "2026-12-06",
-    "summary": "Ocean carrier Maersk is temporarily diverting specific container shipments through the Indjija and Leget inland terminals. This strategic adjustment aims to mitigate severe delays caused by ongoing congestion at the Port of Rijeka. By utilizing additional inland capacity, the carrier intends to accelerate cargo clearance and provide customers with faster access to their shipments while port operations remain bottlenecked.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/maersk-routes-cargo-via-indjija-and-leget-amid-rijeka-congestion/"
-  },
-  {
-    "headline": "MSC Removes Piraeus from Adriakia Maritime Service Loop",
-    "continent": "Europe",
-    "country": "Greece",
-    "category": "logistics",
-    "date": "2026-12-05",
-    "summary": "Mediterranean Shipping Company has adjusted its Adriakia maritime route, completely cutting out the Greek port of Piraeus. The revised vessel rotation now connects Tekirdag and Izmit directly with Trieste, moving onward through several key Adriatic terminals including Koper, Venice, Ravenna, and Ancona before returning to Turkish ports such as Istanbul and Gemlik. This network realignment alters regional transit pathways and port call frequencies within the carrier's broader service network linking Turkey and the Adriatic Sea.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/msc-drops-piraeus-from-adriakia-service/"
-  },
-  {
-    "headline": "Folk Maritime adds Yang Ming and Arkas as Red Sea slot partners",
-    "continent": "Middle East",
-    "country": "Saudi Arabia",
-    "category": "logistics",
-    "date": "2026-12-05",
-    "summary": "Regional carrier Folk Maritime has integrated Yang Ming and Arkas as slot charterers on its Red Sea maritime services connecting Egypt and Saudi Arabia. Under the arrangement, Yang Ming will utilize space on sailings originating from Sokhna, while Arkas will incorporate cargo allocations on the Safaga route heading to Jeddah. This collaboration expands container shipping capacity and carrier connectivity across key Middle Eastern trade lanes.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/folk-maritime-adds-yang-ming-and-arkas-as-slot-charterers-between-egypt-and-jeddah/"
   }
 ]
