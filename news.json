@@ -1,5 +1,25 @@
 [
   {
+    "headline": "Port of Oakland Reports November 2026 Volume Growth",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-19",
+    "summary": "The Port of Oakland processed 177,302 TEUs during November 2026, marking a 1.8 percent year-on-year increase in total container volume. This growth was largely driven by loaded imports, which rose 7.8 percent compared to the same period in the previous year and advanced 8.3 percent from October. The positive performance helped offset a softer October, strengthening the port's overall loaded cargo throughput for the period.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/port-of-oakland-recorded-slight-increase-in-november/"
+  },
+  {
+    "headline": "European Hub Launches to Boost Circular Plastics Industry",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-19",
+    "summary": "Key industrial clusters in Rotterdam, Antwerp, and Chemelot have initiated a pilot circularity hub to foster cross-border cooperation for the high-value reuse of raw materials. Aligning with regional competitiveness goals and European Commission initiatives, this project aims to establish optimal conditions for large-scale investments in a sustainable circular plastics sector by uniting public and private entities.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/rotterdam-antwerp-and-chemelot-clusters-launch-pilot-circularity-hub/"
+  },
+  {
     "headline": "JAXPORT accommodates first mega-containership with 205-foot clearance",
     "continent": "North America",
     "country": "United States",
@@ -58,6 +78,26 @@
     "summary": "Manufacturing has officially started on 22 new container handling cranes destined for the La Spezia Container Terminal as part of the Ravano quay development project. The equipment order is valued at roughly €90 million and is being produced at facilities in China. This infrastructure investment aims to enhance terminal handling capacity and operational efficiency upon completion of the implementation phase.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/zpmc-begins-production-of-22-new-cranes-for-la-spezia-container-terminal/"
+  },
+  {
+    "headline": "Port of Los Angeles surpasses 10 million TEUs in 11 months",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "The Port of Los Angeles achieved a historic milestone by handling over 10 million twenty-foot equivalent units in an eleven-month period for the first time. Volume for November reached 974,089 TEUs, representing a 25 percent increase compared to the same month in the previous year. This growth highlights strong cargo volumes moving through the major North American gateway, reflecting continued high demand and increased operational throughput at the facility.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/port-of-los-angeles-passes-10-million-teus-in-11-months-for-the-first-time"
+  },
+  {
+    "headline": "Kuehne+Nagel Acquires Nordic Motor Carrier Freja",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Global logistics provider Kuehne+Nagel is expanding its road freight operations through the acquisition of Nordic transport company Freja. This tuck-in purchase is designed to strengthen the buyer's footprint and operational capabilities within the European trucking sector, integrating established regional transport networks into its broader logistics portfolio to enhance service delivery across the Nordic region.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/kuehnenagel-to-buy-nordic-motor-carrier-freja"
   },
   {
     "headline": "OFAC Sanctions Greek Shipbrokers for Arranging Tanker Charters",
@@ -2170,16 +2210,6 @@
     "sourceUrl": "https://www.freightwaves.com/news/freight-tech-shake-up-trimble-sells-logistics-unit-for-2-2b"
   },
   {
-    "headline": "FMCSA Revokes Ten Electronic Logging Devices",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-15",
-    "summary": "Federal motor carrier regulators have removed ten electronic logging devices from the official compliance list due to their failure to meet established federal standards. Motor carriers and drivers currently utilizing these decertified devices have been granted a sixty-day window to transition to alternative, approved hardware to maintain compliance with hours-of-service regulations. This action highlights ongoing federal enforcement regarding technology standards within commercial freight transport operations.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/fmcsa-revokes-10-elds-gives-truckers-60-days-to-comply"
-  },
-  {
     "headline": "US Officials Urge Increased Tonnage Through Strait of Hormuz",
     "continent": "Asia",
     "country": "Multiple",
@@ -2398,16 +2428,6 @@
     "summary": "The Romanian Ministry of Finance has obtained over 700 million lei, equivalent to roughly €132 million, to fund four key railway modernization initiatives. The capital will be utilized to finance ongoing construction works and eliminate existing speed restrictions across the rail network. This infrastructure investment aims to enhance network reliability, improve freight and passenger transit times, and boost overall logistics efficiency within the country's national transportation corridors.",
     "sourceName": "RailFreight.com",
     "sourceUrl": "https://www.railfreight.com/railfreight/2026/12/14/romania-secures-e132-million-for-four-rail-modernisation-projects/"
-  },
-  {
-    "headline": "Manufacturers see improved Q4 outlook despite rising costs",
-    "continent": "North America",
-    "country": "United States",
-    "category": "manufacturing",
-    "date": "2026-12-14",
-    "summary": "A recent industry survey indicates that fourth-quarter business sentiment among manufacturing companies is on the rise. However, increasing raw material expenses continue to present a significant operational hurdle for the sector, holding the top spot among current business challenges reported by industrial leaders. Despite these persistent cost pressures, overall sentiment points toward growth and resilience as organizations navigate ongoing financial hurdles within their supply chains and production environments.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/"
   },
   {
     "headline": "Uzbekistan carrier signs tentative deal for Boeing freighters",
