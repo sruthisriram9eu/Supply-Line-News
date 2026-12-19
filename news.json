@@ -1,5 +1,115 @@
 [
   {
+    "headline": "Ethiopia Relies Heavily on Djibouti Port for Maritime Trade",
+    "continent": "Africa",
+    "country": "Ethiopia",
+    "category": "logistics",
+    "date": "2026-12-19",
+    "summary": "Ethiopia continues to route the vast majority of its external cargo through neighboring ports, with Djibouti handling nearly ninety-seven percent of the nation's imports and exports in the recent fiscal year. Alternative maritime gateways, including Berbera and Mombasa, account for the remainder of the inbound and outbound volume. This geographic and infrastructure dependency dictates the primary logistics corridor for maritime containers moving inland toward major distribution hubs such as Addis Ababa.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/from-doraleh-to-modjo-how-a-container-reaches-addis-ababa/"
+  },
+  {
+    "headline": "La Spezia Container Terminal commissions 22 new cranes from ZPMC",
+    "continent": "Europe",
+    "country": "Italy",
+    "category": "storage_distribution",
+    "date": "2026-12-19",
+    "summary": "Manufacturing has officially started on 22 new container handling cranes destined for the La Spezia Container Terminal as part of the Ravano quay development project. The equipment order is valued at roughly €90 million and is being produced at facilities in China. This infrastructure investment aims to enhance terminal handling capacity and operational efficiency upon completion of the implementation phase.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/zpmc-begins-production-of-22-new-cranes-for-la-spezia-container-terminal/"
+  },
+  {
+    "headline": "Yusen Logistics opens Poland hub for Ukraine reconstruction",
+    "continent": "Europe",
+    "country": "Poland",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Yusen Logistics has launched a specialized support desk at its Warsaw office in Poland to facilitate supply chain and logistics operations for companies engaging in Ukraine's upcoming recovery and reconstruction efforts. The initiative leverages the company's regional presence to coordinate freight and distribution needs for organizations participating in infrastructure rebuilding projects in the war-affected country, addressing the complex logistical demands expected during the multi-year rebuilding phase.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/yusen-logistics-establishes-ukraine-reconstruction-support-desk-in-poland/"
+  },
+  {
+    "headline": "Asian HSFO Market Outlook for 2027",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "The high sulfur fuel oil market in Asia is projected to find strong support in 2027 through consistent maritime bunker demand and ongoing supply tightness originating from Russia and the Middle East. Growth in the global vessel fleet equipped with exhaust gas cleaning systems continues to drive consumption. Nevertheless, increasing crude oil availability and favorable refining margins for this specific fuel grade could introduce counterbalancing market pressures, affecting overall price stability and regional trading dynamics in the maritime logistics sector.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/bunker-fuel-demand-supply-constraints-to-support-asian-hsfo/"
+  },
+  {
+    "headline": "Tanker Freight Rates Retreat in November After October Spike",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "The global tanker shipping market experienced a downturn in November, according to OPEC's latest monthly report. Dirty tanker spot freight rates fell after reaching record highs during the preceding month. The exceptionally high rates in October made several long-distance routes financially unviable, which subsequently cooled overall demand and allowed vessel availability to recover.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/tanker-market-down-in-november/"
+  },
+  {
+    "headline": "Fujairah Crude Loadings Surge Well Beyond Pipeline Capacity",
+    "continent": "Middle East",
+    "country": "United Arab Emirates",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Observed crude oil loadings at Fujairah experienced dramatic growth, reaching 237.2 million barrels in November after hitting a peak of 286.6 million barrels in October. This surge represents a nearly sixfold increase compared to the previous year. Total loadings for the January through November period climbed to 1.62 billion barrels, marking a 277 percent year-on-year rise and averaging 7.9 million barrels per day in November alone, significantly outpacing established pipeline capacity metrics.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/beyond-the-pipeline-fujairahs-observed-crude-loadings-reach-4-5-times-pipeline-capacity/"
+  },
+  {
+    "headline": "Baltic Dry Index Drops to Two-Week Low on Shipping Slump",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "The benchmark index tracking global dry bulk shipping rates declined for the seventh consecutive trading session, reaching its lowest level in over two weeks. The downward movement was driven by easing rates across major vessel segments, including panamax ships typically utilized for transporting commodities like coal. This continuous downward trend reflects softer maritime freight demand, impacting overall international shipping costs and maritime logistics operations.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/baltic-dry-index-at-over-2-week-low-3/"
+  },
+  {
+    "headline": "IMO MSC 112 adopts new safety regulations for gas and autonomous ships",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "The International Maritime Organization Maritime Safety Committee held its 112th session, establishing updated safety regulations for gas carriers and vessels utilizing gaseous fuels. The meeting also introduced a regulatory framework for an experience-building phase regarding autonomous shipping operations, alongside implementation guidelines for advanced electronic navigation systems. These international standards aim to enhance safety compliance across the maritime logistics and transportation sector as new propulsion technologies and automation systems are integrated into global commercial fleets.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/imo-msc-112-regulatory-clarity-for-gas-as-cargo-and-fuel/"
+  },
+  {
+    "headline": "Container Ship Time Charter Index Rises Amid Disruption",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "Despite early predictions of market oversupply and declining rates, ongoing geopolitical conflict in the Gulf region, persistent port congestion, and a broader freight market rebound drove an increase in container ship time charter rates. The index reflects current operational disruptions affecting maritime logistics and vessel availability globally, countering earlier expectations of a softening market.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/vhbs-new-contex-container-ship-time-charter-assessment-index-week-51-3/"
+  },
+  {
+    "headline": "EPA 27 diesel engine emissions rule proceeds as planned",
+    "continent": "North America",
+    "country": "United States",
+    "category": "manufacturing",
+    "date": "2026-12-18",
+    "summary": "Environmental regulators have finalized the EPA '27 rule governing nitrogen oxide emissions for diesel engines, adopting major changes originally proposed during the summer. The upcoming regulatory standards will impact heavy-duty engine manufacturing and fleet procurement starting with the 2027 model year, requiring compliance with stricter emissions targets. Industry stakeholders must now prepare for the integration of these new environmental requirements into commercial vehicle production and supply chain planning.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals"
+  },
+  {
+    "headline": "Startup Offers Trailer Ad Revenue to Stressed Carriers",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-18",
+    "summary": "A startup based in Chattanooga is introducing an advertising model that allows motor carriers to rent the rear doors of their trailers to brands. This initiative aims to provide alternative revenue streams for fleet operators struggling to cope with sustained high operating costs within the freight market. By turning commercial trailers into mobile billboards, carriers can offset ongoing financial pressures stemming from elevated industry expenses.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/big-rig-partners-trailer-advertising-carriers"
+  },
+  {
     "headline": "CEVA Logistics Expands Vehicle Network in Chile via Three Deals",
     "continent": "South America",
     "country": "Chile",
@@ -2330,16 +2440,6 @@
     "sourceUrl": "https://container-news.com/european-and-chinese-shipowners-advance-containership-newbuilding-plans/"
   },
   {
-    "headline": "Shipping Industry Divided Over Carrier Control of Terminals",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "The maritime logistics sector remains split on whether ocean carriers should expand their ownership and operation of container terminals. This debate highlights ongoing tensions between achieving operational efficiencies and maintaining healthy market competition and port independence. Discussions have intensified following strategic investment moves by major shipping lines into key global port facilities, prompting industry stakeholders to weigh the long-term impacts of vertical integration on supply chain dynamics and port access.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/readers-speak-shipping-industry-divided-over-carrier-control-of-container-terminals/"
-  },
-  {
     "headline": "Contships orders 10 green feeder vessels with options for more",
     "continent": "Asia",
     "country": "China",
@@ -2360,26 +2460,6 @@
     "sourceUrl": "https://container-news.com/messina-line-expands-mozambique-coverage-with-afungi-connection/"
   },
   {
-    "headline": "DynaLiners Shares Index Rises 2.5% Amid Shipping Recovery",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "The DynaLiners Shares Index experienced a 2.5% increase, climbing by 65 points to 2,642 over a seven-day period. This upward movement marks a continuation of market recovery following a prior phase of downward trends and stabilization. Sector growth was primarily driven by containership owners, who led the gains across the maritime shipping equities tracked in the index, reflecting improving sentiment within the ocean freight industry.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/dynaliners-shares-index-gains-2-5-as-shipping-stocks-recover/"
-  },
-  {
-    "headline": "CU Lines Overhauls Red Sea Network and Launches ME3 Service",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "CU Lines is reorganizing its Red Sea and Mediterranean shipping routes following the end of a joint service partnership with Global Feeder Shipping and X-Press Feeders. As part of the network adjustments, the company will maintain the AM1 route as an independent operation focused on Far East to Red Sea trade. Additionally, a new ME3 shipping service is being introduced to replace previous joint configurations, adapting the carrier's maritime logistics strategy to evolving trade conditions in the region.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/cu-lines-restructures-red-sea-network-and-introduces-me3-service/"
-  },
-  {
     "headline": "Pan Ocean Restores Korea-China NBS Shipping Service",
     "continent": "Asia",
     "country": "South Korea",
@@ -2388,16 +2468,6 @@
     "summary": "Pan Ocean is set to revive its Korea-China NBS maritime route in late December 2026, ending a suspension that began in July. The revived weekly loop will deploy one 650 TEU container vessel and will include a slot-chartering partnership with KMTC. The scheduled port rotation features stops in Busan and Kwangyang, reconnecting key regional ports to support bilateral trade flows between South Korea and China.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/pan-ocean-restores-korea-china-nbs-service/"
-  },
-  {
-    "headline": "Global buyers increasingly request stablecoin payments",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "procurement",
-    "date": "2026-12-14",
-    "summary": "International buyers are driving demand to settle B2B transactions using stablecoins like USDT. This shift is gaining momentum as major payment platforms and merchants expand cryptocurrency acceptance frameworks. Meanwhile, regulatory bodies in key global markets are beginning to establish official compliance rules for digital currency transactions. Companies engaging in cross-border trade must evaluate how to manage these emerging payment methods within their existing financial operations and treasury strategies.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/what-to-do-when-a-buyer-asks-to-pay-in-stablecoins/"
   },
   {
     "headline": "Yang Ming to replace ONE in intra-Asia vessel-sharing service",
@@ -2530,16 +2600,6 @@
     "sourceUrl": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth"
   },
   {
-    "headline": "Tropical Shipping Reduces US-Virgin Islands Bunker Surcharge",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-12",
-    "summary": "Ocean carrier Tropical Shipping has announced a reduction to its bunker surcharge for cargo shipments operating between the continental United States or Canada and the US Virgin Islands. The updated rates, scheduled to take effect in January 2027, include decreased fees for both dry and refrigerated containerized shipments, lowering freight transport costs for regional supply chain participants moving goods across these maritime trade lanes.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/tropical-shipping-lowers-bunker-surcharge-on-us-canada-to-virgin-islands/"
-  },
-  {
     "headline": "Ocean Network Express expands Mediterranean and Asian routes",
     "continent": "Asia",
     "country": "Multiple",
@@ -2558,16 +2618,6 @@
     "summary": "Regional ocean carrier T.S. Lines is scaling up its Manila Bay Express route by adding a fourth vessel to the rotation. The upgrade introduces new port calls at Shanghai and Keelung, plus a second weekly call at Shenzhen (Shekou). This network expansion aims to enhance regional maritime connectivity and cargo capacity within the intra-Asia container shipping market.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/t-s-lines-expands-manila-bay-express-service-with-additional-vessel-and-port-calls/"
-  },
-  {
-    "headline": "Panama Canal Prequalifies Terminal Operators for New Hubs",
-    "continent": "North America",
-    "country": "Panama",
-    "category": "storage_distribution",
-    "date": "2026-12-12",
-    "summary": "The Panama Canal Authority has finalized the prequalification stage for operators vying for concessions to manage two forthcoming container transshipment terminals. Located at Corozal on the Pacific side and Telfers Island on the Atlantic side, the projects attracted three major industry players: Terminal Investment Limited Holding, APM Terminals, and CMA Terminals. These qualified candidates will now advance to participate in the formal concessionaire selection procedures aimed at expanding the waterway's capacity and enhancing international trade logistics.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/panama-canal-prequalifies-til-apm-terminals-and-cma-terminals-for-new-container-terminals/"
   },
   {
     "headline": "Yang Ming overhauls Myanmar shipping network via new slots",
@@ -3888,55 +3938,5 @@
     "summary": "Regional carrier Folk Maritime has integrated Yang Ming and Arkas as slot charterers on its Red Sea maritime services connecting Egypt and Saudi Arabia. Under the arrangement, Yang Ming will utilize space on sailings originating from Sokhna, while Arkas will incorporate cargo allocations on the Safaga route heading to Jeddah. This collaboration expands container shipping capacity and carrier connectivity across key Middle Eastern trade lanes.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/folk-maritime-adds-yang-ming-and-arkas-as-slot-charterers-between-egypt-and-jeddah/"
-  },
-  {
-    "headline": "KMTC and Namsung to Revise China-Korea-Japan Services",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-05",
-    "summary": "Container carriers KMTC and Namsung Shipping plan to adjust three joint maritime loops connecting China, South Korea, and Japan starting in mid-December. The network changes involve adding Kushiro to the NTP service rotation while permanently removing four other Japanese ports: Kawasaki, Shimizu, Kamaishi, and Sakata. Each of the three service loops will continue to be operated using three 1,000 TEU container vessels, with the NTP service specifically maintaining connections between key Chinese hubs like Shanghai and Ningbo and the regional Asian port network.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/kmtc-and-namsung-add-kushiro-and-drop-four-japanese-ports-across-three-services/"
-  },
-  {
-    "headline": "DP World secures slot capacity on ZIM Black Sea route",
-    "continent": "Europe",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-05",
-    "summary": "DP World Shipping Solutions has secured container slot capacity on ZIM Integrated Shipping Services' recently relaunched Levant Black Sea Express route. DP World will market this maritime shipping connection under the name Israel-Black Sea. The trade route connects ports in Israel, specifically Ashdod and Haifa, with Constanta in Romania and Varna in Bulgaria, before returning to Haifa. This commercial agreement expands regional transport options for cargo moving between the Levant region and the Black Sea.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/dp-world-to-take-slots-on-zims-levant-black-sea-express/"
-  },
-  {
-    "headline": "Emirates Shipping Line and Wan Hai launch India-Red Sea route",
-    "continent": "Asia",
-    "country": "India",
-    "category": "logistics",
-    "date": "2026-12-05",
-    "summary": "Carriers Emirates Shipping Line and Wan Hai Lines are introducing a collaborative maritime service connecting key Indian ports to the Red Sea region starting in mid-December. The newly established trade lane will utilize four vessels with an average capacity of 2,800 TEU, deployed equally between the two operators. This initiative re-establishes direct shipping connectivity for one of the partners along this vital trade corridor, enhancing operational ties and capacity between the Indian subcontinent and major Middle Eastern ports.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/emirates-shipping-line-and-wan-hai-to-launch-india-red-sea-service/"
-  },
-  {
-    "headline": "Straits Orient Lines starts Malaysia to India loop",
-    "continent": "Asia",
-    "country": "India",
-    "category": "logistics",
-    "date": "2026-12-05",
-    "summary": "Straits Orient Lines has established a fortnightly maritime route connecting Malaysia's Port Klang with the east coast of India. The loop, designated the Straits East Coast Service, includes stops at Visakhapatnam and Chennai. Operations are conducted using a single 1,700 TEU container vessel, facilitating direct trade connectivity between the Malaysian hub and key Indian ports.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/straits-orient-lines-launches-fortnightly-port-klang-east-india-service/"
-  },
-  {
-    "headline": "PIL Welcomes First LNG Dual-Fuel Containership in Fleet Renewal",
-    "continent": "Asia",
-    "country": "China",
-    "category": "logistics",
-    "date": "2026-12-05",
-    "summary": "Pacific International Lines has christened the Kota Berjaya, marking the introduction of its inaugural 9,000 TEU liquefied natural gas dual-fuel vessel. Built at the Hudong-Zhonghua Shipyard in Shanghai, the ship is the first delivered out of an order for seven similar vessels. This addition supports the company's broader fleet modernization initiative aimed at updating its maritime transport assets and improving operational efficiency across its trade routes.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/pil-names-first-of-seven-9000-teu-lng-dual-fuel-containerships/"
   }
 ]
