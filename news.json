@@ -1,5 +1,45 @@
 [
   {
+    "headline": "SITC launches China's first automated off-dock container depot",
+    "continent": "Asia",
+    "country": "China",
+    "category": "storage_distribution",
+    "date": "2026-12-19",
+    "summary": "SITC has officially opened its Smart Depot in Qingdao, establishing what is recognized as China's first fully automated off-dock container depot. Situated inside the Qingdao Area of the China Pilot Free Trade Zone, the facility officially commenced operations following the arrival of its inaugural container. This development introduces advanced automation to regional container handling and storage operations, aiming to enhance efficiency within the local maritime logistics network.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/sitc-opens-chinas-first-fully-automated-off-dock-container-depot/"
+  },
+  {
+    "headline": "CMA CGM Achieves Record Biomethanol Bunkering in Shanghai",
+    "continent": "Asia",
+    "country": "China",
+    "category": "sustainability",
+    "date": "2026-12-19",
+    "summary": "The CMA CGM Group, alongside the Shanghai International Port Group and Shanghai Electric Group, executed a record-breaking biomethanol bunkering operation at the Port of Shanghai. Approximately 8,352 tonnes of green fuel were supplied to the dual-fuel container vessel CMA CGM Andromaque. This milestone highlights ongoing efforts within the maritime sector to advance sustainable shipping practices and expand alternative fuel infrastructure at major global trade hubs.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/cma-cgm-sets-new-world-record-for-biomethanol-bunkering-in-shanghai/"
+  },
+  {
+    "headline": "Northwest Seaport Alliance Reports November Import Growth",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-19",
+    "summary": "The Northwest Seaport Alliance experienced a significant increase in import volumes during November, driven by reliable service levels and a prolonged peak shipping season. This positive momentum is steadily closing the year-over-year volume gap for the gateway. Additionally, export volumes saw growth as new seasonal agricultural crops commenced shipping to international destinations, contributing to an overall rise in combined international and domestic cargo handling across the regional port facilities.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/nwsa-import-volumes-rise-in-november/"
+  },
+  {
+    "headline": "EPA 27 Rule Cuts Truck Costs While Raising Warranty Concerns",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-19",
+    "summary": "The Environmental Protection Agency finalized the EPA 27 rule, projecting billions in savings for the trucking sector and reduced upfront costs for new vehicles. However, the regulation includes a warranty rollback that introduces financial exposure for operators. Industry observers note that while large fleets may absorb these shifts more easily, independent owner-operators and small carriers face heightened risks regarding unexpected maintenance expenses and equipment reliability under the updated standards.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers"
+  },
+  {
     "headline": "Port of Oakland Reports November 2026 Volume Growth",
     "continent": "North America",
     "country": "United States",
@@ -708,6 +748,16 @@
     "summary": "The New York City Council has successfully approved the Delivery Protection Act following a prolonged legislative effort that drew significant attention from labor groups. Attention now shifts toward the practical execution and enforcement of the new regulations, which are expected to face a complex and difficult rollout. The measure specifically targets major e-commerce operations in the region, introducing new oversight and compliance requirements for last-mile delivery networks operating within the metropolitan area.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road"
+  },
+  {
+    "headline": "UPS Orders Twenty Boeing 777 Freighters to Expand Fleet",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-17",
+    "summary": "UPS has selected Boeing to modernize and expand its cargo aircraft fleet by placing an order for 20 777 freighter planes. This marks the first time the parcel delivery and logistics giant has purchased this specific widebody cargo model, opting for Boeing over European rival Airbus to support its global freight operations and network capacity growth.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/ups-orders-boeing-777-freighter-aircraft-for-first-time"
   },
   {
     "headline": "US container imports rose 10.3% year over year in November",
@@ -2168,36 +2218,6 @@
     "summary": "Global container shipping markets indicate that shippers may experience lower spot and long-term ocean rates approaching 2027, yet reliability concerns persist across maritime networks. Market forecasts suggest a significant decline in container spot rates compared to previous periods, while tracking data reveals persistently low vessel schedule reliability. This dynamic forces logistics planners to balance potential freight cost savings against the operational risks of delayed cargo arrivals and unpredictable transit times in their upcoming contract negotiations.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/contracts-2027-shippers-need-to-weigh-the-price-of-unreliable-shipping/"
-  },
-  {
-    "headline": "Freight Company Launches AI-Native Logistics Platform with $20M",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-15",
-    "summary": "A new freight platform founded by industry veterans has emerged from stealth with $20 million in seed funding. The artificial intelligence-driven system connects shippers directly to a broader network of carriers. Designed to give shippers greater control over their logistics operations, the platform operates without charging fees to the shipper. This development highlights ongoing technological investments in the freight brokerage and logistics technology sector, aiming to streamline direct interactions between cargo owners and transportation providers.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/bill-driegerts-freight-company-a-direct-shipper-to-carrier-platform-launches-from-stealth-with-20m/"
-  },
-  {
-    "headline": "CBP relaxes upcoming import broker requirements",
-    "continent": "North America",
-    "country": "United States",
-    "category": "international_relations",
-    "date": "2026-12-15",
-    "summary": "U.S. Customs and Border Protection has adjusted its timeline for upcoming import regulation changes following significant pushback from industry stakeholders. The federal agency will now permit foreign importers to utilize a broader selection of customs brokers on a temporary basis to meet the new compliance standards scheduled to launch at the beginning of January. This grace period aims to ease the transition and prevent potential trade bottlenecks as businesses adapt to the updated regulatory framework.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/cbp-eases-upcoming-import-rule-changes-after-stakeholder-outcry/877220/"
-  },
-  {
-    "headline": "Amazon expands rapid delivery to over 300 municipalities",
-    "continent": "North America",
-    "country": "United States",
-    "category": "storage_distribution",
-    "date": "2026-12-15",
-    "summary": "Amazon has expanded its ultra-fast delivery capabilities, bringing 30-minute fulfillment services to upwards of 300 cities and towns. This operational milestone coincides with a broader expansion of the company's same-day delivery network, which recently hit new targets for grocery distribution. The rollout highlights ongoing investments in decentralized warehousing and last-mile logistics infrastructure designed to compress delivery timelines and capture a larger share of immediate-need consumer purchases across an increasing number of regional markets.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/amazon-brings-rapid-delivery-to-hundreds-of-more-markets/877360/"
   },
   {
     "headline": "Trimble Sells Logistics Unit for $2.2 Billion",
@@ -3948,25 +3968,5 @@
     "summary": "Ocean carrier Maersk is scheduled to enhance its Southeast Asian maritime network by introducing a weekly feeder service connecting Jakarta and Tanjung Pelepas using a 2,500 TEU vessel. Additionally, the shipping company will integrate Subic Bay into its existing PH1 network. These adjustments aim to improve regional maritime connectivity and transit options for cargo movement across Indonesia and the Philippines.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/maersk-to-launch-jakarta-tanjung-pelepas-shuttle-and-add-subic-bay-to-ph1/"
-  },
-  {
-    "headline": "Oil tankers explode in Strait of Hormuz during unauthorized transit",
-    "continent": "Middle East",
-    "country": "Iran",
-    "category": "logistics",
-    "date": "2026-12-06",
-    "summary": "Five oil tankers reportedly exploded and caught fire while transiting the Strait of Hormuz along unauthorized routes. According to statements from the Iranian Revolutionary Guard Navy, the incidents occurred during ship-to-ship crude oil transfers. State broadcasters aired footage showing the burning vessels, raising immediate concerns over potential disruptions to critical maritime petroleum logistics and regional energy supply chain flows through one of the world's most vital maritime chokepoints.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/iran-claims-five-oil-tankers-exploded-while-transiting-the-strait-of-hormuz/"
-  },
-  {
-    "headline": "Military Coalition Strikes Houthi Targets in Yemen",
-    "continent": "Middle East",
-    "country": "Yemen",
-    "category": "international_relations",
-    "date": "2026-12-06",
-    "summary": "A military coalition initiated a decisive operation against Houthi forces in Yemen in response to ongoing attacks directed at civilian infrastructure in Saudi Arabia. The escalating conflict in the region threatens critical energy facilities, including the Al-Sabaha central station in Sanaa, prompting warnings for civilians to evacuate the area. This military escalation heightens security risks along vital Middle Eastern shipping routes and regional energy supply networks.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/coalition-launches-military-operation-against-houthis-amid-escalating-hostilities/"
   }
 ]
