@@ -1,5 +1,35 @@
 [
   {
+    "headline": "EU Approves First Indian Ship Recycling Facilities",
+    "continent": "Asia",
+    "country": "India",
+    "category": "logistics",
+    "date": "2026-12-20",
+    "summary": "The European Commission has added two Indian ship recycling sites, Shree Ram Vessel Scrap and YSI Recyclers, to its authorized list for handling European Union-flagged vessels. This decision represents the initial approval granted to facilities situated outside the Organisation for Economic Co-operation and Development. The move expands the geographic scope of compliant maritime recycling options available to vessel operators within the EU regulatory framework, potentially altering traditional decommissioning pathways for European maritime assets.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/european-commission-approves-first-indian-ship-recycling-facilities/"
+  },
+  {
+    "headline": "ZIM updates Z7S service rotation with Phuoc An port call",
+    "continent": "Asia",
+    "country": "Vietnam",
+    "category": "logistics",
+    "date": "2026-12-20",
+    "summary": "Ocean carrier ZIM has announced an update to the routing for its ZIM Seven Star Express service, integrating a scheduled stop at Phuoc An Port in Vietnam starting January 16, 2027. Under the revised itinerary, one of the two existing Singapore port calls will be removed, although a single Singapore stop will remain on the return leg of the journey. This operational adjustment aims to optimize regional maritime connectivity and port coverage within Southeast Asia for the container shipping network.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/zim-adds-phuoc-an-port-call-to-z7s-service/"
+  },
+  {
+    "headline": "Yang Ming Expands China-Red Sea Service via Slot Agreement",
+    "continent": "Asia",
+    "country": "China",
+    "category": "logistics",
+    "date": "2026-12-20",
+    "summary": "Taiwanese ocean carrier Yang Ming is enhancing its operational coverage connecting China and the Red Sea through a new slot-chartering arrangement. Set to begin in January 2027, the agreement allows the carrier to secure capacity on the weekly RES/CRX service, which is jointly maintained by CU Lines and Zhonggu Logistics. This strategic move aims to broaden the company's maritime shipping options in a vital trade corridor.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/yang-ming-expands-china-red-sea-coverage-through-slot-agreement/"
+  },
+  {
     "headline": "CMA CGM Updates EPIC Service Route and Port Calls",
     "continent": "Global",
     "country": "Multiple",
@@ -788,6 +818,26 @@
     "summary": "The New York City Council has successfully approved the Delivery Protection Act following a prolonged legislative effort that drew significant attention from labor groups. Attention now shifts toward the practical execution and enforcement of the new regulations, which are expected to face a complex and difficult rollout. The measure specifically targets major e-commerce operations in the region, introducing new oversight and compliance requirements for last-mile delivery networks operating within the metropolitan area.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road"
+  },
+  {
+    "headline": "Panama terminal bids face conflict of interest claims",
+    "continent": "North America",
+    "country": "Panama",
+    "category": "procurement",
+    "date": "2026-12-17",
+    "summary": "A former top U.S. shipping regulator has raised conflict of interest concerns regarding European firms shortlisted for container terminal contracts in Panama. This dispute highlights potential integrity issues in international port infrastructure procurement. The developments could impact regional logistics operations and foreign investment dynamics in critical maritime trade choke points, drawing scrutiny from global industry stakeholders.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/exclusive-conflict-of-interest-in-panama-terminal-bidding-says-former-fmc-chief"
+  },
+  {
+    "headline": "Berlin Digital Freight Forwarder Forto Files for Insolvency",
+    "continent": "Europe",
+    "country": "Germany",
+    "category": "logistics",
+    "date": "2026-12-17",
+    "summary": "Digital freight forwarding enterprise Forto, formerly achieving a valuation of two billion dollars, has initiated insolvency proceedings within Germany. This development highlights ongoing financial pressures within the digital logistics sector, impacting freight management operations across the region and raising concerns regarding the stability of technology-driven supply chain intermediaries operating in European markets.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-files-for-insolvency"
   },
   {
     "headline": "Multiple trucking and logistics firms file for bankruptcy",
@@ -1938,16 +1988,6 @@
     "summary": "Stellantis has announced plans to temporarily halt operations at eleven of its North American manufacturing facilities during the first quarter. These scheduled production pauses are a direct response to ongoing imbalances between current market demand and existing inventory levels. The automotive manufacturer will adjust its factory schedules early in the year to better align output with shifting consumer trends and inventory requirements across the region.",
     "sourceName": "Supply Chain Dive",
     "sourceUrl": "https://www.supplychaindive.com/news/stellantis-reveals-plans-to-periodically-idle-11-north-america-plants-in-q1/886016/"
-  },
-  {
-    "headline": "FedEx expands trailer loading and unloading automation",
-    "continent": "North America",
-    "country": "United States",
-    "category": "storage_distribution",
-    "date": "2026-12-16",
-    "summary": "FedEx is scaling its automated trailer loading and unloading systems following the peak holiday shipping season. The deployment aims to enhance operational efficiency and streamline warehouse workflows as the major carrier continues to integrate advanced robotics across its logistics network to handle high-volume package processing demands.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/"
   },
   {
     "headline": "FedEx and Atlas Air Partner with Vietnam Airlines for Cargo Growth",
@@ -3948,15 +3988,5 @@
     "summary": "Asian carriers Heung-A and Sinokor are expanding their operational reach by securing slot charters on a weekly maritime route connecting China with the Red Sea. Operating under the SRX service designation, the two companies join Ocean Network Express on the loop. A coalition of shipping lines, including RCL, T.S. Lines, and X-Press Feeders, will jointly deploy an active fleet of eight vessels with an average capacity to maintain the scheduled weekly sailings on this critical trade corridor.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/heung-a-and-sinokor-to-take-slots-on-weekly-far-east-red-sea-service/"
-  },
-  {
-    "headline": "CMA CGM removes Turkish ports from East Med Express 2 route",
-    "continent": "Middle East",
-    "country": "Turkey",
-    "category": "logistics",
-    "date": "2026-12-06",
-    "summary": "Ocean carrier CMA CGM has updated its weekly East Med Express 2 shipping service by eliminating stops at the Turkish ports of Antalya and Iskenderun. The loop, which utilizes two vessels of approximately 1,000 TEU capacity, now features a revised port rotation connecting locations in Lebanon, Egypt, and Cyprus. This network adjustment alters regional container shipping connectivity and transit schedules for shippers utilizing this maritime freight corridor.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/cma-cgm-drops-antalya-and-iskenderun-from-emed2-service/"
   }
 ]
