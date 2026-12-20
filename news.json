@@ -1,5 +1,45 @@
 [
   {
+    "headline": "CMA CGM Updates EPIC Service Route and Port Calls",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-20",
+    "summary": "Ocean carrier CMA CGM has implemented changes to its Europe Pakistan India Consortium shipping network, linking Northern Europe, the Middle East, and the Indian subcontinent. The revised route replaces Tangier with Algeciras and integrates a new westbound stop at Port Said, Egypt. These adjustments aim to optimize network efficiency and transit times across the affected trade corridors, modifying the operational rotation for vessels deployed on this strategic international maritime route.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/cma-cgm-adds-port-said-and-revises-epic-service-rotation/"
+  },
+  {
+    "headline": "Alberta Shipmanagement expands container fleet with new Chinese order",
+    "continent": "Asia",
+    "country": "China",
+    "category": "logistics",
+    "date": "2026-12-20",
+    "summary": "A Greek maritime transport enterprise has exercised existing options to commission two additional 1,900 TEU feeder containerships. The Bangkokmax vessels will be constructed by a Chinese shipyard, marking a strategic expansion of the company's maritime asset portfolio within the container shipping sector. Delivery schedules for the newly ordered vessels have been established as part of the ongoing shipbuilding agreement.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/greek-shipowner-alberta-shipmanagement-expands-containership-orderbook/"
+  },
+  {
+    "headline": "Truckload capacity remains constrained despite rate increases",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-20",
+    "summary": "Carrier capacity failed to rebound over the past year even as freight rates trended upward. Market conditions continued to restrict fleet availability within the road transport sector, preventing a return to historical capacity levels. Industry observers noted the persistent imbalance between available equipment and shipping demand throughout the period, highlighting ongoing structural challenges in the trucking sector that defied traditional economic responses to rising pricing.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026"
+  },
+  {
+    "headline": "Port of Los Angeles Achieves Record November Cargo Volume",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-19",
+    "summary": "The Port of Los Angeles processed 974,089 TEUs in November, representing a 25 percent increase compared to the previous year and marking the facility's highest volume for that month. This performance pushed the leading container gateway past 10 million TEUs within an 11-month timeframe for the first time in its history, while also concluding the strongest six-month period recorded across its 119 years of operation.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/port-of-los-angeles-sets-record-cargo-handling-in-november/"
+  },
+  {
     "headline": "SITC launches China's first automated off-dock container depot",
     "continent": "Asia",
     "country": "China",
@@ -748,6 +788,16 @@
     "summary": "The New York City Council has successfully approved the Delivery Protection Act following a prolonged legislative effort that drew significant attention from labor groups. Attention now shifts toward the practical execution and enforcement of the new regulations, which are expected to face a complex and difficult rollout. The measure specifically targets major e-commerce operations in the region, introducing new oversight and compliance requirements for last-mile delivery networks operating within the metropolitan area.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road"
+  },
+  {
+    "headline": "Multiple trucking and logistics firms file for bankruptcy",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-17",
+    "summary": "Eight different trucking and logistics providers operating across various states have recently initiated bankruptcy proceedings. This wave of financial failures highlights ongoing economic pressures and persistent operational distress within the freight sector, arriving immediately ahead of the peak holiday shipping season. The closures reflect broader market challenges affecting capacity and carrier stability nationwide.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/8-trucking-logistics-firms-file-for-bankruptcy-ahead-of-holidays"
   },
   {
     "headline": "UPS Orders Twenty Boeing 777 Freighters to Expand Fleet",
@@ -1900,16 +1950,6 @@
     "sourceUrl": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/"
   },
   {
-    "headline": "Dana and PACCAR Create North American Axle Joint Venture",
-    "continent": "North America",
-    "country": "United States",
-    "category": "manufacturing",
-    "date": "2026-12-16",
-    "summary": "Beginning in mid-2027, a newly established partnership between Dana and PACCAR will manufacture drive axles, steer axles, and associated drivelines. These components are designated for Class 5 through Class 8 commercial trucks operating under the Kenworth and Peterbilt brands. Production operations will take place within North America to support the assembly of these heavy-duty and medium-duty commercial vehicles.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/dana-paccar-axle-joint-venture"
-  },
-  {
     "headline": "FedEx and Atlas Air Partner with Vietnam Airlines for Cargo Growth",
     "continent": "Asia",
     "country": "Vietnam",
@@ -1938,16 +1978,6 @@
     "summary": "Maritime transport through the Strait of Hormuz is increasingly dictated by contract law alongside military risks and insurance pricing. Rather than fully closing the strategic waterway, regional military pressure and calculated attacks allow operators to utilize specific contractual clauses to exit agreements and determine financial liability when vessel entry becomes unviable. This legal layer has emerged as a primary mechanism influencing commercial shipping decisions and routing strategies in the volatile region, affecting global supply chain flows and operational risk management.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/exlainer-the-clause-that-guards-the-strait/"
-  },
-  {
-    "headline": "Helly Hansen to close Washington distribution center",
-    "continent": "North America",
-    "country": "United States",
-    "category": "storage_distribution",
-    "date": "2026-12-15",
-    "summary": "Apparel brand Helly Hansen has announced the phased closure of its distribution center located in Washington state. The wind-down operations are scheduled to occur progressively between March and August of the following year. This facility consolidation moves forward despite the brand being designated as a primary growth driver by its parent company, Kontoor Brands, signaling a notable shift in the company's operational footprint and fulfillment network strategy.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/helly-hansen-to-close-washington-distribution-center/877159/"
   },
   {
     "headline": "Croatian Rail Freight Volume Rises Significantly in Q3",
@@ -2180,16 +2210,6 @@
     "sourceUrl": "https://theloadstar.com/call-for-rules-on-charges-as-australian-stevedores-rake-in-record-profits/"
   },
   {
-    "headline": "India Secures Major Trade Pacts with US and Canada",
-    "continent": "North America",
-    "country": "India",
-    "category": "international_relations",
-    "date": "2026-12-15",
-    "summary": "India has advanced its export strategy by finalizing significant bilateral trade agreements with North American partners. Leadership has established a comprehensive economic partnership agreement with Canada alongside an interim trade pact with the United States. These accords aim to dramatically scale up bilateral commerce over the decade, setting specific targets of fifty billion dollars with Canada and five hundred billion dollars with the United States by the year 2030, thereby reshaping global sourcing and trade flows.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/indias-export-push-sees-new-trade-deals-with-canada-and-the-us/"
-  },
-  {
     "headline": "Asian Export Freight Rates Surge Amid Global Port Congestion",
     "continent": "Global",
     "country": "Multiple",
@@ -2418,16 +2438,6 @@
     "summary": "Taiwanese carrier Yang Ming anticipates securing increased pricing during upcoming contract negotiations for Transpacific and Asia-Europe trade lanes. The optimistic outlook follows strong financial results reported for the first three quarters of the year. Management notes that export volumes from Asia are currently being driven by pre-stocking demand ahead of the early February holiday period. Consequently, spot freight rates across US and European shipping routes are projected to experience gradual upward momentum as peak shipping periods approach.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/yang-ming-eyes-hike-in-transpacific-and-asia-europe-contract-rates/"
-  },
-  {
-    "headline": "Global air cargo demand slows while freight rates remain elevated",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Worldwide air cargo demand growth has decelerated to one percent year over year, with key corridors like the transpacific market displaying signs of fading momentum. Despite this softening in volume, shippers continue to face high costs as global spot rates ticked upward to $4.22 per kilogram. Pricing remains significantly higher than levels recorded during the same period last year, offering little financial relief for global supply chain operators utilizing air freight.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/global-air-cargo-demand-softens-but-rates-hold-firm/"
   },
   {
     "headline": "EU Investigates €131M Restructuring Aid for Rail Freight Lineas",
@@ -3948,25 +3958,5 @@
     "summary": "Ocean carrier CMA CGM has updated its weekly East Med Express 2 shipping service by eliminating stops at the Turkish ports of Antalya and Iskenderun. The loop, which utilizes two vessels of approximately 1,000 TEU capacity, now features a revised port rotation connecting locations in Lebanon, Egypt, and Cyprus. This network adjustment alters regional container shipping connectivity and transit schedules for shippers utilizing this maritime freight corridor.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/cma-cgm-drops-antalya-and-iskenderun-from-emed2-service/"
-  },
-  {
-    "headline": "Namsung Shipping Updates South Korea-Japan Loop with Oita Call",
-    "continent": "Asia",
-    "country": "Japan",
-    "category": "logistics",
-    "date": "2026-12-06",
-    "summary": "Namsung Shipping is modifying its BJ1 maritime service connecting South Korea and Japan by integrating a fortnightly call at the port of Oita. Oita will alternate with Hakata as the final stop in Japan prior to vessels returning to Busan. The service utilizes a single one-thousand TEU capacity vessel to maintain the loop, aiming to adjust regional maritime connectivity and port rotation schedules between the two nations.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/namsung-adds-fortnightly-oita-call-to-south-korea-japan-service/"
-  },
-  {
-    "headline": "Maersk Expands Asian Feeder Network with New Shuttle and Route Addition",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-06",
-    "summary": "Ocean carrier Maersk is scheduled to enhance its Southeast Asian maritime network by introducing a weekly feeder service connecting Jakarta and Tanjung Pelepas using a 2,500 TEU vessel. Additionally, the shipping company will integrate Subic Bay into its existing PH1 network. These adjustments aim to improve regional maritime connectivity and transit options for cargo movement across Indonesia and the Philippines.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/maersk-to-launch-jakarta-tanjung-pelepas-shuttle-and-add-subic-bay-to-ph1/"
   }
 ]
