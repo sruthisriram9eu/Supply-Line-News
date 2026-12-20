@@ -1,5 +1,45 @@
 [
   {
+    "headline": "Northern Sea Route Container Traffic Rises in 2026",
+    "continent": "Europe",
+    "country": "Russia",
+    "category": "logistics",
+    "date": "2026-12-20",
+    "summary": "Container shipping along the Northern Sea Route increased during the 2026 navigation season, recording 31 voyages. Despite this expansion in overall traffic, commercial operations connecting the Far East and Northern Europe stayed limited in scale. The route continues to encounter substantial operational hurdles that restrict widespread adoption for regular trade between Asia and Europe, according to recent figures from the Centre for High North Logistics.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/northern-sea-route-container-traffic-grows-but-asia-europe-trade-remains-limited/"
+  },
+  {
+    "headline": "Yang Ming and KMTC Revise Intra-Asia Slot Agreements",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-20",
+    "summary": "Ocean carriers Yang Ming and Korea Marine Transport Co. are restructuring their intra-Asia service networks by modifying slot-chartering agreements, based on industry shipping reports. Beginning in January 2027, Yang Ming will secure slot allocations on the Manila to Singapore route of the Philippines Express service, which is cooperatively run by Ocean Network Express and Samudera. These adjustments reflect ongoing optimization strategies among regional container operators to enhance schedule reliability and network coverage across key Southeast Asian maritime trade corridors.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/yang-ming-and-kmtc-adjust-intra-asia-slot-arrangements/"
+  },
+  {
+    "headline": "Maersk's Aliança expands Brazilian domestic shipping network",
+    "continent": "South America",
+    "country": "Brazil",
+    "category": "logistics",
+    "date": "2026-12-20",
+    "summary": "Aliança Navegação e Logística, a Brazilian subsidiary of Maersk, is growing its domestic container shipping operations by incorporating Paranaguá and Itajaí into its network. The expansion is achieved through slot agreements on a weekly service managed by Norcoast, a coastal shipping joint venture between Hapag-Lloyd and Norsul. This move enhances the company's cabotage offerings in the region, allowing it to market additional coastal routes and improve domestic freight connectivity.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersks-alianca-expands-brazilian-cabotage-network-through-norcoast/"
+  },
+  {
+    "headline": "Mexico Reports 27.6% Drop in Cargo Truck Theft",
+    "continent": "North America",
+    "country": "Mexico",
+    "category": "logistics",
+    "date": "2026-12-20",
+    "summary": "Official reports from Mexico indicate a significant 27.6 percent decline in cargo truck thefts. Despite the overall decrease in stolen freight, representatives from the trucking industry report that criminal attacks are becoming increasingly violent. This ongoing threat highlights persistent security challenges for logistics operations and freight transport across the region, necessitating continued vigilance and protective measures for supply chain networks operating through the Mexican borderlands.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist"
+  },
+  {
     "headline": "EU Approves First Indian Ship Recycling Facilities",
     "continent": "Asia",
     "country": "India",
@@ -1430,6 +1470,16 @@
     "sourceUrl": "https://container-news.com/hapag-lloyd-introduces-container-renomination-charges-in-saudi-arabia/"
   },
   {
+    "headline": "Orderful launches MCP server to integrate EDI data with AI",
+    "continent": "North America",
+    "country": "United States",
+    "category": "strategy",
+    "date": "2026-12-16",
+    "summary": "Orderful has introduced a Model Context Protocol server designed to connect live Electronic Data Interchange information directly to artificial intelligence assistants such as Claude, ChatGPT, and Gemini. Early enterprise users, including Hirschbach and Dude Wipes, are leveraging this technology to identify and resolve supply chain data discrepancies more efficiently.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/orderful-mcp-server-ai-assistants-edi"
+  },
+  {
     "headline": "U.S. rail traffic and intermodal volume rise year-over-year",
     "continent": "North America",
     "country": "United States",
@@ -1968,26 +2018,6 @@
     "summary": "Industry veteran and Uber Freight co-founder Bill Driegert has emerged from stealth mode with twenty million dollars in funding for a new freight technology venture. The startup aims to redefine the traditional role of freight brokers, a business model influenced by recent legal decisions affecting intermediaries in the American transportation sector. The leadership team brings extensive experience from prominent logistics operations, including past roles at Coyote Logistics and Amazon, signaling a significant new development in freight technology and logistics intermediation.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/freight-company-bill-driegerts-20m-bet-that-a-broker-isnt-a-broker/"
-  },
-  {
-    "headline": "Trimble Sells Transportation and Logistics Unit for $2.2B",
-    "continent": "North America",
-    "country": "United States",
-    "category": "strategy",
-    "date": "2026-12-16",
-    "summary": "Trimble has reached definitive agreements to divest its entire transportation and logistics division through two separate cash transactions totaling $2.2 billion. Private equity firms Advent International and Generation Investment Management are set to acquire the Transporeon, Enterprise, and Forestry segments. Meanwhile, Welsh, Carson, Anderson and Stowe will purchase the Maps business. This major portfolio restructuring highlights ongoing strategic shifts and consolidation within the freight technology and logistics software sector as companies realign their core operations and investment priorities.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/ma-radar-trimble-otr-solutions/"
-  },
-  {
-    "headline": "Stellantis to Periodically Idle 11 North American Plants in Q1",
-    "continent": "North America",
-    "country": "Multiple",
-    "category": "manufacturing",
-    "date": "2026-12-16",
-    "summary": "Stellantis has announced plans to temporarily halt operations at eleven of its North American manufacturing facilities during the first quarter. These scheduled production pauses are a direct response to ongoing imbalances between current market demand and existing inventory levels. The automotive manufacturer will adjust its factory schedules early in the year to better align output with shifting consumer trends and inventory requirements across the region.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/stellantis-reveals-plans-to-periodically-idle-11-north-america-plants-in-q1/886016/"
   },
   {
     "headline": "FedEx and Atlas Air Partner with Vietnam Airlines for Cargo Growth",
@@ -3948,45 +3978,5 @@
     "summary": "Singapore-based Purus has expanded its vessel portfolio through a new agreement with South Korea's Samsung Heavy Industries. The shipbuilder secured a contract valued at approximately $248 million for the construction of a single liquefied natural gas carrier. The agreement specifies a delivery timeline set for August 2029, reflecting continued fleet expansion investments by the maritime operator within the global shipping and logistics sector.",
     "sourceName": "Splash247",
     "sourceUrl": "https://splash247.com/purus-adds-to-samsung-lng-carrier-orderbook/"
-  },
-  {
-    "headline": "Grimaldi Orders Five Giant Car Carriers in China",
-    "continent": "Asia",
-    "country": "China",
-    "category": "logistics",
-    "date": "2026-12-06",
-    "summary": "Italian shipping company Grimaldi Group has finalized a contract exceeding 600 million dollars for five ultra-large pure car and truck carriers. The massive vessels, each with a capacity of 11,500 car equivalent units, will be constructed by Guangzhou Shipyard International and China Shipbuilding Trading. This significant acquisition forms part of the Naples-based operator's ongoing fleet expansion and modernization initiative, highlighting continued reliance on Chinese shipbuilding capacity to support global maritime logistics and vehicle transport operations.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/grimaldi-firms-up-massive-car-carrier-order-in-china/"
-  },
-  {
-    "headline": "Seacon Shipping secures $30M kamsarmax bulker charter",
-    "continent": "Asia",
-    "country": "China",
-    "category": "logistics",
-    "date": "2026-12-06",
-    "summary": "Hong Kong-listed Seacon Shipping has expanded its dry bulk vessel capacity through a forward charter agreement. Its Singapore-based subsidiary, Seacon Drybulk, secured an 82,000 dwt kamsarmax newbuilding from Shanghai Leading Energy Shipping, a subsidiary of the Chinese state-owned energy enterprise Huaneng. The deal is valued at approximately $30 million and will strengthen the company's maritime logistics and fleet capabilities for dry bulk transport.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/seacon-lines-up-30m-bulker-charter-deal/"
-  },
-  {
-    "headline": "CMA CGM removes Huelva port from weekly ALGOM shipping service",
-    "continent": "Europe",
-    "country": "Spain",
-    "category": "logistics",
-    "date": "2026-12-06",
-    "summary": "Container shipping line CMA CGM has altered its Euronaf Loop Oran Mostaganem service by eliminating the Spanish port of Huelva from the weekly route. The maritime connection links Spain and France with Algeria using container vessels of approximately 1,100 TEU capacity. Following the adjustment, the updated vessel rotation now originates in Barcelona, proceeds to Marseille and Valencia, continues on to the Algerian destinations of Oran and Mostaganem, and concludes the journey back at Barcelona.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/cma-cgm-drops-huelva-from-weekly-algom-service/"
-  },
-  {
-    "headline": "Heung-A and Sinokor Join Far East to Red Sea Shipping Loop",
-    "continent": "Asia",
-    "country": "China",
-    "category": "logistics",
-    "date": "2026-12-06",
-    "summary": "Asian carriers Heung-A and Sinokor are expanding their operational reach by securing slot charters on a weekly maritime route connecting China with the Red Sea. Operating under the SRX service designation, the two companies join Ocean Network Express on the loop. A coalition of shipping lines, including RCL, T.S. Lines, and X-Press Feeders, will jointly deploy an active fleet of eight vessels with an average capacity to maintain the scheduled weekly sailings on this critical trade corridor.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/heung-a-and-sinokor-to-take-slots-on-weekly-far-east-red-sea-service/"
   }
 ]
