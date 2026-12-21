@@ -1,5 +1,17 @@
 [
   {
+    "headline": "Testing AI Agents for Supply Chain Disruption Recovery",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-18",
+    "summary": "Researchers studied how large language models can coordinate buyers, suppliers, and carriers during supply chain disruptions when information is incomplete. Testing three multi-agent settings against a rule-based benchmark across 192 cases, the team found that baseline LLM agents incurred higher operating costs. Adding decision aids reduced costly recoveries but led to missed opportunities, while guardrails further improved costs. The study highlights that while AI can assist in recovery planning, managing costs and constraints under partial information remains difficult.",
+    "whyItMatters": "This early-stage research shows how AI multi-agent systems could eventually help coordinate recovery plans, though current limitations remain.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.30988v1"
+  },
+  {
     "headline": "Boston Dynamics aims for double speed after factory pilot",
     "continent": "North America",
     "country": "United States",
@@ -10,6 +22,18 @@
     "whyItMatters": "This early-stage deployment highlights both the potential and current speed limitations of humanoid robots in automotive manufacturing supply chains.",
     "sourceName": "The Robot Report",
     "sourceUrl": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/"
+  },
+  {
+    "headline": "How Misleading Supplier Behavior Ripples Through Supply Networks",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-17",
+    "summary": "Researchers studied how inaccurate supplier data impacts overall supply chain operations. By training agent profiles on historical delivery records from an engineering company, the team simulated five different supplier behaviors across various network structures and demand shocks. The study found that optimistic and conservative supplier behaviors cause the greatest service losses, while the underlying network topology affects backlog amplification and ordering variability. These insights demonstrate how individual misrepresentations can combine to create systemic operational risks across entire supply networks.",
+    "whyItMatters": "This early-stage research could help managers better anticipate how unreliable supplier data amplifies disruptions throughout supply networks.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.29733v1"
   },
   {
     "headline": "Robotic T-shirt assembly using adhesive instead of traditional stitches",
