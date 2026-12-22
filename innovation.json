@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Combining ABC and XYZ data to cut municipal procurement carbon emissions",
+    "continent": "Europe",
+    "country": "Austria",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-21",
+    "summary": "Researchers in Austria evaluated purchase records from two small municipalities between 2018 and 2022 to track CO2 equivalents in public procurement. By combining ABC and XYZ inventory analysis methods with emissions data, the study identified which durable goods and consumables generate the most carbon. Initial results show that emissions are heavily concentrated in just a few categories, such as de-icing salt and flocculants, which account for the vast majority of impacts in the tested municipalities.",
+    "whyItMatters": "This early-stage research could help public buyers and supply chain managers target high-emission items for quick carbon reductions.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.34787v1"
+  },
+  {
+    "headline": "Game Theory Model Analyzes Blockchain and Delivery Governance in Food Supply Chains",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-19",
+    "summary": "Researchers developed a mathematical model to study how food-delivery platforms and restaurants share costs, commissions, and delivery authority. The study examines how delivery governance impacts investments in dish quality, service reputation, and blockchain technology for reusable packaging. The game-theoretic analysis shows that profit-sharing effectiveness depends on each party's ability to build quality or reputation, while blockchain helps preserve delivery-service reputation and supports meal-box recovery. Higher platform commissions also strengthen the platform's incentive to adopt blockchain.",
+    "whyItMatters": "This early-stage research could help food-delivery supply chains optimize platform governance, commission structures, and blockchain adoption for sustainable packaging.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.32533v1"
+  },
+  {
     "headline": "Testing AI Agents for Supply Chain Disruption Recovery",
     "continent": "Global",
     "country": "Multiple",
