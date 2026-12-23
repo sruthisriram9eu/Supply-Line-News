@@ -1,5 +1,125 @@
 [
   {
+    "headline": "Saudi Red Sea ports face Houthi security threats",
+    "continent": "Middle East",
+    "country": "Saudi Arabia",
+    "category": "international_relations",
+    "date": "2026-12-23",
+    "summary": "Saudi Arabia's Red Sea maritime gateways are confronting severe operational threats following a military escalation. After a coalition strike on a Houthi-held port, militant forces designated all Saudi Red Sea ports as targets and instructed maritime shipping companies to evacuate the area. While these critical supply chain hubs retain the physical capability to survive the ongoing regional tensions, maintaining normal operational status and ensuring secure vessel traffic has become a major challenge for regional logistics and international trade.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/explainer-saudi-ports-under-new-operational-status/"
+  },
+  {
+    "headline": "Ernst Russ sells feeder containership to expand bulker fleet",
+    "continent": "Europe",
+    "country": "Germany",
+    "category": "logistics",
+    "date": "2026-12-23",
+    "summary": "Hamburg-based shipowner Ernst Russ AG is actively diversifying and modernizing its maritime assets through a strategic fleet adjustment. The company has finalized an agreement to divest its 2006-built feeder containership, which features a capacity of 917 TEU. Simultaneously, the firm is expanding its bulk carrier operations by acquiring two modern handymax bulkers. This maneuver reflects ongoing adjustments in vessel allocation within the maritime logistics sector as operators recalibrate their capacity mix between containerized shipping and dry bulk transport.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/ernst-russ-sells-feeder-containership-and-expands-bulker-fleet/"
+  },
+  {
+    "headline": "BIMCO ESG Network links crew wellbeing to maritime safety",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-22",
+    "summary": "The recent gathering of the BIMCO ESG Network focused on the connection between crew welfare, vessel safety, and insurance risk metrics. Industry representatives reviewed a newly developed checklist intended to assist marine insurers in incorporating human factors into their comprehensive risk evaluations. Discussions centered on how prioritizing personnel conditions directly influences overall operational safety and loss prevention across maritime supply chains.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/bimco-esg-network-explores-the-link-between-crew-wellbeing-ship-safety-and-insurance-risk/"
+  },
+  {
+    "headline": "Pakistan ship recycling prices may match Bangladesh by 2027",
+    "continent": "Asia",
+    "country": "Pakistan",
+    "category": "logistics",
+    "date": "2026-12-22",
+    "summary": "Pakistan is projected to align with Bangladesh as a leading ship recycling market on the Indian subcontinent by the first quarter of 2027, according to an industry specialist. Although domestic steel demand remains soft, Bangladeshi buyers have recently outbid regional competitors for vessels. As market conditions evolve across the region, pricing parity between the two nations is anticipated, which could shift scrap vessel purchasing patterns and influence global maritime asset dismantling strategies over the next few years.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/pakistan-could-match-bangladeshs-ship-recycling-prices-in-first-quarter-of-2027-predicts-wirana/"
+  },
+  {
+    "headline": "Strait of Hormuz ship attacks hit weekly high",
+    "continent": "Middle East",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2026-12-22",
+    "summary": "Maritime security data reveals a record number of vessel attacks in and around the Strait of Hormuz within a single week. Between mid and late December, at least thirteen ships, primarily oil tankers, reported being targeted. This surge highlights escalating risks to critical maritime trade routes and international energy logistics in the region, threatening vital shipping lanes and supply chain stability for petroleum products passing through the strategic chokepoint.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/hormuz-ship-attacks-reach-new-weekly-record/"
+  },
+  {
+    "headline": "India executes first ship-to-ship LNG and ammonia transfer",
+    "continent": "Asia",
+    "country": "India",
+    "category": "logistics",
+    "date": "2026-12-22",
+    "summary": "India has successfully carried out its inaugural ship-to-ship transfer of liquefied natural gas and ammonia at the Vadinar facility, managed by the Deendayal Port Authority. This operational milestone supports national objectives to enhance port efficiency and advance the handling of cleaner alternative fuels across the country's maritime network.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/india-completes-its-first-lng-ammonia-ship-to-ship-transfer-shipping-minister/"
+  },
+  {
+    "headline": "IMDG Code Amendment 43-26 for Dangerous Goods by Sea",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-22",
+    "summary": "Maritime regulators have adopted Amendment 43-26 to the International Maritime Dangerous Goods Code, introducing new compliance requirements for maritime freight operations. Guidance has been published to help supply chain stakeholders navigate the updated standards ahead of voluntary implementation scheduled for January 2027. The changes impact multiple areas of hazardous materials transport and require advanced preparation by ocean carriers and shippers.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/carrying-dangerous-goods-prepare-for-the-imdg-code-amendment-43-26/"
+  },
+  {
+    "headline": "Ocean Network Express Names First Methanol Dual-Fuel Vessel",
+    "continent": "Asia",
+    "country": "China",
+    "category": "sustainability",
+    "date": "2026-12-22",
+    "summary": "Ocean Network Express celebrated the naming ceremony for its inaugural methanol dual-fuel container vessel, the ONE GREEN, at the Jiangnan Shipyard in Shanghai, China. With a capacity of 13,000 TEU, the vessel represents the first delivery in a planned series of alternative-fuel newbuilds ordered by the company. This milestone highlights the carrier's ongoing integration of sustainable propulsion technologies into its global fleet to support environmental initiatives within maritime logistics and international trade operations.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/ocean-network-express-marks-significant-milestone-with-naming-of-first-methanol-dual-fuel-vessel-one-green/"
+  },
+  {
+    "headline": "CMA CGM Proposes 30% Capacity Boost at Port of LA",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-22",
+    "summary": "Ocean carrier CMA CGM and Fenix Marine Services have submitted a proposal to expand annual container handling capacity at the Port of Los Angeles. If approved, the initiative will add 600,000 TEUs to the terminal's throughput, significantly enhancing gateway capabilities for cargo moving through the crucial North American port. This expansion aims to alleviate congestion and improve overall maritime logistics efficiency at one of the busiest shipping hubs in the region.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/"
+  },
+  {
+    "headline": "Senator Demands Retailers Exclude Tariff Refunds From Executive Pay",
+    "continent": "North America",
+    "country": "United States",
+    "category": "strategy",
+    "date": "2026-12-22",
+    "summary": "A United States senator has urged major retail corporations, such as Amazon, Walmart, and Target, to ensure that upcoming tariff refunds are not funneled into executive compensation packages. Letters were dispatched to the leadership of the companies that received the largest financial reimbursements, calling for accountability and demanding that these funds be handled transparently rather than benefiting top-level management. The inquiry highlights ongoing scrutiny over how large enterprises manage trade-related financial recoveries and corporate governance practices.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/"
+  },
+  {
+    "headline": "Russian Attacks on Black Sea Cargo Ships Escalate Trade Crisis",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2026-12-22",
+    "summary": "Recent military strikes targeting cargo vessels near NATO territorial waters have severely disrupted a crucial maritime grain corridor in the Black Sea region. The escalating conflict is tightening capacity and driving up transportation expenses for international agricultural trade. This ongoing security threat highlights vulnerabilities in regional maritime routes, forcing logistics operators to reevaluate vessel safety and navigate rising insurance and operational premiums amid heightened geopolitical tensions.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis"
+  },
+  {
+    "headline": "Heniff Transportation secures investment from Davidson Kempner",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-22",
+    "summary": "Bulk freight carrier Heniff Transportation Systems has secured financial backing from investment firm Davidson Kempner. The transaction is part of a comprehensive balance sheet recapitalization initiative that also involves current stakeholder Olympus Partners. This strategic financial maneuver aims to restructure the transportation provider's capital structure and support ongoing operations within the logistics sector.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/bulk-hauler-heniff-lands-additional-investor"
+  },
+  {
     "headline": "Jiangsu Zhiyuan Secures Chemical Tanker Order",
     "continent": "Asia",
     "country": "China",
@@ -2320,26 +2440,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/georgia-ports-authority-orders-four-konecranes-ship-to-shore-cranes-to-port-of-savannah/"
   },
   {
-    "headline": "US fuel oil supply drops significantly in December",
-    "continent": "North America",
-    "country": "United States",
-    "category": "procurement",
-    "date": "2026-12-17",
-    "summary": "Data from the Energy Information Administration indicates that the average daily supply of fuel oil in the US declined sharply during the first part of December compared to November. While domestic production saw a slight increase of 5,000 barrels per day to reach 330,000 barrels daily, the overall supply fell by 124,000 barrels per day down to 227,000 barrels. This substantial reduction marks a 35 percent drop in supplied fuel oil over the course of the month.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/us-fuel-oil-supply-drops-in-december/"
-  },
-  {
-    "headline": "Philadelphia Factory Activity Shows Weaker Expansion",
-    "continent": "North America",
-    "country": "United States",
-    "category": "manufacturing",
-    "date": "2026-12-17",
-    "summary": "Regional manufacturing momentum in the Philadelphia area slowed further in December 2026, with the Federal Reserve's manufacturing index dropping to 2.3 from 6.3 in November. This decline significantly missed market forecasts and represents the slowest growth rate since May. Despite the broader deceleration in sector activity, the sub-index for new orders experienced a notable rebound, indicating mixed underlying pressures within the regional industrial base.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/philadelphia-factory-activity-loses-further-momentum/"
-  },
-  {
     "headline": "Ocean carriers push back against fixed rates amid capacity shocks",
     "continent": "Global",
     "country": "Multiple",
@@ -2358,16 +2458,6 @@
     "summary": "The European Union has reached a provisional agreement permitting heavier and longer commercial trucks to conduct cross-border operations between member states that already authorize higher domestic limits. The new rules allow international vehicle combinations of up to 44 tonnes, alongside increased length allowances for transport vehicles carrying standard 45-foot and 48-foot shipping containers. While road freight operators have praised the regulatory update for boosting transport efficiency, safety advocates have strongly criticized the decision, arguing that the policy lacks sufficient protective measures for other road users.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/mixed-reception-to-eu-green-light-for-heavier-and-longer-trucks/"
-  },
-  {
-    "headline": "New York City targets Amazon last-mile operations with new oversight bill",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-17",
-    "summary": "New York City legislators have advanced a measure known as the Delivery Protection Act, increasing regulatory oversight on major e-commerce last-mile fulfillment operations. The legislative push comes despite warnings from the retailer that the added restrictions could force the company to relocate its final-delivery infrastructure outside municipal borders. If enacted, the measure will significantly impact urban logistics networks and the future execution of high-density metropolitan distribution strategies for large operators.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/"
   },
   {
     "headline": "Eastern Pacific Partners with Wallenius Wilhelmsen on Fleet Expansion",
@@ -2818,26 +2908,6 @@
     "summary": "The ship recycling market in the Indian subcontinent is experiencing renewed momentum, driven by higher scrap prices and positive seasonal conditions. Regulatory developments from the European Union have provided a significant boost to India's breaking yards, enhancing the sector's outlook. Industry reports highlight increased activity and strengthening fundamentals across key regional facilities, signaling improved operational prospects for ship dismantlers in the area as compliance standards gain wider recognition.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/ship-recycling-market-gains-momentum-as-eu-approval-boosts-alang-prospects/"
-  },
-  {
-    "headline": "Veson Nautical Issues 2026 Shipping Report Amid Tanker Shifts",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-16",
-    "summary": "Maritime data provider Veson Nautical has published its annual shipping market analysis, reviewing trends across ten vessel segments for the past year. The report highlights significant industry volatility and shifting strategies within the tanker sector driven by geopolitical tensions in the Strait of Hormuz. The evaluation covers broader commercial patterns including newbuilding orders, vessel sales and purchases, and demolition metrics across global maritime trade routes.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/veson-nautical-releases-2026-end-of-year-shipping-market-report-as-hormuz-crisis-reshapes-tanker-sector/"
-  },
-  {
-    "headline": "Baltic Dry Index Drops for Fifth Consecutive Day",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-16",
-    "summary": "The global shipping freight rate benchmark for dry bulk commodities experienced a five-day downward trend, declining slightly to hit its lowest level since early December. This drop was influenced by falling rates within the panamax segment, which typically handles large shipments of essential dry bulk goods such as coal and grain across international shipping lanes. The continued retreat reflects shifting maritime transportation costs and demand conditions for key raw material logistics.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-for-5th-day/"
   },
   {
     "headline": "Berlin logistics unicorn Forto files for insolvency",
@@ -3878,55 +3948,5 @@
     "summary": "Greek maritime transport provider Contships Logistics has advanced its fleet modernization strategy by executing shipbuilding contracts in China for ten containerships, alongside options for twenty additional vessels. The firm finalized these agreements with Hubei Guangji Green Energy Shipbuilding Group following an initial letter of intent issued in October. Delivery of the first ten new vessels is anticipated to begin according to schedule, bolstering the company's regional shipping capacity and feeder operations.",
     "sourceName": "Splash247",
     "sourceUrl": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/"
-  },
-  {
-    "headline": "OOCL Invests $4.2 Billion in 27 New Containerships",
-    "continent": "Asia",
-    "country": "China",
-    "category": "logistics",
-    "date": "2026-12-11",
-    "summary": "A major Hong Kong-based container shipping line is investing $4.2 billion to significantly expand its operating fleet with twenty-seven new vessels. The expansion strategy involves placing direct shipyard orders in China alongside securing long-term charter agreements with key industry partners. Regulatory disclosures from the parent organization detail the comprehensive fleet growth initiative, which spans multiple shipbuilding contracts and leasing arrangements designed to enhance long-term maritime transport capacity and operational reach.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/"
-  },
-  {
-    "headline": "Seatrium secures jackup vessels for TenneT offshore project",
-    "continent": "Europe",
-    "country": "Netherlands",
-    "category": "logistics",
-    "date": "2026-12-11",
-    "summary": "Seatrium Offshore Renewables has finalized a long-term charter agreement for two specialized jackup vessels to support upcoming renewable energy infrastructure projects. The contract involves deploying the JB 121 and JB 117 vessels to manage the hook-up and commissioning phases for three major offshore converter platforms in the region. These assets will directly service transmission system operations for critical Dutch grid developments, specifically targeting the IJmuiden Ver Beta, IJmuiden Ver Gamma, and Nederwiek 2 offshore installations.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/seatrium-secures-two-jackups-for-multiyear-tennet-offshore-campaign/"
-  },
-  {
-    "headline": "Venezuela objects to ExxonMobil offshore exploration in Guyana",
-    "continent": "South America",
-    "country": "Guyana",
-    "category": "international_relations",
-    "date": "2026-12-11",
-    "summary": "Venezuela has formally opposed renewed offshore hydrocarbon exploration in a disputed maritime region near Guyana, following ExxonMobil's acquisition of an 80 percent interest in the Roraima block and subsequent operational plans. The Venezuelan foreign ministry rejected statements from Guyanese officials regarding upcoming activity in the contested territory, warning against unilateral energy production in the area. This ongoing geopolitical dispute carries implications for regional energy investments, maritime trade routes, and international resource procurement strategies.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/venezuela-warns-guyana-over-exxonmobil-offshore-exploration-plans/"
-  },
-  {
-    "headline": "Associated British Ports expands Cardiff port industrial estate",
-    "continent": "Europe",
-    "country": "United Kingdom",
-    "category": "storage_distribution",
-    "date": "2026-12-11",
-    "summary": "Associated British Ports has finalized the acquisition of a 5.8-acre industrial property adjacent to the Port of Cardiff. Formerly operating as a timber yard on Clipper Road, this strategic purchase expands the available port estate in the Welsh capital. The newly acquired land provides fresh real estate opportunities for commercial tenants and logistics operations looking to establish or grow their presence within the port area, enhancing regional distribution capabilities.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/abp-enlarge-the-estate-at-the-port-of-cardiff/"
-  },
-  {
-    "headline": "SOHAR Port and Freezone Hosts SME Integration Event",
-    "continent": "Middle East",
-    "country": "Oman",
-    "category": "strategy",
-    "date": "2026-12-11",
-    "summary": "SOHAR Port and Freezone recently hosted the sixth National Equal Opportunities Exhibition in collaboration with regional authorities. The event was designed to showcase local capabilities, foster closer business collaboration, and strengthen supply chain integration within the existing commercial ecosystem. By providing a dedicated platform, the initiative aimed to connect small and medium-sized enterprises with broader market opportunities, supporting domestic growth and enhancing operational connectivity across the region's trade network.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/sohar-port-and-freezone-brings-omani-smes-closer/"
   }
 ]
