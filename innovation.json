@@ -1,5 +1,17 @@
 [
   {
+    "headline": "Study links European medicine shortages to single-source API reliance in China",
+    "continent": "Europe",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-22",
+    "summary": "Researchers analyzed four European regulatory databases to map the manufacturing network for critical and essential medicines in the EU. They found that dozens of vital drugs rely on a single European-registered supplier for their active pharmaceutical ingredients, and identified a strong statistical link between higher import shares from China and an increased risk of local drug shortages. The study also used trade network models to trace how member states are directly and indirectly exposed to these geographic supply chain vulnerabilities.",
+    "whyItMatters": "This early-stage research highlights how single-country dependencies can drive pharmaceutical shortages, suggesting procurement teams need deeper visibility into tier-one and indirect API sources.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.37369v1"
+  },
+  {
     "headline": "Combining ABC and XYZ data to cut municipal procurement carbon emissions",
     "continent": "Europe",
     "country": "Austria",
