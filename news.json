@@ -1,5 +1,125 @@
 [
   {
+    "headline": "ONE Welcomes First Methanol Dual-Fuel Containership",
+    "continent": "Asia",
+    "country": "China",
+    "category": "sustainability",
+    "date": "2026-12-24",
+    "summary": "Ocean Network Express has christened its inaugural methanol dual-fuel containership, the ONE GREEN, built by Jiangnan Shipyard in Shanghai. The 13,000 TEU vessel represents the first delivery in a planned series of similar eco-friendly ships ordered by the Singapore-based carrier as part of its fleet modernization and sustainability strategy. The shipbuilding contracts for this series were initially signed in January 2024, marking a significant step toward adopting alternative marine fuels.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/one-names-its-first-methanol-dual-fuel-containership/"
+  },
+  {
+    "headline": "Arkas Line expands reefer fleet with 1,000 new containers",
+    "continent": "Europe",
+    "country": "Turkey",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "Arkas Line is increasing its refrigerated container fleet by adding 1,000 new units, incorporating advanced controlled atmosphere technology from Daikin. This expansion enhances the carrier's temperature-controlled logistics capabilities, specifically targeting sensitive fresh produce that demands extended transit durations. The company runs regular shipping routes throughout the Mediterranean, Black Sea, and Western regions, supporting perishable goods transportation across these maritime corridors.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/arkas-line-adds-1000-reefer-containers-and-introduces-controlled-atmosphere-technology/"
+  },
+  {
+    "headline": "CloudTrucks Pivots to SaaS Model Amid Carrier Changes",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "CloudTrucks is pivoting its business model to operate exclusively as a software provider, stepping away from its previous motor carrier operations. This strategic shift leaves several drivers facing operational uncertainty as the company reorganizes its platform focus. The digital dispatch and management provider aims to transition its technology capabilities toward standalone software solutions for independent carriers and trucking businesses, marking a significant change in its market approach.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty"
+  },
+  {
+    "headline": "Smart Ship Hub Nears 900 Vessels With Maritime Tech",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-23",
+    "summary": "Smart Ship Hub is expanding its maritime intelligence platform deployment toward 900 contracted vessels. Serving shipowners, operators, charterers, insurers, and ports, the technology addresses rising demand for unified, real-time operational intelligence. The digital platform provides these capabilities without requiring significant financial investment from users, marking a notable milestone in maritime logistics digitalization and fleet management efficiency.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/smart-ship-hub-on-its-way-to-touch-900-contracted-vessels-as-demand-grows-for-integrated-maritime-intelligence/"
+  },
+  {
+    "headline": "Fujairah oil product inventories drop 24% led by heavy distillates",
+    "continent": "Middle East",
+    "country": "United Arab Emirates",
+    "category": "storage_distribution",
+    "date": "2026-12-23",
+    "summary": "Inventories of refined oil products at the UAE storage hub of Fujairah dropped by 24% to 11.056 million barrels during the week ending December 21. This decline erased a significant portion of the previous week's 26% inventory build and pushed stock levels to a three-week low. Reductions were recorded across all three major product categories, with heavy distillates experiencing the most substantial drawdowns. The weekly data from the local oil industry zone highlights ongoing volatility in regional petroleum storage and supply availability.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stocks-fall-24-led-by-fuel-oils/"
+  },
+  {
+    "headline": "Fujairah Oil Inventories Drop 24% on Broad-Based Decline",
+    "continent": "Middle East",
+    "country": "United Arab Emirates",
+    "category": "logistics",
+    "date": "2026-12-23",
+    "summary": "Inventories of refined oil products in Fujairah, UAE, dropped by 24 percent during the week ending December 21, reversing much of the previous week's increase and bringing total stocks down to 11.056 million barrels. The decline affected all three major product categories, with heavy distillates leading the reduction. This volatility highlights shifts in regional petroleum availability and storage levels at the major Middle Eastern bunkering hub.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stocks-fall-24-led-by-fuel-oils-2/"
+  },
+  {
+    "headline": "Gibraltar Records Busiest November for Bunker Calls Since 2017",
+    "continent": "Europe",
+    "country": "Gibraltar",
+    "category": "logistics",
+    "date": "2026-12-23",
+    "summary": "Gibraltar experienced its highest number of bunker calls for November since 2017, reaching 502 operations, according to port authority figures. This represents a 4 percent increase compared to the same month in the previous year and an 11 percent recovery from October levels. The data highlights a strong month for marine fuel activity at this strategic maritime refueling hub, reflecting steady demand and operational resilience in international shipping lanes despite ongoing market fluctuations.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/gibraltar-sees-busiest-november-for-bunker-calls-since-2017/"
+  },
+  {
+    "headline": "US Imposes 100% Tariff on Anthracite Coal Imports",
+    "continent": "North America",
+    "country": "United States",
+    "category": "international_relations",
+    "date": "2026-12-23",
+    "summary": "The United States government has announced a 100% tariff on the majority of anthracite coal imports to safeguard domestic producers from potential economic and national security risks. This decision follows a formal investigation and subsequent recommendations by the US Department of Commerce regarding foreign shipments of both anthracite and metallurgical coal, marking a significant protectionist measure for the domestic mining sector.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/us-to-impose-100-tariff-on-anthracite-coal-imports/"
+  },
+  {
+    "headline": "Chinese Firms Expand Brazil Mining Investments into Critical Minerals",
+    "continent": "South America",
+    "country": "Brazil",
+    "category": "procurement",
+    "date": "2026-12-23",
+    "summary": "Chinese enterprises are broadening their mining investments in Brazil, shifting focus beyond traditional iron ore to critical raw materials like copper, nickel, and lithium. This expansion targets essential inputs required for advanced manufacturing, particularly electric vehicle production and battery supply chains, as Brazilian authorities work to further develop the nation's domestic mineral sector.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/chinese-companies-expand-brazilian-mining-investments-beyond-iron-ore/"
+  },
+  {
+    "headline": "US and China Extend Trade Truce for Six Months",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2026-12-23",
+    "summary": "The United States and China have agreed to prolong their existing trade truce until July 10, 2027. The extension was announced by the U.S. Treasury Secretary through a social media statement as bilateral negotiations between the two major economic powers remain ongoing. This diplomatic continuation aims to maintain stability in cross-border commerce and delay potential tariff escalations that could otherwise disrupt international supply chains and manufacturing inputs.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/"
+  },
+  {
+    "headline": "US Court Directs Customs to Issue Billions in Tariff Refunds",
+    "continent": "North America",
+    "country": "United States",
+    "category": "international_relations",
+    "date": "2026-12-23",
+    "summary": "The Court of International Trade ordered Customs and Border Protection to process refunds for importers affected by a class-action lawsuit concerning unlawful tariffs. This decision opens the way for approximately thirty billion dollars in funds to be returned to eligible companies, resolving a significant trade dispute regarding improper tariff collections.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/"
+  },
+  {
+    "headline": "National Truckload Index reaches $5.03 amid holiday data shifts",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-23",
+    "summary": "The National Truckload Index has climbed to $5.03 as freight markets process holiday week data fluctuations. Observers are closely monitoring shifting metrics regarding spot rates and truckload rejections. This milestone follows previous record highs for the index, which occurred despite recent sharp declines in diesel fuel prices. Industry participants continue to evaluate these evolving conditions across North American road freight networks as seasonal shipping patterns influence capacity and pricing dynamics.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/nti-hits-5-03"
+  },
+  {
     "headline": "Yantian Terminal Surpasses 17M TEU Amid Inland Logistics Growth",
     "continent": "Asia",
     "country": "China",
@@ -2280,16 +2400,6 @@
     "sourceUrl": "https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength"
   },
   {
-    "headline": "CMA CGM Invests $1B in Los Angeles Terminal Expansion",
-    "continent": "North America",
-    "country": "United States",
-    "category": "storage_distribution",
-    "date": "2026-12-18",
-    "summary": "CMA CGM and Fenix Marine Services have announced a $1 billion investment project to expand Pier 300 at the Port of Los Angeles. The initiative focuses on upgrading the marine terminal infrastructure to be fully electric, aiming to enhance cargo handling capabilities while improving environmental sustainability at one of North America's busiest maritime gateways.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles"
-  },
-  {
     "headline": "PTTEP sets 2028 target for Malaysian offshore gas fields",
     "continent": "Asia",
     "country": "Malaysia",
@@ -2348,26 +2458,6 @@
     "summary": "Maersk is implementing temporary operational changes on its Qilin shipping route linking Asia and Australia to mitigate ongoing vessel congestion and prolonged wait times in the Shanghai area. The contingency plan impacts four consecutive sailings, starting with the GSL Elizabeth voyage 651S, which is expected to arrive in Shanghai in mid-December 2026. These adjustments are designed to help restore schedule reliability and manage disruptions within the carrier's regional network amid persistent port bottlenecks.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/maersk-reintroduces-temporary-adjustments-to-qilin-service/"
-  },
-  {
-    "headline": "CMC Expands Refrigerated Container Services in Dallas Depot",
-    "continent": "North America",
-    "country": "United States",
-    "category": "storage_distribution",
-    "date": "2026-12-18",
-    "summary": "Container Maintenance Corporation has broadened its refrigerated container maintenance and repair capabilities at its Hutchins facility in the Dallas-Fort Worth area. The expansion introduces on-site pre-trip inspections, diagnostic services, and routine repairs performed by certified technicians. This strategic enhancement aims to boost temperature-controlled equipment availability and reliability across crucial inland intermodal hubs and port networks as investments in United States cold chain infrastructure continue to rise.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/cmc-expands-reefer-services-in-dallas-as-us-cold-chain-investments-accelerate/"
-  },
-  {
-    "headline": "CMA CGM and Fenix Marine Plan $1B Los Angeles Terminal Upgrade",
-    "continent": "North America",
-    "country": "United States",
-    "category": "storage_distribution",
-    "date": "2026-12-18",
-    "summary": "CMA CGM Group and Fenix Marine Services announced a one billion dollar investment to modernize and expand the Pier 300 container terminal at the Port of Los Angeles. The initiative, designated as Pier 300: NextGen, involves equal financial commitments of five hundred million dollars each from the CMA CGM Group and the port authority. This infrastructure project aims to enhance terminal capacity and operational capabilities at a major North American gateway.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/cma-cgm-and-fenix-marine-services-unveil-major-expansion-plans-at-port-of-los-angeles/"
   },
   {
     "headline": "Predictability Outweighs Speed in Modern Supply Chain Logistics",
@@ -2458,16 +2548,6 @@
     "summary": "A collaborative council uniting South Korean labor representatives, maritime management, and government officials failed to ratify its inaugural joint safety declaration. The setback occurred because internal disagreements divided the union faction within the council. Established in July as a pioneering initiative for the maritime manufacturing sector, the council aims to address critical workplace safety standards and foster operational cooperation between primary shipbuilders and subcontractors. The inability to reach a consensus highlights ongoing labor friction regarding risk management and contractor relations in the vital heavy manufacturing industry.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/union-disagreements-delay-shipbuilding-safety-declaration-in-korea/"
-  },
-  {
-    "headline": "US urged to partner with Korea and Japan on shipbuilding",
-    "continent": "North America",
-    "country": "United States",
-    "category": "manufacturing",
-    "date": "2026-12-18",
-    "summary": "Former American political officials from both major parties have recommended deepening maritime manufacturing partnerships with South Korea and Japan. The proposal aims to counter China's dominance in the sector, as experts point out the inherent capacity limits of domestic production alone. Strengthening industrial ties across these nations is viewed as essential for maintaining strategic competitiveness in global maritime supply chains and defense logistics.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/us-ex-officials-urge-shipbuilding-cooperation-with-korea-japan-to-rival-china/"
   },
   {
     "headline": "DSV Advances DB Schenker Integration and Tech Migration",
@@ -2618,26 +2698,6 @@
     "summary": "Luxury fragrance brand Diptyque has announced a partnership with French maritime operator Vela to transport a portion of its transatlantic cargo using wind-powered trimarans. Set to launch in April 2027 when Vela's commercial line opens, this logistics strategy aims to significantly reduce carbon emissions. According to the initiative, the wind-powered transport method will achieve a carbon footprint nearly ten times lower than traditional container shipping, reflecting a growing industry focus on sustainable supply chain operations and eco-friendly freight alternatives.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/diptyque-sets-sail-for-the-u-s-with-vela/"
-  },
-  {
-    "headline": "Container and dry bulk freight markets start 2027 with mixed momentum",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-17",
-    "summary": "Dry bulk and container freight markets head into 2027 driven largely by route disruptions, tight vessel availability, cargo timing, and operational inefficiencies rather than robust fundamental demand growth. While dry bulk sectors have staged an uneven recovery from earlier seasonal lows, both maritime segments demonstrate how supply chain bottlenecks and logistical constraints can significantly elevate freight rates independently of broader economic trade expansion.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/dry-container-freight-markets-enter-2027-with-momentum-not-conviction/"
-  },
-  {
-    "headline": "Surging ship deliveries threaten future container balance",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-17",
-    "summary": "BIMCO projects that unprecedented vessel deliveries combined with the eventual resumption of voyages through the Suez Canal will severely disrupt the container shipping market balance by 2027 and 2028. Despite anticipated annual cargo volume growth of three to five percent, overall fleet demand is expected to decline relative to 2026 levels as capacity significantly outpaces requirements, driven by the combination of high delivery volumes and normalized routing paths.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/record-high-ship-deliveries-dominate-market-outlook/"
   },
   {
     "headline": "Precious Shipping expands into tankers with $182.4m vessel buy",
