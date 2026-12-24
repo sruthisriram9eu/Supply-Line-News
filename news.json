@@ -1,5 +1,25 @@
 [
   {
+    "headline": "Container shipping stocks resilient amid 2026 geopolitical shifts",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "Throughout 2026, the container shipping sector faced significant geopolitical challenges, including military conflicts, security threats, trade barriers, and disruptions along key maritime trade routes. Despite these widespread operational hurdles reshaping international supply networks, financial performance across the industry remained largely robust. A recent sector report highlights that the vast majority of evaluated listed carriers achieved positive share-price returns over the course of the year, demonstrating notable market resilience amid ongoing global trade volatility and maritime security pressures.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/geopolitical-uncertainty-and-the-resilience-of-container-shipping-stocks/"
+  },
+  {
+    "headline": "Maersk Adjusts Peak Season Surcharges for North America",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "Ocean carrier Maersk has updated its peak season surcharges applicable to dry container shipments originating from the Indian Subcontinent and the Middle East destined for the United States and Canada. The newly revised rates are scheduled to take effect on January 18, 2027. These adjustments apply broadly across all major North American coastline trades, including the East Coast, Gulf Coast, and West Coast corridors, as detailed under the carrier's latest surcharge announcements.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersk-revises-peak-season-surcharges-from-indian-subcontinent-and-middle-east-to-north-america/"
+  },
+  {
     "headline": "ONE Welcomes First Methanol Dual-Fuel Containership",
     "continent": "Asia",
     "country": "China",
@@ -28,6 +48,26 @@
     "summary": "CloudTrucks is pivoting its business model to operate exclusively as a software provider, stepping away from its previous motor carrier operations. This strategic shift leaves several drivers facing operational uncertainty as the company reorganizes its platform focus. The digital dispatch and management provider aims to transition its technology capabilities toward standalone software solutions for independent carriers and trucking businesses, marking a significant change in its market approach.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty"
+  },
+  {
+    "headline": "CloudTrucks faces closure after exhausting $142M in funding",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-23",
+    "summary": "The venture-backed trucking startup CloudTrucks has seen its federal carrier authority become inactive after burning through $142 million in funding. This development raises serious questions regarding the viability of venture-backed operating models within the freight sector, the challenges faced by independent owner-operators who relied on the platform, and broader concerns about safety oversight and regulatory compliance within digital logistics startups.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/cloudtrucks-burned-142m-now-what"
+  },
+  {
+    "headline": "Los Angeles Trucking Capacity Tightens as Carriers Pivot East",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-23",
+    "summary": "Carriers operating in Los Angeles are increasingly rejecting contracted van freight compared to the previous year, driven by strategic positioning toward more lucrative eastbound long-haul lanes. This shift in equipment availability has caused spot rates for shipments moving out of the region to surge significantly above standard contract pricing. The changing market dynamics highlight growing capacity constraints for shippers relying on West Coast origins during the autumn shipping period, forcing them to absorb higher transportation costs to secure necessary equipment for their supply chains.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/carriers-are-pulling-trucks-away-from-los-angeles-and-shippers-moving-freight-east-are-paying-for-it"
   },
   {
     "headline": "Smart Ship Hub Nears 900 Vessels With Maritime Tech",
@@ -2380,26 +2420,6 @@
     "sourceUrl": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/"
   },
   {
-    "headline": "Campbell's Faces Rising Freight Costs Amid Driver Shortage",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-18",
-    "summary": "Food manufacturer Campbell experienced transportation expenses that surpassed initial double-digit growth forecasts during the first quarter. According to the company's executive leadership, ongoing challenges related to the truck driver shortage are the primary driver behind these escalated freight costs, impacting the firm's overall logistics budget and operational expenditures at the start of the fiscal period.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/"
-  },
-  {
-    "headline": "Moody's Upgrades PS Logistics Outlook to Positive",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-18",
-    "summary": "Credit rating agency Moody's has revised its outlook for flatbed carrier PS Logistics from stable to positive. This upward adjustment is driven by favorable pricing dynamics within the flatbed sector and a slight increase in cargo demand. The financial assessment highlights the carrier's strengthening market position amid evolving freight conditions, reflecting broader resilience in specialized heavy-haul and open-deck transportation segments.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength"
-  },
-  {
     "headline": "PTTEP sets 2028 target for Malaysian offshore gas fields",
     "continent": "Asia",
     "country": "Malaysia",
@@ -2668,26 +2688,6 @@
     "summary": "Very Large Crude Carrier freight rates on the Middle East Gulf to China route experienced a sharp weekly decline, falling to $22.31 per barrel. Market analysts attribute the downward movement to a combination of vessel oversupply and a diminishing geopolitical risk premium following an earlier pipeline-attack spike. Despite the significant drop, reaching the lowest level since early September, industry observers view the shift as a market correction rather than an indicator of underlying structural weakness in maritime logistics.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/mideast-gulf-freight-a-correction-not-a-collapse/"
-  },
-  {
-    "headline": "Tanker Fleet Expands Amid Ageing Tonnage and Sanctions",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-17",
-    "summary": "The global tanker sector is experiencing rapid orderbook growth projected to expand the fleet significantly through 2029. However, industry analysts note that an aging existing fleet, sluggish vessel recycling rates, and the presence of sanctioned tonnage are creating complex challenges for future maritime supply dynamics. Shipbrokers highlight that these factors mark a transition period for maritime logistics following years of constrained newbuilding activity.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/tanker-fleet-expansion-accelerates-as-ageing-tonnage-raises-renewal-challenges/"
-  },
-  {
-    "headline": "IMO delays net-zero framework agreement to 2027",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "sustainability",
-    "date": "2026-12-17",
-    "summary": "Recent discussions by the International Maritime Organization regarding a comprehensive net-zero framework failed to yield a final agreement. Although the parties could not reach an immediate consensus during the latest session, the greenhouse gas working group managed to outline a revised framework. This updated proposal is scheduled for release in January 2027 alongside a newly established timeline for ongoing environmental negotiations within the global shipping sector.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/imo-no-net-zero-framework-agreement-but-prospects-of-a-new-compromise-in-2027/"
   },
   {
     "headline": "Diptyque Partners with Vela for Wind-Powered U.S. Freight",
