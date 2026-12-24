@@ -1,5 +1,17 @@
 [
   {
+    "headline": "BayesReAct helps AI agents make better supply chain decisions",
+    "continent": "Global",
+    "country": "Multiple",
+    "kind": "research",
+    "status": "preprint",
+    "date": "2026-12-23",
+    "summary": "Researchers developed BayesReAct, a decision-making framework designed to help large language model agents manage uncertainty in e-commerce supply chains. Traditional agents rely on unstructured reasoning when making sequential choices based on observations. BayesReAct introduces a persistent, qualitative belief state that updates after each observation, using structured proxies to assess candidate actions before selection. Tested on industrial applications and public benchmarks, the framework outperformed standard baseline agents.",
+    "whyItMatters": "This early-stage research could help supply chain planners use AI agents to handle complex, uncertain operational tasks more reliably.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.38526v1"
+  },
+  {
     "headline": "Study links European medicine shortages to single-source API reliance in China",
     "continent": "Europe",
     "country": "Multiple",

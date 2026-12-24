@@ -1,5 +1,75 @@
 [
   {
+    "headline": "Yinson Secures $3.6B Brazilian FPSO Project",
+    "continent": "South America",
+    "country": "Brazil",
+    "category": "manufacturing",
+    "date": "2026-12-24",
+    "summary": "Malaysia-based Yinson Production secured contracts valued at approximately $3.6 billion to construct and operate a floating production, storage, and offloading vessel for Petrobras. The P-88 unit will be deployed at the Albacora field located off the coast of Rio de Janeiro, where it will replace two older production facilities. This major maritime energy infrastructure project highlights ongoing international participation in South American offshore resource development and long-term asset manufacturing.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/"
+  },
+  {
+    "headline": "Saipem and Subsea 7 Major Backers Extend Merger Pact",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "strategy",
+    "date": "2026-12-24",
+    "summary": "Key institutional shareholders backing the proposed combination of offshore engineering firms Saipem and Subsea 7 have prolonged their memorandum of understanding by three months. The extension, agreed upon by Eni, CDP Equity, and Siem Industries, supports ongoing preparations to finalize the corporate merger early next year. This strategic consolidation aims to strengthen capabilities within the offshore contracting sector as both companies work through the remaining organizational alignment and closure requirements.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/"
+  },
+  {
+    "headline": "SLB OneSubsea Wins Timor-Leste Subsea Contract",
+    "continent": "Asia",
+    "country": "Timor-Leste",
+    "category": "procurement",
+    "date": "2026-12-24",
+    "summary": "Finder Energy has awarded SLB OneSubsea a comprehensive engineering, procurement, and construction contract to deliver subsea production and boosting systems for the Kuda Tasi and Jahal oilfields located off Timor-Leste. The agreement follows an initial early works award granted earlier in December, which authorized preliminary engineering activities and the procurement of critical long-lead equipment required for the offshore energy development.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/"
+  },
+  {
+    "headline": "Transpacific Ocean Freight Rates Rebound Due to Early Frontloading",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "Transpacific ocean shipping rates have begun rising again following a brief three-week decline from peak season levels. Rates to both the West Coast and East Coast saw immediate increases, driven by cargo owners engaging in frontloading behavior. Daily spot prices continued to climb shortly after the initial weekly increase, reflecting renewed demand pressure on key maritime trade lanes connecting Asia and North America.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/freightos-weekly-update-transpac-ocean-rates-rebounding-on-possible-frontloading/"
+  },
+  {
+    "headline": "Emirates SkyCargo Renews Dubai Humanitarian Partnership",
+    "continent": "Middle East",
+    "country": "United Arab Emirates",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "Emirates SkyCargo and Dubai Humanitarian have extended their memorandum of understanding to enhance emergency response and humanitarian logistics capabilities. Originally formed in 2020, the renewed collaboration focuses on improving supply chain resilience through dedicated air cargo capacity, preferential shipping rates, and joint knowledge sharing. This agreement aims to facilitate faster and more efficient delivery of essential aid and supplies during international crises and global emergencies.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/emirates-skycargo-renews-humanitarian-logistics-partnership-with-dubai-humanitarian/"
+  },
+  {
+    "headline": "Port Houston Reports Record November Container Volumes",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "Port Houston achieved record container volumes in November across its public terminals, driven by robust performance along the Houston Ship Channel. Foreign tonnage increased significantly by fifteen percent year-to-date through October, supported heavily by strong export activity in crude oil and refined petroleum products. This growth highlights the strategic importance of the shipping channel in facilitating international trade and bolstering domestic economic activity.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/port-houston-posts-record-november-container-volumes/"
+  },
+  {
+    "headline": "WiseTech Adds Digital US Certificates of Origin to CargoWise",
+    "continent": "North America",
+    "country": "United States",
+    "category": "international_relations",
+    "date": "2026-12-24",
+    "summary": "WiseTech Global has integrated a digital solution into its CargoWise logistics platform that allows US exporters to secure Certificates of Origin in minutes. Backed by an accredited US Chamber of Commerce, the tool offers continuous application processing alongside automated data validation capabilities. This new feature is included at no extra charge for users of the CargoWise Freight Forwarding system, streamlining trade documentation workflows for international shipping operations.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/wisetech-global-introduces-digital-us-certificates-of-origin-through-cargowise/"
+  },
+  {
     "headline": "Container shipping stocks resilient amid 2026 geopolitical shifts",
     "continent": "Global",
     "country": "Multiple",
@@ -48,6 +118,26 @@
     "summary": "CloudTrucks is pivoting its business model to operate exclusively as a software provider, stepping away from its previous motor carrier operations. This strategic shift leaves several drivers facing operational uncertainty as the company reorganizes its platform focus. The digital dispatch and management provider aims to transition its technology capabilities toward standalone software solutions for independent carriers and trucking businesses, marking a significant change in its market approach.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty"
+  },
+  {
+    "headline": "Gofo intervenes to salvage stranded UniUni parcel deliveries",
+    "continent": "North America",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-23",
+    "summary": "Logistics provider Gofo has stepped in to handle abandoned shipments originally managed by parcel carrier UniUni. Retailers affected by the disruption can utilize Gofo's salvage service to secure delivery of their stranded parcels, provided they agree to pay the associated fees for the rescue operation. This intervention addresses immediate last-mile distribution bottlenecks and helps mitigate supply chain delays for merchants waiting on stalled inventory.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/gofo-steps-in-to-rescue-stranded-uniuni-parcels"
+  },
+  {
+    "headline": "Hub Group Shares Plunge 20% Following Auditor Departure",
+    "continent": "North America",
+    "country": "United States",
+    "category": "strategy",
+    "date": "2026-12-23",
+    "summary": "Hub Group experienced a significant 20 percent decline in its stock value during early trading following the announcement that Ernst & Young has chosen not to stand for reappointment as the company's independent auditor. This development extends the logistics firm's total stock decline to 67 percent since an accounting error was initially disclosed earlier in the year, highlighting ongoing financial oversight and governance concerns within the organization.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/hub-group-stock-sinks-20-as-auditor-ey-exits-amid-accounting-turmoil"
   },
   {
     "headline": "CloudTrucks faces closure after exhausting $142M in funding",
@@ -2160,16 +2250,6 @@
     "sourceUrl": "https://www.freightwaves.com/news/cloudtrucks-turmoil-leaves-owner-operators-facing-uncertain-future"
   },
   {
-    "headline": "NTSB Cites Runway Water in FedEx Miami Incident",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-18",
-    "summary": "The National Transportation Safety Board released an initial report regarding a FedEx aircraft that overran a runway in Miami last month. According to the investigation, flight crew accounts and preliminary findings indicate that hydroplaning caused by accumulated water on an ungrooved runway surface contributed to the mishap. The incident highlights operational risks related to weather conditions and airfield infrastructure, prompting further review of safety protocols and drainage standards at major cargo hubs.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/fedex-pilots-describe-hydroplaning-on-ungrooved-runway-in-miami-mishap"
-  },
-  {
     "headline": "Yusen Logistics opens Poland hub for Ukraine reconstruction",
     "continent": "Europe",
     "country": "Poland",
@@ -2238,26 +2318,6 @@
     "summary": "Despite early predictions of market oversupply and declining rates, ongoing geopolitical conflict in the Gulf region, persistent port congestion, and a broader freight market rebound drove an increase in container ship time charter rates. The index reflects current operational disruptions affecting maritime logistics and vessel availability globally, countering earlier expectations of a softening market.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/vhbs-new-contex-container-ship-time-charter-assessment-index-week-51-3/"
-  },
-  {
-    "headline": "EPA 27 diesel engine emissions rule proceeds as planned",
-    "continent": "North America",
-    "country": "United States",
-    "category": "manufacturing",
-    "date": "2026-12-18",
-    "summary": "Environmental regulators have finalized the EPA '27 rule governing nitrogen oxide emissions for diesel engines, adopting major changes originally proposed during the summer. The upcoming regulatory standards will impact heavy-duty engine manufacturing and fleet procurement starting with the 2027 model year, requiring compliance with stricter emissions targets. Industry stakeholders must now prepare for the integration of these new environmental requirements into commercial vehicle production and supply chain planning.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals"
-  },
-  {
-    "headline": "Startup Offers Trailer Ad Revenue to Stressed Carriers",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-18",
-    "summary": "A startup based in Chattanooga is introducing an advertising model that allows motor carriers to rent the rear doors of their trailers to brands. This initiative aims to provide alternative revenue streams for fleet operators struggling to cope with sustained high operating costs within the freight market. By turning commercial trailers into mobile billboards, carriers can offset ongoing financial pressures stemming from elevated industry expenses.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/big-rig-partners-trailer-advertising-carriers"
   },
   {
     "headline": "CEVA Logistics Expands Vehicle Network in Chile via Three Deals",
@@ -2408,16 +2468,6 @@
     "summary": "European regulators have introduced a new round of trade sanctions against Russia, banning the transit of specific industrial goods and extending the EU-Ukraine road transport agreement through 2029. These measures continue to significantly impact European transport networks, adding complexity to east-west supply chain operations for forwarders. Meanwhile, regional hauliers have raised concerns regarding potential competition from lower-cost transport providers as trade routes adapt to ongoing geopolitical tensions and regulatory changes stemming from the conflict.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns/"
-  },
-  {
-    "headline": "Core Producer Prices Rise 4.9% Amid Tariffs and AI Shocks",
-    "continent": "North America",
-    "country": "United States",
-    "category": "international_relations",
-    "date": "2026-12-18",
-    "summary": "Core producer prices increased by 4.9 percent, driven by ongoing tariff pressures and supply chain disruptions linked to the artificial intelligence sector. Leadership from the Federal Reserve Bank of New York noted that inflationary pressures remain persistently elevated, with risks skewed toward further increases. This economic climate highlights the continued cost burdens impacting production networks, sourcing operations, and broader industrial pricing strategies as businesses navigate trade barriers and technological demand shifts.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/"
   },
   {
     "headline": "PTTEP sets 2028 target for Malaysian offshore gas fields",
@@ -2668,16 +2718,6 @@
     "summary": "Digital freight forwarding enterprise Forto, formerly achieving a valuation of two billion dollars, has initiated insolvency proceedings within Germany. This development highlights ongoing financial pressures within the digital logistics sector, impacting freight management operations across the region and raising concerns regarding the stability of technology-driven supply chain intermediaries operating in European markets.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-files-for-insolvency"
-  },
-  {
-    "headline": "Container shipping faces oversupply threat by 2027 and 2028",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-17",
-    "summary": "Record vessel deliveries and the anticipated resumption of routes through the Suez Canal are projected to disrupt the supply and demand balance within the container shipping sector by 2027 and 2028. Even with anticipated annual cargo volume growth reaching up to 5 percent, industry analysis indicates that overall vessel demand will decline below 2026 levels. This impending capacity surplus poses strategic challenges for global logistics networks and ocean freight rates as carriers manage excess fleet capacity.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/bimco-warns-of-significant-container-shipping-oversupply-in-2027-and-2028/"
   },
   {
     "headline": "Mideast-China VLCC freight rates drop amid oversupply",
@@ -3908,15 +3948,5 @@
     "summary": "Container shipping line CMA CGM is modifying its Far East to Middle East CIMEX3 service route. The updated port rotation replaces Fujairah with Khor Fakkan and reduces calls at the Omani port of Sohar from two to one. These operational adjustments aim to optimize the service itinerary for regional freight and logistics flows between Asia and the Middle East, according to industry reports.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/cma-cgm-restores-khor-fakkan-call-on-cimex3-service/"
-  },
-  {
-    "headline": "CNC restructures intra-Asia JTX shipping route",
-    "continent": "Asia",
-    "country": "Philippines",
-    "category": "logistics",
-    "date": "2026-12-12",
-    "summary": "An intra-Asia maritime shipping specialist has updated its Japan-Thailand Express route to incorporate a stop at Subic Bay in the Philippines starting in January 2027. This network redesign introduces a streamlined port rotation aimed at enhancing transit efficiency and overall schedule reliability throughout Japan, South China, and Thailand.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/cnc-adds-subic-bay-to-revamped-jtx-service/"
   }
 ]
