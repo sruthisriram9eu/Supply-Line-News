@@ -1,5 +1,45 @@
 [
   {
+    "headline": "MSC warns of cargo release risks at Ghana ports",
+    "continent": "Africa",
+    "country": "Ghana",
+    "category": "logistics",
+    "date": "2026-12-25",
+    "summary": "Mediterranean Shipping Company has alerted exporters regarding potential risks of unauthorized cargo releases in Ghana. The warning follows new interim measures implemented by the Ministry of Finance to alleviate port congestion. These regulatory changes prevent carriers from issuing delivery orders via the national customs management system, creating operational uncertainties at port terminals and raising concerns about cargo security for international shippers operating within the region.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/msc-warns-of-unauthorized-cargo-release-risks-in-ghana/"
+  },
+  {
+    "headline": "Maersk adjusts Rhine low water surcharges amid barge risks",
+    "continent": "Europe",
+    "country": "Germany",
+    "category": "logistics",
+    "date": "2026-12-25",
+    "summary": "Maersk has updated its Low Water Surcharges for container shipments on the Rhine River due to declining water levels that threaten inland logistics. Ongoing draft restrictions near the Kaub measuring point are impacting barge operations, raising concerns that navigation could become entirely unfeasible if conditions worsen. These surcharges reflect the mounting operational challenges and capacity constraints faced by carriers moving cargo via European inland waterways during periods of severe drought.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersk-revises-rhine-low-water-surcharges-amid-renewed-barge-transport-concerns/"
+  },
+  {
+    "headline": "Taiwanese container carriers diverge in 2026 stock performance",
+    "continent": "Asia",
+    "country": "Taiwan",
+    "category": "strategy",
+    "date": "2026-12-25",
+    "summary": "Taiwan's major ocean container carriers, including Evergreen Marine, Yang Ming, and Wan Hai Lines, showed distinctly varied stock market results throughout 2026 despite functioning in identical industry conditions. Market data highlights that Evergreen achieved the highest share price growth among the trio on the Taiwan Stock Exchange, while the other lines followed with separate trajectories. This divergence underscores how individual operational strategies, capacity management, and financial positioning within the global maritime sector can lead to varied investor valuations even during shared market cycles.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/taiwanese-container-carriers-same-market-different-financial-trajectories/"
+  },
+  {
+    "headline": "Global freight market faces ongoing resilience and disruption",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-25",
+    "summary": "As the global economy demonstrates unexpected resilience against ongoing geopolitical and macroeconomic challenges heading toward 2027, demand levels have surpassed expectations. This growth has strained international supply networks, resulting in persistent freight rate increases, port congestion, and reduced schedule reliability across global trade lanes, highlighting a complex operational paradox for the logistics industry.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/"
+  },
+  {
     "headline": "Swire Shipping Increases Port Klang Terminal Handling Charges",
     "continent": "Asia",
     "country": "Malaysia",
@@ -8,6 +48,16 @@
     "summary": "Swire Shipping has announced adjustments to its terminal handling charges for both import and export shipments at Port Klang in Malaysia, effective early January 2027. The ocean carrier stated that the upcoming tariff revision is a direct result of ongoing cost reviews. These updated fees will apply to origin and destination terminal services, impacting shippers utilizing the facility.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/swire-shipping-raises-terminal-handling-charges-at-port-klang/"
+  },
+  {
+    "headline": "Dachser expands food logistics network with Chabas acquisition",
+    "continent": "Europe",
+    "country": "France",
+    "category": "storage_distribution",
+    "date": "2026-12-24",
+    "summary": "German third-party logistics provider Dachser has announced plans to acquire French temperature-controlled transport specialist Société Chabas SAS. The deal aims to extend the buyer's specialized food logistics network across southern and western regions of France. Based in Cavaillon, the family-owned target company will be fully integrated pending works council consultations and regulatory approval from antitrust authorities.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/dachser-to-acquire-chabas-in-france/"
   },
   {
     "headline": "Yinson Secures $3.6B Brazilian FPSO Project",
@@ -128,6 +178,16 @@
     "summary": "CloudTrucks is pivoting its business model to operate exclusively as a software provider, stepping away from its previous motor carrier operations. This strategic shift leaves several drivers facing operational uncertainty as the company reorganizes its platform focus. The digital dispatch and management provider aims to transition its technology capabilities toward standalone software solutions for independent carriers and trucking businesses, marking a significant change in its market approach.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty"
+  },
+  {
+    "headline": "Asia-North America Ocean Reliability Drops Amid Capacity Cuts",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-23",
+    "summary": "Recent four-week forecasts indicate that the Asia to North America ocean freight corridor has entered a high-risk category concerning capacity availability, on-time performance, and overall transit times. This degradation in schedule reliability stems directly from ongoing capacity reductions implemented across the trade lane. Shippers and logistics operators utilizing this vital maritime route must navigate increased uncertainty and potential delays as network performance metrics continue to decline.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/wisetech-says-asia-north-america-ocean-schedule-reliability-forecast-plunges-on-capacity-cuts"
   },
   {
     "headline": "FMCSA Proposes New Broker Transparency Rules",
@@ -688,6 +748,16 @@
     "summary": "Hamburg-based shipowner Ernst Russ AG is actively diversifying and modernizing its maritime assets through a strategic fleet adjustment. The company has finalized an agreement to divest its 2006-built feeder containership, which features a capacity of 917 TEU. Simultaneously, the firm is expanding its bulk carrier operations by acquiring two modern handymax bulkers. This maneuver reflects ongoing adjustments in vessel allocation within the maritime logistics sector as operators recalibrate their capacity mix between containerized shipping and dry bulk transport.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/ernst-russ-sells-feeder-containership-and-expands-bulker-fleet/"
+  },
+  {
+    "headline": "Truckload Spot Rates Reach Record High Amid Surging Rejections",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-22",
+    "summary": "Truckload spot rates climbed to a record three dollars and eighty-one cents per mile according to recent producer price index data. Concurrently, tender rejection rates increased to sixteen point four seven percent, marking the highest level since July. Accepted truckload volumes declined into the seventh percentile as operations slowed down for the Christmas holiday shutdown. Despite these shifts, the pricing power index remained steady at seventy-eight.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/truckload-spot-rates-hit-record-3-81-as-rejections-surge"
   },
   {
     "headline": "LA Port anticipates steady cargo flow through February",
@@ -2200,16 +2270,6 @@
     "sourceUrl": "https://www.aircargonews.net/editorial/2026/12/semiconductor-and-automotive-demand-supports-marginal-november-growth-for-cathay-cargo/"
   },
   {
-    "headline": "Port of Los Angeles surpasses 10 million TEUs in 11 months",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-18",
-    "summary": "The Port of Los Angeles achieved a historic milestone by handling over 10 million twenty-foot equivalent units in an eleven-month period for the first time. Volume for November reached 974,089 TEUs, representing a 25 percent increase compared to the same month in the previous year. This growth highlights strong cargo volumes moving through the major North American gateway, reflecting continued high demand and increased operational throughput at the facility.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/port-of-los-angeles-passes-10-million-teus-in-11-months-for-the-first-time"
-  },
-  {
     "headline": "Kuehne+Nagel Acquires Nordic Motor Carrier Freja",
     "continent": "Europe",
     "country": "Multiple",
@@ -2570,16 +2630,6 @@
     "sourceUrl": "https://container-news.com/yilport-takes-legal-action-against-taranto-port-authority-over-dredging-delays/"
   },
   {
-    "headline": "EU-India Trade Deal Set to Transform Container Shipping Flows",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "international_relations",
-    "date": "2026-12-18",
-    "summary": "The European Union and India signed a Free Trade Agreement on December 16, 2026, with provisional application anticipated soon. Beyond boosting overall trade volumes, the pact is expected to significantly alter cargo flows and reshape demand within the container shipping industry. Analysts are examining how the bilateral trade arrangement will impact maritime logistics routes, capacity requirements, and operational strategies between the two regions as supply chains adapt to the new economic framework.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/eu-india-trade-deal-which-cargo-flows-could-reshape-container-shipping-demand/"
-  },
-  {
     "headline": "CMA CGM Adds Peak Season Surcharge on China-East Africa Route",
     "continent": "Africa",
     "country": "Multiple",
@@ -2618,16 +2668,6 @@
     "summary": "Hanwha Ocean has secured an order for two midsize gas carriers, marking its reentry into this specific market segment after a 22-year absence. A regional shipowner in Asia placed the contract for the 45,000-cubic-meter medium gas carriers. Construction of these vessels will take place at the shipbuilder's facility located on Geoje Island. This contract expands the company's manufacturing portfolio and signals renewed production focus within this particular vessel category.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/hanwha-ocean-returns-to-midsize-gas-carrier-market-after-22-years/"
-  },
-  {
-    "headline": "Navigating 2027 ocean freight contracts and softening rates",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-18",
-    "summary": "As ocean carriers restore services through the Red Sea and release capacity back into the global fleet, market expectations point toward softening freight rates and easing demand growth by 2027. Despite these projections for a quieter peak season, shippers must carefully strategize their upcoming container contract negotiations to maximize value and avoid unforeseen market volatility, mirroring challenges seen in previous years.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/how-to-get-more-value-from-your-2027-container-contracts/"
   },
   {
     "headline": "South Korea shipbuilding safety declaration delayed by union dispute",
@@ -3928,45 +3968,5 @@
     "summary": "Arkas is launching a weekly container shipping service connecting Greece, Spain, and Algeria in January 2027. Operated by two 1,500 TEU containerships, the new Greece-Algeria Service will also feature slot-chartering participation from Evergreen. Simultaneously, the company plans to adjust vessel deployment and reduce frequency on its current Spain-Algeria route to optimize maritime logistics operations in the Mediterranean region.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/arkas-to-launch-greece-algeria-service-and-reduce-sas-frequency/"
-  },
-  {
-    "headline": "US Hormuz Transit Stance Accelerates Regional Bypass Projects",
-    "continent": "Middle East",
-    "country": "Multiple",
-    "category": "international_relations",
-    "date": "2026-12-12",
-    "summary": "Recent policy positions from Washington regarding transit through the Strait of Hormuz without increased naval escorts are expected to redirect capital investment across the Gulf region. Rather than funding larger, comprehensive trade corridors, financial resources are likely to prioritize immediate infrastructure alternatives, specifically focusing on the development of new pipelines and port facilities located along the Gulf of Oman. This strategic shift aims to mitigate maritime security risks and maintain export flows by circumventing traditional chokepoints in the near term.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/why-doubts-will-mostly-speed-up-the-near-term-bypass-projects/"
-  },
-  {
-    "headline": "ONE Opens Stowage Planning Office in Busan, South Korea",
-    "continent": "Asia",
-    "country": "South Korea",
-    "category": "logistics",
-    "date": "2026-12-12",
-    "summary": "Ocean Network Express is expanding its global operational footprint by launching a dedicated stowage planning office located in Busan, South Korea. This new facility integrates into the company's existing international network of planning centers, designed to optimize container shipping operations and improve coordination across maritime transport routes. The strategic addition aims to bolster vessel cargo management and enhance overall supply chain efficiency within the carrier's international network.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/one-establishes-new-stowage-planning-office-in-busan/"
-  },
-  {
-    "headline": "MEDLOG Builds New Intermodal Terminal in Australia",
-    "continent": "Oceania",
-    "country": "Australia",
-    "category": "logistics",
-    "date": "2026-12-12",
-    "summary": "MEDLOG is constructing a new inland intermodal terminal in New South Wales to enhance regional freight connectivity and streamline access to the Port of Melbourne and global markets. The Wumbulgal Intermodal Terminal will function as a logistics hub for the Riverina area, facilitating cargo consolidation closer to the point of origin.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/medlog-develops-new-intermodal-terminal-in-australia/"
-  },
-  {
-    "headline": "CMA CGM Updates Asia-Middle East CIMEX3 Rotation",
-    "continent": "Middle East",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-12",
-    "summary": "Container shipping line CMA CGM is modifying its Far East to Middle East CIMEX3 service route. The updated port rotation replaces Fujairah with Khor Fakkan and reduces calls at the Omani port of Sohar from two to one. These operational adjustments aim to optimize the service itinerary for regional freight and logistics flows between Asia and the Middle East, according to industry reports.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/cma-cgm-restores-khor-fakkan-call-on-cimex3-service/"
   }
 ]
