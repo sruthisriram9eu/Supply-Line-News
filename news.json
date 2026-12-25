@@ -1,5 +1,15 @@
 [
   {
+    "headline": "Swire Shipping Increases Port Klang Terminal Handling Charges",
+    "continent": "Asia",
+    "country": "Malaysia",
+    "category": "logistics",
+    "date": "2026-12-25",
+    "summary": "Swire Shipping has announced adjustments to its terminal handling charges for both import and export shipments at Port Klang in Malaysia, effective early January 2027. The ocean carrier stated that the upcoming tariff revision is a direct result of ongoing cost reviews. These updated fees will apply to origin and destination terminal services, impacting shippers utilizing the facility.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/swire-shipping-raises-terminal-handling-charges-at-port-klang/"
+  },
+  {
     "headline": "Yinson Secures $3.6B Brazilian FPSO Project",
     "continent": "South America",
     "country": "Brazil",
@@ -118,6 +128,26 @@
     "summary": "CloudTrucks is pivoting its business model to operate exclusively as a software provider, stepping away from its previous motor carrier operations. This strategic shift leaves several drivers facing operational uncertainty as the company reorganizes its platform focus. The digital dispatch and management provider aims to transition its technology capabilities toward standalone software solutions for independent carriers and trucking businesses, marking a significant change in its market approach.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty"
+  },
+  {
+    "headline": "FMCSA Proposes New Broker Transparency Rules",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-23",
+    "summary": "The Federal Motor Carrier Safety Administration has released a supplemental notice of proposed rulemaking updating its broker transparency initiative. The revised measure shifts its primary focus away from broker profit margins toward enhancing chain-of-custody tracking and combating freight fraud. Under the proposed guidelines, brokers would be required to document specific carrier identifiers, including USDOT numbers, vehicle identification numbers, and license plates for every transaction. This regulatory shift aims to increase accountability and security across the freight brokerage and logistics sectors, directly impacting how brokers, carriers, and shippers operate.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/load-boards-as-brokers"
+  },
+  {
+    "headline": "Asia-US Ocean Container Spot Rates Rise 3% to $6,811",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-23",
+    "summary": "Container shipping spot rates from Asia to the United States increased by three percent to reach $6,811 this week. Market pressures, including anticipated trade tariffs and ongoing trade truce anxieties, combined with seasonal pre-holiday demand, drove rate increases across all major Asian shipping lanes.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811"
   },
   {
     "headline": "Gofo intervenes to salvage stranded UniUni parcel deliveries",
@@ -2238,16 +2268,6 @@
     "summary": "Very Low Sulphur Fuel Oil prices across major Asian and Middle Eastern bunkering hubs have surged significantly compared to January levels. Following military strikes involving the United States, Israel, and Iran, fuel costs at key refueling locations such as Singapore, Fujairah, and Zhoushan have climbed dramatically, impacting vessel operating expenses and maritime logistics budgets heading into the new year as regional geopolitical tensions continue to affect global shipping markets.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/east-of-suez-bunker-prices-head-into-2027-up-by-more-than-half-on-january/"
-  },
-  {
-    "headline": "CloudTrucks faces operational uncertainty and driver exodus",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-18",
-    "summary": "Digital freight dispatch platform CloudTrucks is experiencing significant operational distress, evidenced by an inactive federal motor carrier registration. Independent owner-operators utilizing the platform are navigating an uncertain business environment, with reports indicating that drivers are actively transitioning to competing trucking companies to maintain their operations. This disruption highlights the ongoing volatility within tech-enabled freight brokerages and digital-first logistics models that support independent commercial drivers across the domestic transportation network.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/cloudtrucks-turmoil-leaves-owner-operators-facing-uncertain-future"
   },
   {
     "headline": "Yusen Logistics opens Poland hub for Ukraine reconstruction",
