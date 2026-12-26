@@ -1,5 +1,25 @@
 [
   {
+    "headline": "DHL Express Doubles SAF Commitment with SAF One",
+    "continent": "Asia",
+    "country": "India",
+    "category": "sustainability",
+    "date": "2026-12-26",
+    "summary": "DHL Express has expanded its long-term agreement with sustainable aviation fuel provider SAF One, doubling its contracted volume to 500,000 metric tonnes over a ten-year period. Under the updated contract, the courier service will take delivery of 50,000 metric tonnes of unblended sustainable aviation fuel annually. The supply will originate from a new production facility scheduled for development in Kakinada, Andhra Pradesh, India, supporting the company's ongoing initiatives to reduce emissions across its global air freight network.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/dhl-express-doubles-sustainable-aviation-fuel-commitment-with-saf-one/"
+  },
+  {
+    "headline": "Port Authority of NY/NJ awards contract to rebuild Port Newark berth",
+    "continent": "North America",
+    "country": "United States",
+    "category": "storage_distribution",
+    "date": "2026-12-26",
+    "summary": "The Port Authority of New York and New Jersey has granted a $126 million design-build contract to Walsh Construction Company II LLC. The project involves the demolition of an out-of-service wharf, specifically Berth 10/12 spanning about 1,000 linear feet at Port Newark. This deteriorated structure will be replaced by a modern and robust facility engineered to support heavy bulk cargo loads, enhancing the regional maritime infrastructure and bolstering cargo handling capabilities at the port.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/port-authority-of-ny-nj-replaces-deteriorated-berth-at-port-newark/"
+  },
+  {
     "headline": "Hapag-Lloyd Updates Export Document Deadlines in Singapore",
     "continent": "Asia",
     "country": "Singapore",
@@ -1390,6 +1410,26 @@
     "sourceUrl": "https://www.aircargonews.net/interviews/2026/12/perishables-steer-growth-at-avianca-cargo/"
   },
   {
+    "headline": "Trade Court Extends IEEPA Tariff Refunds to Non-Litigants",
+    "continent": "North America",
+    "country": "United States",
+    "category": "international_relations",
+    "date": "2026-12-21",
+    "summary": "A federal trade judge has mandated that Customs issue refunds for IEEPA tariffs deemed illegally collected. The ruling extends repayment eligibility to importers that did not previously file individual lawsuits, potentially opening the door to roughly $30 billion in returned duties. This decision significantly broadens the financial relief available across the importing sector, easing prior barriers that limited reimbursement strictly to those engaged in direct legal challenges.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion"
+  },
+  {
+    "headline": "Carrier Vetting and Cargo Theft Prevention",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-21",
+    "summary": "Recent data highlights massive financial losses from cargo thefts, exposing significant vulnerabilities in standard carrier vetting processes. Industry experts emphasize that many victims of freight theft struggle to understand how their shipments vanish. To combat sophisticated theft rings, proactive measures such as rigorous identity verification by trained warehouse personnel during pickups are becoming essential. These insights underscore the urgent need for enhanced security protocols and stricter screening procedures across the transportation and logistics sector to protect valuable freight in transit.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/110-6-million-in-cargo-thefts-and-what-two-cases-reveal-about-carrier-vetting"
+  },
+  {
     "headline": "Logistics AI transforms routine freight and planning tasks",
     "continent": "North America",
     "country": "United States",
@@ -2080,16 +2120,6 @@
     "sourceUrl": "https://container-news.com/maersks-alianca-expands-brazilian-cabotage-network-through-norcoast/"
   },
   {
-    "headline": "Mexico Reports 27.6% Drop in Cargo Truck Theft",
-    "continent": "North America",
-    "country": "Mexico",
-    "category": "logistics",
-    "date": "2026-12-20",
-    "summary": "Official reports from Mexico indicate a significant 27.6 percent decline in cargo truck thefts. Despite the overall decrease in stolen freight, representatives from the trucking industry report that criminal attacks are becoming increasingly violent. This ongoing threat highlights persistent security challenges for logistics operations and freight transport across the region, necessitating continued vigilance and protective measures for supply chain networks operating through the Mexican borderlands.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist"
-  },
-  {
     "headline": "EU Approves First Indian Ship Recycling Facilities",
     "continent": "Asia",
     "country": "India",
@@ -2138,26 +2168,6 @@
     "summary": "A Greek maritime transport enterprise has exercised existing options to commission two additional 1,900 TEU feeder containerships. The Bangkokmax vessels will be constructed by a Chinese shipyard, marking a strategic expansion of the company's maritime asset portfolio within the container shipping sector. Delivery schedules for the newly ordered vessels have been established as part of the ongoing shipbuilding agreement.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/greek-shipowner-alberta-shipmanagement-expands-containership-orderbook/"
-  },
-  {
-    "headline": "Truckload capacity remains constrained despite rate increases",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-20",
-    "summary": "Carrier capacity failed to rebound over the past year even as freight rates trended upward. Market conditions continued to restrict fleet availability within the road transport sector, preventing a return to historical capacity levels. Industry observers noted the persistent imbalance between available equipment and shipping demand throughout the period, highlighting ongoing structural challenges in the trucking sector that defied traditional economic responses to rising pricing.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026"
-  },
-  {
-    "headline": "Port of Los Angeles Achieves Record November Cargo Volume",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-19",
-    "summary": "The Port of Los Angeles processed 974,089 TEUs in November, representing a 25 percent increase compared to the previous year and marking the facility's highest volume for that month. This performance pushed the leading container gateway past 10 million TEUs within an 11-month timeframe for the first time in its history, while also concluding the strongest six-month period recorded across its 119 years of operation.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/port-of-los-angeles-sets-record-cargo-handling-in-november/"
   },
   {
     "headline": "SITC launches China's first automated off-dock container depot",
@@ -3958,25 +3968,5 @@
     "summary": "Ocean Network Express is broadening its Mediterranean footprint by introducing a new feeder connection linking Egypt's Damietta port to Latakia in Syria, scheduled to launch in February 2027. Simultaneously, the carrier is reorganizing and consolidating its maritime shipping network operations between South Korea and Japan. These adjustments reflect ongoing network optimization strategies by major ocean carriers to adapt to changing regional trade demands and improve schedule reliability across their service portfolios.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/one-extends-network-to-syria-and-consolidates-korea-japan-services/"
-  },
-  {
-    "headline": "T.S. Lines expands Manila Bay Express with new vessel and ports",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-12",
-    "summary": "Regional ocean carrier T.S. Lines is scaling up its Manila Bay Express route by adding a fourth vessel to the rotation. The upgrade introduces new port calls at Shanghai and Keelung, plus a second weekly call at Shenzhen (Shekou). This network expansion aims to enhance regional maritime connectivity and cargo capacity within the intra-Asia container shipping market.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/t-s-lines-expands-manila-bay-express-service-with-additional-vessel-and-port-calls/"
-  },
-  {
-    "headline": "Yang Ming overhauls Myanmar shipping network via new slots",
-    "continent": "Asia",
-    "country": "Myanmar",
-    "category": "logistics",
-    "date": "2026-12-12",
-    "summary": "Taiwanese carrier Yang Ming is updating its maritime routing connecting Singapore and Myanmar by terminating its involvement in an existing joint service. Instead, the company is shifting its slot commitments to alternative carrier offerings under a newly designated service. This operational adjustment alters how freight is moved along this regional trade corridor, reflecting broader network optimization strategies among major ocean liners operating in Southeast Asia.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/yang-ming-restructures-myanmar-network-through-new-slot-agreements/"
   }
 ]
