@@ -1,5 +1,55 @@
 [
   {
+    "headline": "cargo-partner joins CTL network to expand European road freight",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-26",
+    "summary": "cargo-partner, a Nippon Express Holdings company, has partnered with Cargo Trans Logistik AG to enhance road freight connections between Western and Southeast Europe. Beginning in January 2027, the agreement will expand the groupage network into Slovenia, Croatia, Bosnia and Herzegovina, Serbia, Montenegro, Kosovo, Albania, and North Macedonia. This collaboration aims to strengthen regional logistics integration and improve cross-border distribution capabilities across these developing markets.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/cargo-partner-joins-ctl-network-to-expand-european-road-freight-connectivity/"
+  },
+  {
+    "headline": "Boluda Towage Expands into Black Sea via LBSH Acquisition",
+    "continent": "Europe",
+    "country": "Ukraine",
+    "category": "logistics",
+    "date": "2026-12-26",
+    "summary": "Boluda Towage, the maritime services division of Spain-based Boluda Corporación Marítima, has completed the acquisition of Ukrainian harbor towage provider LBSH. Established in 2017 through a partnership with entrepreneurs from the private port group TIS, LBSH operates a fleet of tugboats stationed in Odesa. This strategic transaction marks the Spanish firm's official entry into the Black Sea market, expanding its international maritime footprint and bolstering port services capabilities in the region despite ongoing geopolitical challenges in Ukraine.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/boluda-towage-enters-black-sea-market-with-acquisition-of-ukrainian-operator-lbsh/"
+  },
+  {
+    "headline": "Angolan Terminals See 15% Cargo Growth via Digitalisation",
+    "continent": "Africa",
+    "country": "Angola",
+    "category": "storage_distribution",
+    "date": "2026-12-26",
+    "summary": "Angolan terminal operator SOGESTER achieved up to a 15 percent increase in cargo turnover following the deployment of a new terminal operating system across its facilities in Soyo and Cabinda. The technology implementation was carried out in partnership with a Netherlands-based software provider as part of the operator's ongoing development of the multipurpose terminals under long-term concession agreements.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/sogester-reports-up-to-15-cargo-turnover-growth-after-terminal-digitalisation/"
+  },
+  {
+    "headline": "Oman maritime strategy expands with new Gulf facility",
+    "continent": "Middle East",
+    "country": "Oman",
+    "category": "logistics",
+    "date": "2026-12-26",
+    "summary": "Bahrain-based ASRY is establishing operations along the Gulf of Oman, signaling a shift in maritime industry presence. While the initial agreement is modest in scale, it indicates that maritime and logistics activities are beginning to align with cargo movements shifting away from the Strait of Hormuz. This development highlights strategic adjustments in regional maritime operations and infrastructure deployment within the Middle East shipping sector.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/explainer-oman-sets-a-new-layer-on-its-maritime-strategy/"
+  },
+  {
+    "headline": "Parcel Carrier UniUni Shuts Down Canadian Operations",
+    "continent": "North America",
+    "country": "Canada",
+    "category": "logistics",
+    "date": "2026-12-26",
+    "summary": "Last-mile parcel delivery provider UniUni has officially ceased its operations and halted all package deliveries across Canada. This complete shutdown follows the company's recent exit from the United States market prior to the Christmas holiday, culminating in a rapid and total business collapse for the logistics firm.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse"
+  },
+  {
     "headline": "DHL Express Doubles SAF Commitment with SAF One",
     "continent": "Asia",
     "country": "India",
@@ -2040,16 +2090,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/beyond-a-clean-hull-green-award-strengthens-its-biofouling-management-criteria/"
   },
   {
-    "headline": "Cavotec Secures US Container Terminal Orders for e-RTG Systems",
-    "continent": "North America",
-    "country": "United States",
-    "category": "storage_distribution",
-    "date": "2026-12-20",
-    "summary": "Cavotec has secured three orders valued between EUR 1 and 2 million to supply Panzerbelt cable protection systems, turnover anchors, and covers for electrified rubber-tyred gantry cranes. A major container terminal operator will deploy the equipment across two maritime facilities in the United States. This infrastructure upgrade aims to support terminal electrification and improve operational efficiency within container handling yards, reflecting ongoing investments in port sustainability and equipment modernization.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/cavotec-signs-orders-worth-eur-1-2-million-for-e-rtg-cable-protection-systems-in-the-us/"
-  },
-  {
     "headline": "Le Havre Port Completes First Container Ship LNG Bunkering",
     "continent": "Europe",
     "country": "France",
@@ -3948,25 +3988,5 @@
     "summary": "Ocean carrier ZIM is broadening the route network of its ZCX service, which links the West Coast of South America to the East Coast of North America. Beginning in late February 2027, the maritime service will integrate a fortnightly stop at the port of Buenaventura in Colombia. This new routing adjustment places the Colombian port call after Kingston and prior to subsequent stops on the schedule, enhancing connectivity between the two regions.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/zim-expands-zcx-service-coverage-with-buenaventura-call/"
-  },
-  {
-    "headline": "UK Study Explores Nuclear-Powered Marine Fuel at Ports",
-    "continent": "Europe",
-    "country": "United Kingdom",
-    "category": "sustainability",
-    "date": "2026-12-13",
-    "summary": "A government-funded feasibility study will investigate utilizing advanced nuclear energy to generate low-emission marine fuels near British ports. Led by Equilibrion in partnership with Associated British Ports and the University of Sheffield, the project aims to evaluate the technical, regulatory, and commercial viability of integrating nuclear power systems into maritime fuel production infrastructure to support decarbonization efforts within the shipping and logistics sector.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/equilibrion-to-explore-nuclear-powered-marine-fuel-production-at-uk-ports/"
-  },
-  {
-    "headline": "Ocean Network Express expands Mediterranean and Asian routes",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-12",
-    "summary": "Ocean Network Express is broadening its Mediterranean footprint by introducing a new feeder connection linking Egypt's Damietta port to Latakia in Syria, scheduled to launch in February 2027. Simultaneously, the carrier is reorganizing and consolidating its maritime shipping network operations between South Korea and Japan. These adjustments reflect ongoing network optimization strategies by major ocean carriers to adapt to changing regional trade demands and improve schedule reliability across their service portfolios.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/one-extends-network-to-syria-and-consolidates-korea-japan-services/"
   }
 ]
