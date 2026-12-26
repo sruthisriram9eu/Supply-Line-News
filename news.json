@@ -1,5 +1,15 @@
 [
   {
+    "headline": "Hapag-Lloyd Updates Export Document Deadlines in Singapore",
+    "continent": "Asia",
+    "country": "Singapore",
+    "category": "logistics",
+    "date": "2026-12-26",
+    "summary": "Container shipping company Hapag-Lloyd has announced updated documentation cut-off times for all export shipments departing from Singapore, set to take effect on January 1, 2027. This adjustment is designed to provide adequate time for preparing and submitting accurate cargo manifests, ensuring full compliance with destination and transshipment regulatory standards. Under the new guidelines, customers are required to submit all Shipping Instructions prior to the newly established deadlines.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/hapag-lloyd-revises-documentation-cut-off-times-for-singapore-exports/"
+  },
+  {
     "headline": "Klaipėda Port Extends Southern Area Tenant Tender Deadline",
     "continent": "Europe",
     "country": "Lithuania",
@@ -1380,6 +1390,26 @@
     "sourceUrl": "https://www.aircargonews.net/interviews/2026/12/perishables-steer-growth-at-avianca-cargo/"
   },
   {
+    "headline": "Logistics AI transforms routine freight and planning tasks",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-21",
+    "summary": "Artificial intelligence is reshaping supply chain operations by automating administrative tasks such as freight auditing and bill payment, alongside empty-mile route optimization. Industry experts suggest enterprises begin AI implementation at the operational edge rather than core systems to effectively eliminate repetitive workflows. Employee engagement plays a significant role in identifying hundreds of practical applications, streamlining daily logistics duties and altering workforce demands across the sector.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first"
+  },
+  {
+    "headline": "Amazon Partners with Zipline for Drone Delivery Expansion",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-21",
+    "summary": "Amazon has entered into a partnership with Zipline to utilize its drone delivery services from compact fulfillment centers. This move comes as the company's proprietary Prime Air drone initiative encounters operational headwinds and slower-than-anticipated deployment. The collaboration aims to leverage external technology and infrastructure to overcome current logistical bottlenecks and scale automated aerial fulfillment capabilities for smaller-format distribution hubs, altering Amazon's approach to final-mile delivery innovation.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/amazon-enlists-zipline-for-drone-delivery-amid-slow-prime-air-rollout"
+  },
+  {
     "headline": "Germany signs five-year LV InfraGO rail maintenance agreement",
     "continent": "Europe",
     "country": "Germany",
@@ -2148,26 +2178,6 @@
     "summary": "The CMA CGM Group, alongside the Shanghai International Port Group and Shanghai Electric Group, executed a record-breaking biomethanol bunkering operation at the Port of Shanghai. Approximately 8,352 tonnes of green fuel were supplied to the dual-fuel container vessel CMA CGM Andromaque. This milestone highlights ongoing efforts within the maritime sector to advance sustainable shipping practices and expand alternative fuel infrastructure at major global trade hubs.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/cma-cgm-sets-new-world-record-for-biomethanol-bunkering-in-shanghai/"
-  },
-  {
-    "headline": "Northwest Seaport Alliance Reports November Import Growth",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-19",
-    "summary": "The Northwest Seaport Alliance experienced a significant increase in import volumes during November, driven by reliable service levels and a prolonged peak shipping season. This positive momentum is steadily closing the year-over-year volume gap for the gateway. Additionally, export volumes saw growth as new seasonal agricultural crops commenced shipping to international destinations, contributing to an overall rise in combined international and domestic cargo handling across the regional port facilities.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/nwsa-import-volumes-rise-in-november/"
-  },
-  {
-    "headline": "EPA 27 Rule Cuts Truck Costs While Raising Warranty Concerns",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-19",
-    "summary": "The Environmental Protection Agency finalized the EPA 27 rule, projecting billions in savings for the trucking sector and reduced upfront costs for new vehicles. However, the regulation includes a warranty rollback that introduces financial exposure for operators. Industry observers note that while large fleets may absorb these shifts more easily, independent owner-operators and small carriers face heightened risks regarding unexpected maintenance expenses and equipment reliability under the updated standards.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers"
   },
   {
     "headline": "European Hub Launches to Boost Circular Plastics Industry",
@@ -3968,15 +3978,5 @@
     "summary": "Taiwanese carrier Yang Ming is updating its maritime routing connecting Singapore and Myanmar by terminating its involvement in an existing joint service. Instead, the company is shifting its slot commitments to alternative carrier offerings under a newly designated service. This operational adjustment alters how freight is moved along this regional trade corridor, reflecting broader network optimization strategies among major ocean liners operating in Southeast Asia.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/yang-ming-restructures-myanmar-network-through-new-slot-agreements/"
-  },
-  {
-    "headline": "OOCL Expands Fleet with 27 New Containerships",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-12",
-    "summary": "Orient Overseas Container Line has announced a major fleet expansion initiative encompassing twelve newbuilding orders and fifteen long-term vessel charters. This development adds a combined nominal capacity of over 240,000 TEU to the carrier's operations. In addition to the newly acquired vessels, the company is implementing technical upgrades across fourteen ships currently undergoing construction. Deliveries for the newly ordered and chartered vessels are scheduled to take place over the coming years, significantly boosting the carrier's ocean freight capacity.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/oocl-orders-and-charters-27-containerships-with-combined-capacity-of-240600-teu/"
   }
 ]
