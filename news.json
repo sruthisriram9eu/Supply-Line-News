@@ -1,5 +1,45 @@
 [
   {
+    "headline": "VARD Lands €300M Contract for Two Cable-Laying Vessels",
+    "continent": "Europe",
+    "country": "Norway",
+    "category": "manufacturing",
+    "date": "2026-12-27",
+    "summary": "Fincantieri subsidiary VARD has entered into a major agreement with Danish firm NCT Offshore to design and build two specialized fibre-optic cable-laying ships. Valued exceeding €300 million, the project remains contingent on final financing and standard conditions. The initial vessel will be constructed and delivered from Norway. This shipbuilding order highlights ongoing investments in maritime infrastructure required to support global telecommunications and subsea networking supply chains, enhancing specialized fleet capabilities for offshore deployment.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/vard-secures-order-for-two-fibre-optic-cable-laying-vessels-from-nct-offshore/"
+  },
+  {
+    "headline": "Port of Long Beach commits $3.3B to infrastructure upgrade",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-27",
+    "summary": "The Port of Long Beach has announced a massive capital improvement initiative, committing $3.3 billion over the coming decade to overhaul its infrastructure. As part of its long-term strategic blueprint, the investment is designed to dramatically expand capacity to accommodate double its current container volumes. This major undertaking represents the largest seaport infrastructure development program in the United States, positioning the facility to handle future growth and enhance its overall operational efficiency.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/port-of-long-beach-to-modernise-its-infrastructure-by-2027/"
+  },
+  {
+    "headline": "MSC supports container capacity expansion at Hambantota Port",
+    "continent": "Asia",
+    "country": "Sri Lanka",
+    "category": "logistics",
+    "date": "2026-12-27",
+    "summary": "Mediterranean Shipping Company has voiced strong support for the upcoming container capacity growth phase at the Hambantota International Port. This endorsement follows the port's recent milestone of handling one million twenty-foot equivalent units. To accommodate future volume increases, the port operator is planning significant expansions to its container yard facilities, with implementation scheduled for 2027. This development highlights the growing strategic importance of the facility within regional maritime logistics and shipping networks.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/msc-backs-hambantotas-container-expansion/"
+  },
+  {
+    "headline": "US trade policies threaten North American supply chain competitiveness",
+    "continent": "North America",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2026-12-27",
+    "summary": "Former United States Ambassador Ken Salazar cautioned that current Washington trade policies risk alienating essential regional partners. According to the warning, these diplomatic and economic strains could undermine the collective competitive advantage of North America within global supply chain networks. The commentary highlights growing concerns over how trade strategies impact cross-border commerce and regional manufacturing integration.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners"
+  },
+  {
     "headline": "Western Australia Funds Kwinana Bulk Terminal Redevelopment",
     "continent": "Oceania",
     "country": "Australia",
@@ -2000,16 +2040,6 @@
     "sourceUrl": "https://theloadstar.com/setback-for-up-ns-rail-merger-as-support-statements-are-withdrawn/"
   },
   {
-    "headline": "UniUni halts US parcel pickups, creating last-mile disruptions",
-    "continent": "North America",
-    "country": "Canada",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "Canadian last-mile delivery provider UniUni recently asked its United States customers to halt new parcel drop-offs, disrupting fulfillment operations and forcing third-party logistics providers to scramble for alternative carriers to complete existing deliveries. The sudden suspension highlights the volatility and operational challenges within the cross-border parcel delivery sector, particularly regarding delivery network elasticity and carrier management during peak volume periods.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/canadas-uniuni-the-trouble-with-yesterdays-parcels/"
-  },
-  {
     "headline": "MSC swaps Felixstowe for Le Havre on Mexico Gulf service",
     "continent": "Europe",
     "country": "France",
@@ -2168,16 +2198,6 @@
     "summary": "The Intermodal Terminal Company has received authorization from federal authorities to perform rural tailgate inspections at its Melbourne Intermodal Terminal located in Somerton. This regulatory clearance allows eligible containerized imports to travel directly via rail freight from the Port of Melbourne to the facility for biosecurity processing. The integration aims to streamline the movement of imported goods, reduce terminal bottlenecks, and enhance supply chain efficiency within the region by consolidating inspection services at a major inland logistics hub.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/melbourne-intermodal-terminal-expands-biosecurity-services/"
-  },
-  {
-    "headline": "CMA CGM invests in destination ports to secure terminal assets",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-20",
-    "summary": "Ocean carrier CMA CGM is shifting its strategic focus away from traditional ocean shipping lanes and toward terminal infrastructure at major destination ports, such as Pier 300 in Los Angeles. This move reflects a broader trend among major ocean liners to secure critical chokepoints and control the final legs of the supply chain, ensuring greater influence and reliability over cargo flows as carriers seek lasting value beyond vessel operations.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/the-gateway-doctrine-how-cma-cgm-is-buying-the-end-of-the-journey/"
   },
   {
     "headline": "Green Award Updates Biofouling Standards for Vessel Efficiency",
@@ -3958,45 +3978,5 @@
     "summary": "Contships Logistics has finalized shipbuilding agreements with Hubei Guangji Green Energy Shipbuilding Group to build ten next-generation 1,300 TEU container ships. Additionally, the shipping company secured an option agreement for up to 20 extra vessels of identical design and capacity, structured in two separate tranches of ten ships each. This fleet expansion initiative highlights ongoing investments in sustainable maritime transport and feeder capacity enhancements.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/contships-orders-10-next-generation-1300-teu-green-feeders/"
-  },
-  {
-    "headline": "Messina Line Expands Mozambique Shipping Network",
-    "continent": "Africa",
-    "country": "Mozambique",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Messina Line has broadened its maritime logistics reach into northern Mozambique via a strategic alliance with regional feeder service provider CPG Shipping. Through this collaboration, the carrier can now facilitate cargo connections into the Afungi port utilizing regional hubs at Maputo and Mombasa. CPG Shipping manages the coastal Lurio route with a dedicated vessel, enabling improved connectivity for regional trade lanes and supply chain operations in East Africa.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/messina-line-expands-mozambique-coverage-with-afungi-connection/"
-  },
-  {
-    "headline": "Pan Ocean Restores Korea-China NBS Shipping Service",
-    "continent": "Asia",
-    "country": "South Korea",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Pan Ocean is set to revive its Korea-China NBS maritime route in late December 2026, ending a suspension that began in July. The revived weekly loop will deploy one 650 TEU container vessel and will include a slot-chartering partnership with KMTC. The scheduled port rotation features stops in Busan and Kwangyang, reconnecting key regional ports to support bilateral trade flows between South Korea and China.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/pan-ocean-restores-korea-china-nbs-service/"
-  },
-  {
-    "headline": "Yang Ming to replace ONE in intra-Asia vessel-sharing service",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "Yang Ming is stepping in to take over ONE's slot as a vessel-operating partner on a prominent joint container shipping route linking South Korea, China, Singapore, Malaysia, and Vietnam. The Taiwanese ocean carrier will integrate into the existing consortium alongside partners KMTC, Namsung, and PIL. The service, previously marketed under a different designation by the outgoing carrier, will continue to facilitate maritime logistics and containerized freight movement across key trade hubs in the region.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/yang-ming-to-replace-one-in-joint-intra-asia-service/"
-  },
-  {
-    "headline": "ICTSI Acquires 26 Refurbished Kalmar Straddle Carriers for Durban",
-    "continent": "Africa",
-    "country": "South Africa",
-    "category": "storage_distribution",
-    "date": "2026-12-13",
-    "summary": "International Container Terminal Services has partnered with Kalmar to procure and relocate 26 refurbished straddle carriers to the Durban Gateway Terminal at the Port of Durban in South Africa. This equipment acquisition is designed to rapidly scale up the terminal's operational capacity and support infrastructure expansion following the company's recent operational takeover.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/ictsi-orders-26-refurbished-kalmar-straddle-carriers-for-durban-gateway-terminal/"
   }
 ]
