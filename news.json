@@ -1,5 +1,25 @@
 [
   {
+    "headline": "Western Australia Funds Kwinana Bulk Terminal Redevelopment",
+    "continent": "Oceania",
+    "country": "Australia",
+    "category": "storage_distribution",
+    "date": "2026-12-27",
+    "summary": "The Western Australia government has allocated significant funding toward upgrading the Kwinana Bulk Terminal. This investment includes a substantial amount for the marine infrastructure, managed by Westport through design phases and early procurement of critical equipment leading up to construction in 2028. Additionally, Fremantle Ports received funds to further advance regional maritime capabilities.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/western-australia-confirms-funding-for-the-kwinana-bulk-terminal-redevelopment/"
+  },
+  {
+    "headline": "Hapag-Lloyd Updates Malaysia Cargo Loading Rules",
+    "continent": "Asia",
+    "country": "Malaysia",
+    "category": "logistics",
+    "date": "2026-12-27",
+    "summary": "Ocean carrier Hapag-Lloyd has released revised guidelines concerning export and transshipment cargo compliance in Malaysia. The update aligns with mandates set by the Royal Malaysian Customs Department, reinforcing the strict enforcement of the No Manifest, No Load policy. Under these regulatory terms, shippers must ensure all outgoing and transshipped freight is accompanied by a verified and complete customs manifest prior to vessel loading. This measure aims to maintain strict regulatory compliance across maritime operations in the region.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/hapag-lloyd-updates-no-manifest-no-load-requirements-in-malaysia/"
+  },
+  {
     "headline": "cargo-partner joins CTL network to expand European road freight",
     "continent": "Europe",
     "country": "Multiple",
@@ -150,6 +170,66 @@
     "sourceUrl": "https://container-news.com/swire-shipping-raises-terminal-handling-charges-at-port-klang/"
   },
   {
+    "headline": "Austria's Kühnsdorf Freight Terminal to Open in April 2027",
+    "continent": "Europe",
+    "country": "Austria",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "A new freight terminal located in southern Austria is scheduled to commence operations in April 2027. The project reaches this milestone following the development of a connecting curve designed to integrate the facility into the broader rail network. This infrastructure addition aims to enhance regional logistics capabilities, streamline freight handling, and improve intermodal transport connectivity within the area once the facility officially opens its doors to commercial traffic.",
+    "sourceName": "RailFreight.com",
+    "sourceUrl": "https://www.railfreight.com/intermodal/2026/12/24/kuhnsdorf-new-freight-terminal-to-open-in-april-2027/"
+  },
+  {
+    "headline": "French rail freight growth hindered by limited terminals",
+    "continent": "Europe",
+    "country": "France",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "Industry experts identify the shortage of new and upgraded combined transport terminals as the primary barrier to expanding rail freight operations in France. Addressing this infrastructure gap is considered essential for improving network capacity, supporting multimodal logistics, and achieving broader sustainability goals within the European transportation sector. Without significant investment in these critical logistics hubs, the country's rail freight market struggles to capture increased modal share from traditional road transport.",
+    "sourceName": "RailFreight.com",
+    "sourceUrl": "https://www.railfreight.com/intermodal/2026/12/24/lack-of-ct-terminals-arguably-biggest-obstacle-to-french-rail-freight-growth/"
+  },
+  {
+    "headline": "Romania Lags Behind European Union Rail Freight Growth Targets",
+    "continent": "Europe",
+    "country": "Romania",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "Romania faces mounting challenges in the logistics sector as its rail freight market contracts significantly from 2020 levels. The nation is currently falling well short of its binding commitment to expand rail freight traffic by 25 percent by 2026. This stagnation highlights ongoing difficulties in national infrastructure development and multimodal transport strategy within the broader European freight network, raising concerns about regional connectivity and long-term sustainability goals for freight distribution across the continent.",
+    "sourceName": "RailFreight.com",
+    "sourceUrl": "https://www.railfreight.com/business/2026/12/24/romania-falls-further-behind-eu-rail-freight-growth-targets/"
+  },
+  {
+    "headline": "TIDE Cargo Secures GSSA Contract for LATAM Cargo",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "Estonian general sales and service agent TIDE Cargo has secured an agreement to represent LATAM Cargo across Hungary, Romania, Bulgaria, and Moldova, beginning January 1st. This partnership will enable the newly launched air cargo provider to support the expansion of LATAM Airlines Group's freight division within the European market.",
+    "sourceName": "Air Cargo News",
+    "sourceUrl": "https://www.aircargonews.net/gssa/2026/12/tide-cargo-becomes-gssa-for-latam-cargo-in-four-european-countries/"
+  },
+  {
+    "headline": "SriLankan Airlines seeks wet lease partners to revive cargo fleet",
+    "continent": "Asia",
+    "country": "Sri Lanka",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "SriLankan Airlines is taking steps to bring back dedicated freighter operations by issuing a request for information for wet lease and ACMI partnerships. The carrier is looking for aircraft operators and lessors to support a six-month contract as it works to grow its air cargo network connecting Asia with the Middle East, Europe, and Africa.",
+    "sourceName": "Air Cargo News",
+    "sourceUrl": "https://www.aircargonews.net/business/2026/12/srilankan-airlines-seeks-more-freighter-capacity-through-acmi-partnership/"
+  },
+  {
+    "headline": "Qatar Airways Awaits Delivery of Converted 777-200LRMF Freighters",
+    "continent": "Middle East",
+    "country": "Qatar",
+    "category": "logistics",
+    "date": "2026-12-24",
+    "summary": "Mammoth Freighters has finished modifying the initial two Boeing 777-200LRMF cargo aircraft for leasing firm Jetran, destined for Qatar Airways Cargo. However, these converted freighters are currently undergoing additional work prior to finally entering operational service. The aircraft are part of a broader five-plane order that initially faced delays from its projected early-year rollout target. Once deployed, these long-range twin-engine freighters will significantly bolster the carrier's international cargo transport capabilities.",
+    "sourceName": "Air Cargo News",
+    "sourceUrl": "https://www.aircargonews.net/freighter-conversions-mro/2026/12/qatar-bound-mammoth-777-200-freighters-undergo-post-production-work/"
+  },
+  {
     "headline": "Dachser expands food logistics network with Chabas acquisition",
     "continent": "Europe",
     "country": "France",
@@ -278,6 +358,16 @@
     "summary": "CloudTrucks is pivoting its business model to operate exclusively as a software provider, stepping away from its previous motor carrier operations. This strategic shift leaves several drivers facing operational uncertainty as the company reorganizes its platform focus. The digital dispatch and management provider aims to transition its technology capabilities toward standalone software solutions for independent carriers and trucking businesses, marking a significant change in its market approach.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty"
+  },
+  {
+    "headline": "SAASA Acquires Stake in Santiago Airport Cargo Terminal",
+    "continent": "South America",
+    "country": "Chile",
+    "category": "storage_distribution",
+    "date": "2026-12-23",
+    "summary": "Servicios Aeroportuarios Andinos Chile has acquired a fifty percent stake in the Agunsa Cargo Terminal located at Arturo Merino Benítez International Airport. The transaction involves buying the share from Agencias Universales, establishing a joint operation between the two companies for the air cargo import warehouse business at the major Chilean facility.",
+    "sourceName": "Air Cargo News",
+    "sourceUrl": "https://www.aircargonews.net/ground-handler/2026/12/saasa-purchases-stake-in-santiago-airport-warehouse-facility/"
   },
   {
     "headline": "Asia-North America Ocean Reliability Drops Amid Capacity Cuts",
@@ -848,6 +938,16 @@
     "summary": "Hamburg-based shipowner Ernst Russ AG is actively diversifying and modernizing its maritime assets through a strategic fleet adjustment. The company has finalized an agreement to divest its 2006-built feeder containership, which features a capacity of 917 TEU. Simultaneously, the firm is expanding its bulk carrier operations by acquiring two modern handymax bulkers. This maneuver reflects ongoing adjustments in vessel allocation within the maritime logistics sector as operators recalibrate their capacity mix between containerized shipping and dry bulk transport.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/ernst-russ-sells-feeder-containership-and-expands-bulker-fleet/"
+  },
+  {
+    "headline": "High UK energy tariffs threaten electric rail freight operations",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "category": "logistics",
+    "date": "2026-12-22",
+    "summary": "Escalating energy tariffs in Britain are creating significant operational cost pressures for electric rail freight providers, particularly as demand peaks ahead of the holiday season. The high cost of power supply is threatening the financial viability of moving goods via electric rail networks, forcing operators to reconsider their transport strategies and energy management approaches in a competitive logistics market.",
+    "sourceName": "RailFreight.com",
+    "sourceUrl": "https://www.railfreight.com/railfreight/2026/12/22/electric-rail-freight-suffers-at-energy-meter/"
   },
   {
     "headline": "USPS reports 15.6 percent revenue growth driven by packages",
@@ -3898,95 +3998,5 @@
     "summary": "International Container Terminal Services has partnered with Kalmar to procure and relocate 26 refurbished straddle carriers to the Durban Gateway Terminal at the Port of Durban in South Africa. This equipment acquisition is designed to rapidly scale up the terminal's operational capacity and support infrastructure expansion following the company's recent operational takeover.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/ictsi-orders-26-refurbished-kalmar-straddle-carriers-for-durban-gateway-terminal/"
-  },
-  {
-    "headline": "Latam Crude Exports Rise, Driving Global Tanker Demand",
-    "continent": "South America",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "Latin America is solidifying its position as a vital contributor to the international crude supply. Expanding production volumes and growing export activities are actively reshaping traditional trade patterns and global energy flows. According to recent market analysis from shipbroker Gibson, this regional growth is projected to significantly drive up demand for maritime tankers, altering the operational landscape for global energy logistics and supply chains.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/latin-americas-growing-crude-exports-set-to-boost-global-tanker-demand/"
-  },
-  {
-    "headline": "Asian bunker fuel demand projected to rise by 2027",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "Asian bunker fuel demand is forecast to grow in 2027 due to increased vessel calls, better fuel availability, and expanded supply infrastructure across India and Sri Lanka. Persistent security risks near the Strait of Hormuz are prompting shipping activity to reroute toward alternative regional ports. Market participants indicate that India will serve as a primary growth market as regional bunkering networks scale up to accommodate shifting maritime trade routes.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/asian-bunker-demand-set-to-grow-as-supply-shifts/"
-  },
-  {
-    "headline": "Emirates Shipping Line Expands Southeast Asian Network",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "Emirates Shipping Line is broadening its maritime freight connections linking China, Thailand, and Vietnam. By securing slot agreements on two established Japan to Southeast Asia shipping routes managed by SITC, the carrier aims to enhance regional logistics capabilities. The operations will maintain weekly sailings utilizing existing service designations, providing expanded transport options for businesses moving goods across these critical Asian trade corridors.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/emirates-shipping-line-expands-southeast-asian-coverage-through-sitc-services/"
-  },
-  {
-    "headline": "Arkas adjusts Med Africa maritime service rotation for December",
-    "continent": "Africa",
-    "country": "Morocco",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "Arkas is updating its Mediterranean to West Africa maritime route starting in mid-December 2026. The revised schedule introduces a southbound stop at the port of Casablanca, which replaces Valencia on the southbound leg. Meanwhile, Valencia will remain part of the northbound journey, and the sequence of ports visited in West Africa will also undergo adjustments to optimize network efficiency and transit times.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/arkas-revises-med-africa-service-with-southbound-casablanca-call/"
-  },
-  {
-    "headline": "Valenciaport Grants Concessions for Port Innovation Projects",
-    "continent": "Europe",
-    "country": "Spain",
-    "category": "strategy",
-    "date": "2026-12-13",
-    "summary": "The Port Authority of Valencia has awarded two administrative concessions for innovation initiatives located at former marina facilities. This move supports the expansion of the local innovation hub, aligns with the port's 2035 Strategic Plan, and coincides with the city's upcoming status as the European Capital of Innovation for 2027.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/valenciaport-backs-innovation-and-entrepreneurship-with-two-new-concessions/"
-  },
-  {
-    "headline": "SITC transfers slot allocations to ONE's new JTV route",
-    "continent": "Asia",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "Regional ocean carrier SITC has modified its intra-Asia service coverage by moving its slot allocations from a retiring Ocean Network Express route to the partner carrier's newly established JTV operation. This network reorganization follows broader adjustments made by the container line to regional services in the area. Consequently, the carrier will no longer provide direct coverage to the ports of Shimizu and Osaka through this specific vessel sharing arrangement.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/sitc-shifts-slot-allocation-to-ones-new-jtv-service/"
-  },
-  {
-    "headline": "Darwin Port posts lower 2026 financial results",
-    "continent": "Oceania",
-    "country": "Australia",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "Darwin Port owner Landbridge reported an EBITDA of US$36.3 million for the 2026 financial year, marking a decrease in financial results compared to previous periods. Despite the lower figures, leadership expressed satisfaction with the facility's overall operational performance. Executives characterized the outcome as indicative of a structural shift in the port's financial trajectory, while emphasizing continued operational stability at the strategic maritime trade hub.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/darwin-port-reports-lower-financial-results/"
-  },
-  {
-    "headline": "GU Shipping launches new Sabah feeder route",
-    "continent": "Asia",
-    "country": "Malaysia",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "Malaysian maritime carrier GU Shipping is launching a new feeder service linking Tanjung Pelepas and Kota Kinabalu in East Malaysia. Operating on a fortnightly schedule, the route will utilize a single self-propelled deck cargo vessel with a capacity of approximately 9,300 deadweight tonnage. Major container line Maersk plans to market this new maritime connection under its NBS service designation, expanding regional transport capabilities and improving logistics connectivity for domestic freight movement within the country.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/gu-shipping-to-introduce-new-sabah-feeder-connection/"
-  },
-  {
-    "headline": "ZIM Expands ZCX Service with Buenaventura Port Call",
-    "continent": "South America",
-    "country": "Colombia",
-    "category": "logistics",
-    "date": "2026-12-13",
-    "summary": "Ocean carrier ZIM is broadening the route network of its ZCX service, which links the West Coast of South America to the East Coast of North America. Beginning in late February 2027, the maritime service will integrate a fortnightly stop at the port of Buenaventura in Colombia. This new routing adjustment places the Colombian port call after Kingston and prior to subsequent stops on the schedule, enhancing connectivity between the two regions.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/zim-expands-zcx-service-coverage-with-buenaventura-call/"
   }
 ]
