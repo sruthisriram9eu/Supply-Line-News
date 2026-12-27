@@ -1,5 +1,95 @@
 [
   {
+    "headline": "Berbera Port Aims to Become Ethiopia's Primary Transit Hub",
+    "continent": "Africa",
+    "country": "Somalia",
+    "category": "logistics",
+    "date": "2026-12-27",
+    "summary": "The Port of Berbera on the Gulf of Aden is positioning itself as a major transit corridor for landlocked Ethiopia. Backed by financial and management resources from the Gulf region and aligned with political directives from Hargeisa, the coastal facility relies on a dedicated roadway connecting the port to the border crossing at Tog Wajaale. However, ongoing political dynamics threaten to outpace commercial cargo growth as regional stakeholders vie for control and influence over the strategic trade route.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/explainerberberas-politics-outrun-its-cargo/"
+  },
+  {
+    "headline": "COSCO consolidates vessel management to optimize backhaul routes",
+    "continent": "Asia",
+    "country": "China",
+    "category": "logistics",
+    "date": "2026-12-27",
+    "summary": "China's state shipping carrier is establishing a centralized management desk to direct its expanding vessel fleet. Following a period of significant ship acquisitions, the new operational strategy focuses on optimizing cargo flows by transporting automobiles outbound and agricultural products on return journeys, thereby enhancing overall asset utilization and efficiency within its maritime logistics network.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/explainer-the-fleet-cosco-doesnt-need-to-own/"
+  },
+  {
+    "headline": "Suez Canal Authority Works to Restore Full Shipping Traffic",
+    "continent": "Middle East",
+    "country": "Egypt",
+    "category": "logistics",
+    "date": "2026-12-27",
+    "summary": "Egyptian leadership has urged the acceleration of development initiatives for the Suez Canal as maritime traffic gradually recovers. Authorities are stepping up measures to entice major global ocean carriers back to the critical trade route following recent disruptions. Discussions between the president and the Suez Canal Authority chairman focused on ongoing recovery efforts and infrastructure improvements aimed at bolstering confidence in the waterway's reliability for international logistics networks.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/suez-canal-authority-accelerates-efforts-to-restore-full-shipping-traffic/"
+  },
+  {
+    "headline": "UniBarge adopts world's first inland dvLED maritime simulator",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-27",
+    "summary": "UniBarge and VSTEP have expanded their partnership to introduce advanced simulation technology for inland vessel crew training. The UniBarge Academy will install two new NAUTIS Inland Simulators equipped with seamless, true-curve direct-view LED cylindrical displays, marking a world first for inland maritime training. These systems will support training for crews operating UniBarge's fleet of inland tank vessels that transport fuels, chemicals, and biofuels throughout North-West Europe, enhancing safety and operational readiness for the regional liquid bulk supply chain.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/unibarge-to-train-crews-on-worlds-first-inland-simulator-with-true-curve-dvled/"
+  },
+  {
+    "headline": "Tanker Struck by Projectile Near Saudi Arabia",
+    "continent": "Middle East",
+    "country": "Saudi Arabia",
+    "category": "logistics",
+    "date": "2026-12-27",
+    "summary": "A commercial tanker was hit by a projectile approximately sixty-six nautical miles off the coast of Al Jubail, Saudi Arabia, resulting in a fire that has since been put out. This attack highlights escalating maritime security threats for cargo vessels navigating regional waters, threatening critical shipping lanes and potentially disrupting maritime logistics and international trade flows in the area. Authorities continue to monitor the situation closely as commercial vessels face heightened risks.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says/"
+  },
+  {
+    "headline": "Oil tankers struck by sea mines in Strait of Hormuz",
+    "continent": "Middle East",
+    "country": "Iran",
+    "category": "international_relations",
+    "date": "2026-12-27",
+    "summary": "Four oil tankers caught fire after colliding with sea mines in the eastern waters of the Strait of Hormuz. In addition to the maritime incidents involving commercial vessels, Iranian authorities reported the destruction of an unmanned American vessel in the same strategic waterway. The events highlight severe security risks to critical global maritime shipping lanes and crude oil transport routes in the Middle East region.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz/"
+  },
+  {
+    "headline": "Pakistan and Oman sign port and transport deals to boost trade",
+    "continent": "Middle East",
+    "country": "Oman",
+    "category": "international_relations",
+    "date": "2026-12-27",
+    "summary": "Pakistan's leadership has positioned Oman as a crucial trade corridor to expand access into Gulf and African markets. During a recent business forum in Muscat, officials from both nations formalized agreements focused on enhancing transport connectivity, establishing new ferry services, and strengthening port cooperation. These strategic pacts aim to facilitate smoother commercial exchanges and deepen bilateral economic ties across the region, creating alternative maritime pathways for Pakistani goods.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/pakistan-eyes-oman-as-gateway-to-gulf-african-markets-signs-port-and-ferry-deals/"
+  },
+  {
+    "headline": "Chattogram Port sets container handling record for 2026",
+    "continent": "Asia",
+    "country": "Bangladesh",
+    "category": "logistics",
+    "date": "2026-12-27",
+    "summary": "Chattogram Port, Bangladesh's primary maritime gateway for international trade, established a new annual record for container handling in 2026. The milestone was reached on December 23, surpassing the total volume recorded for the entire previous year with nearly a week remaining in the calendar. The achievement was officially announced by the Ministry of Shipping, reflecting robust growth in import and export activities passing through the vital logistics hub.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/ctg-port-sets-record-in-container-handling-in-2026/"
+  },
+  {
+    "headline": "China Industrial Profits Rise 14.8% in Jan-Nov",
+    "continent": "Asia",
+    "country": "China",
+    "category": "manufacturing",
+    "date": "2026-12-27",
+    "summary": "Industrial profits in China grew by 14.8% year-on-year reaching CNY 7.45 trillion during the January to November 2026 period, marking a slight deceleration from the 16.0% growth recorded over the first ten months. The expansion was primarily driven by high-tech sectors, artificial intelligence manufacturing, and electronics, despite soft domestic demand impacting traditional manufacturing segments. State-owned enterprises and joint-stock companies both contributed to the broader gains across the industrial supply chain.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/china-industrial-profits-rise-14-8-yoy-in-jan-nov/"
+  },
+  {
     "headline": "VARD Lands €300M Contract for Two Cable-Laying Vessels",
     "continent": "Europe",
     "country": "Norway",
@@ -3908,75 +3998,5 @@
     "summary": "Uzbekistan-based cargo operator My Freighter has formalized an agreement to acquire five Boeing 777-8 freighters. This commitment follows earlier industry speculation regarding potential large-scale fleet expansion talks by its parent organization, Centrum Holding. The upcoming acquisition represents a major modernization initiative for the carrier, which currently relies on a fleet of ten Boeing 767 freighters to manage its cargo operations and meet growing international shipping demands.",
     "sourceName": "Air Cargo News",
     "sourceUrl": "https://www.aircargonews.net/freighter-operator/2026/12/my-freighter-signs-commitment-for-five-boeing-777-8-freighters/"
-  },
-  {
-    "headline": "Nuclear ship propulsion requires mass-produced reactors for viability",
-    "continent": "Europe",
-    "country": "Norway",
-    "category": "sustainability",
-    "date": "2026-12-14",
-    "summary": "A recent study from the UCL Energy Institute indicates that nuclear propulsion for large container ships can only achieve cost competitiveness with low-cost reactors combined with incentives from the International Maritime Organization's Net-Zero Framework. According to academic research, achieving the necessary cost reductions depends on manufacturing marine reactors in large series rather than individually. This approach could potentially transform maritime logistics by providing a sustainable propulsion alternative, though widespread adoption hinges on significant changes to reactor production economics and regulatory frameworks.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/to-make-nuclear-ships-pay-well-need-to-build-reactors-by-the-dozen/"
-  },
-  {
-    "headline": "Meghna Group Expands Bulk Fleet with IFC Financing",
-    "continent": "Asia",
-    "country": "Bangladesh",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Bangladesh-based Meghna Group is nearing $200 million in secondhand vessel acquisitions this year. The International Finance Corporation has proposed a long-term debt financing package of up to $80 million to support the purchase of three additional secondhand bulk carriers for its subsidiary, Sonargaon Seeds Crushing Mills. This investment will enhance the company's maritime transport capabilities and support its maritime logistics and supply chain infrastructure for agricultural commodities in the region.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/bangladeshs-meghna-lines-up-another-trio-of-bulk-carriers/"
-  },
-  {
-    "headline": "Grimaldi Group invests $1.2B in new car carriers",
-    "continent": "Asia",
-    "country": "China",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Italian maritime operator Grimaldi Group has significantly expanded its fleet investments by committing an additional $600 million for five pure car and truck carriers at a Chinese shipyard. This follows a similar order announced just days prior, bringing the company's total recent expenditure on large-capacity vessel construction to over $1.2 billion. The new ships, each boasting a capacity of 9,800 car equivalent units, are slated for construction at China Merchants Jinling Shipyard in Weihai, highlighting ongoing capacity investments within the global finished vehicle maritime logistics sector.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/grimaldis-car-carrier-spending-spree-hits-1-2bn/"
-  },
-  {
-    "headline": "MISC and Sunrise Marine Form Ammonia Shipping Venture",
-    "continent": "Asia",
-    "country": "Malaysia",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Malaysian shipping company MISC is partnering with China's Sunrise Marine to establish a joint venture focused on ammonia-powered gas shipping. The 50:50 partnership, slated for launch in the first quarter of next year, will own and operate two dual-fuel mid-sized gas carriers with a capacity of 41,000 cubic meters each. Deliveries for these specialized vessels are scheduled to begin in the second half, marking a strategic expansion into alternative-fuel maritime logistics and sustainable fleet operations.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/misc-teams-with-chinese-partner-in-ammonia-shipping-venture/"
-  },
-  {
-    "headline": "Black Sea drone attacks disrupt maritime shipping routes",
-    "continent": "Europe",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Recent drone strikes in the Black Sea have targeted multiple cargo vessels, including Turkish-controlled ships transporting citrus fruit to Russia and other vessels trading with Ukraine. Although the damaged ships managed to return to the Turkish coast independently, these escalating maritime security incidents pose significant risks to regional freight operations, international trade corridors, and vessel safety within the active conflict zone.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/black-sea-shipping-takes-another-pounding/"
-  },
-  {
-    "headline": "Commercial tanker struck by projectile in Strait of Hormuz",
-    "continent": "Middle East",
-    "country": "Oman",
-    "category": "international_relations",
-    "date": "2026-12-14",
-    "summary": "An outbound commercial tanker sustained a projectile strike near Oman in the Strait of Hormuz, resulting in an onboard fire. This incident follows a weekend of escalating tensions and conflicting reports between Washington and Tehran regarding safety and the frequency of attacks on commercial vessels navigating these vital Middle Eastern shipping lanes, posing continued risks to maritime logistics and regional trade flows.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/no-respite-for-tankers-in-hormuz/"
-  },
-  {
-    "headline": "Contships orders 10 green feeder vessels with options for more",
-    "continent": "Asia",
-    "country": "China",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Contships Logistics has finalized shipbuilding agreements with Hubei Guangji Green Energy Shipbuilding Group to build ten next-generation 1,300 TEU container ships. Additionally, the shipping company secured an option agreement for up to 20 extra vessels of identical design and capacity, structured in two separate tranches of ten ships each. This fleet expansion initiative highlights ongoing investments in sustainable maritime transport and feeder capacity enhancements.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/contships-orders-10-next-generation-1300-teu-green-feeders/"
   }
 ]
