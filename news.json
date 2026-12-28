@@ -1,5 +1,75 @@
 [
   {
+    "headline": "VesselBot CEO questions container shipping fuel and environmental surcharges",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-28",
+    "summary": "As the 2027 ocean freight tender season gets underway, industry leaders are questioning the transparency and validity of fuel and environmental surcharges imposed on shippers. With container shipping costs growing increasingly complex, stakeholders are examining whether organizations are being overcharged for these supplementary fees. The discussion highlights ongoing concerns regarding how carriers calculate environmental compliance and fuel costs, placing renewed focus on cost visibility and accountability within international maritime logistics networks as companies negotiate new contracts.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/vesselbot-ceo-are-shippers-paying-more-than-they-should-in-fuel-and-environmental-surcharges/"
+  },
+  {
+    "headline": "US tanker rates to hold strong as container costs shift",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-27",
+    "summary": "Liquid chemical tanker rates originating from the US Gulf are projected to maintain their strength due to ongoing geopolitical disruptions and Middle East conflicts affecting global supply and demand balances. Meanwhile, container shipping rates on the Asia to US route are anticipated to experience declines following a brief pre-Lunar New Year surge. Market observers note that despite these trajectory differences, persistent volatility continues to characterize ocean freight corridors across both containerized and liquid bulk shipping sectors.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/"
+  },
+  {
+    "headline": "Dry Bulk Vessel Values Rise Amid Middle East Geopolitical Tensions",
+    "continent": "Middle East",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-27",
+    "summary": "Geopolitical disruption in 2026, centered on the Strait of Hormuz crisis, has significantly impacted the dry bulk shipping market. Ongoing conflict in the Middle East has trapped bulk carriers within the Persian Gulf, elevated bunker fuel expenses, and disrupted regional commodity trade flows such as grain and fertilizer liftings. These challenges have driven up vessel values, particularly within the Capesize and Panamax sectors, as operators navigate severe operational hurdles and shifting trade routes.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/bulkers-vessel-values-climb-led-by-capesize-and-panamax-sectors/"
+  },
+  {
+    "headline": "Bio-LNG Drives Sustainable Marine Shipping Transition",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-27",
+    "summary": "Liquefied natural gas plays a major role in the maritime fuel sector, representing three-quarters of alternative-fuel-capable ships and new vessel orders. As the industry looks to lower environmental impacts, bio-LNG emerges as a viable solution to further advance green shipping initiatives and improve sustainability across maritime supply chain networks, aligning with international regulatory standards and evolving fleet strategies.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/bio-lng-accelerating-the-transition-towards-sustainable-shipping/"
+  },
+  {
+    "headline": "Global shipping emissions cause 36000 deaths annually",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-27",
+    "summary": "A recent study by the International Council on Clean Transportation reveals that fine particulate matter emissions from international shipping resulted in nearly 36,000 premature deaths worldwide in 2023. This health impact translates to approximately 100 fatalities daily and creates an estimated $160 billion in annual economic costs, excluding non-fatal health complications. The findings highlight the significant environmental and human health challenges associated with maritime logistics operations and emphasize the urgent need for stricter emission standards across global trade routes.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/the-human-cost-of-global-shipping/"
+  },
+  {
+    "headline": "Freight Buyers Find Budget Relief for 2027 Contracts",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "procurement",
+    "date": "2026-12-27",
+    "summary": "Transportation procurement professionals facing severe budget pressures following unexpected market shifts in early 2026 are preparing for new contracting cycles. Industry discussions highlight how unfavorable contract pricing caught many buyers off guard when market directions reversed abruptly. As organizations look ahead to 2027, supply chain leaders are utilizing upcoming strategic planning windows to reassess their freight strategies, recalibrate expectations, and rebuild financial forecasts to better navigate ongoing market volatility and secure more sustainable capacity agreements.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/2026-broke-the-budget-2027-gives-buyers-a-window-to-rebuild-it/"
+  },
+  {
+    "headline": "Lamprianos Tech debuts offline onboard AI for maritime compliance",
+    "continent": "Europe",
+    "country": "Greece",
+    "category": "logistics",
+    "date": "2026-12-27",
+    "summary": "Maritime technology startup Lamprianos Tech has introduced an offline artificial intelligence system designed to assist ship crews with regulatory compliance. Operating entirely without internet connectivity, the onboard tool provides immediate access to company safety management manuals, technical documentation, and inspection guidelines. By processing data locally on the vessel, the technology aims to support tanker and bulk carrier operators in meeting stringent maritime standards without transmitting sensitive operational information externally.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/lamprianos-tech-launches-100-offline-onboard-ai-to-help-ships-with-sire-2-0-psc-and-sms-compliance/"
+  },
+  {
     "headline": "Berbera Port Aims to Become Ethiopia's Primary Transit Hub",
     "continent": "Africa",
     "country": "Somalia",
@@ -2670,26 +2740,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/baltic-dry-index-at-over-2-week-low-3/"
   },
   {
-    "headline": "IMO MSC 112 adopts new safety regulations for gas and autonomous ships",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-18",
-    "summary": "The International Maritime Organization Maritime Safety Committee held its 112th session, establishing updated safety regulations for gas carriers and vessels utilizing gaseous fuels. The meeting also introduced a regulatory framework for an experience-building phase regarding autonomous shipping operations, alongside implementation guidelines for advanced electronic navigation systems. These international standards aim to enhance safety compliance across the maritime logistics and transportation sector as new propulsion technologies and automation systems are integrated into global commercial fleets.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/imo-msc-112-regulatory-clarity-for-gas-as-cargo-and-fuel/"
-  },
-  {
-    "headline": "Container Ship Time Charter Index Rises Amid Disruption",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-18",
-    "summary": "Despite early predictions of market oversupply and declining rates, ongoing geopolitical conflict in the Gulf region, persistent port congestion, and a broader freight market rebound drove an increase in container ship time charter rates. The index reflects current operational disruptions affecting maritime logistics and vessel availability globally, countering earlier expectations of a softening market.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/vhbs-new-contex-container-ship-time-charter-assessment-index-week-51-3/"
-  },
-  {
     "headline": "CEVA Logistics Expands Vehicle Network in Chile via Three Deals",
     "continent": "South America",
     "country": "Chile",
@@ -2738,26 +2788,6 @@
     "summary": "Container shipping major Maersk has adjusted its Peak Season Surcharge rates for cargo moving from multiple Far East Asian origins to Oman. The revised fees are scheduled to take effect at the beginning of January 2027. Most originating markets across Asia will implement the updated charges on January 1, while shipments originating specifically from South Korea face a rollout date of January 3, 2027. This adjustment impacts freight cost structures for shippers operating along this major regional maritime trade corridor.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/maersk-revises-peak-season-surcharge-from-far-east-asia-to-oman/"
-  },
-  {
-    "headline": "CMA CGM Introduces MIDAS 3 Shipping Service",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-18",
-    "summary": "Maritime carrier CMA CGM has established a new fortnightly maritime route called the MIDAS 3 service, designed to link the Indian subcontinent directly with West and Central Africa. Managed entirely by the company, this addition provides expanded shipping capacity and direct port connections to several nations, including Angola, Cameroon, Côte d'Ivoire, and the Republic of Congo, thereby enhancing regional trade infrastructure between South Asia and African markets.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/cma-cgm-launches-midas-3-service-connecting-indian-subcontinent-and-west-africa/"
-  },
-  {
-    "headline": "MSC announces Far East to Europe and Mediterranean FAK rate hikes",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-18",
-    "summary": "Mediterranean Shipping Company has adjusted its Freight All Kinds tariff rates for cargo moving from the Far East into Northern Europe, the Mediterranean, North Africa, and the Black Sea regions. The revised pricing structure is scheduled to take effect at the beginning of January and will remain in place until subsequent notice. This adjustment impacts major maritime shipping lanes connecting Asian manufacturing hubs with European and neighboring import markets.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/msc-raises-far-east-freight-rates-to-europe-north-africa-and-black-sea-for-january/"
   },
   {
     "headline": "CMA CGM expands shipping network to Afungi in Mozambique",
@@ -2898,16 +2928,6 @@
     "summary": "Maersk is implementing temporary operational changes on its Qilin shipping route linking Asia and Australia to mitigate ongoing vessel congestion and prolonged wait times in the Shanghai area. The contingency plan impacts four consecutive sailings, starting with the GSL Elizabeth voyage 651S, which is expected to arrive in Shanghai in mid-December 2026. These adjustments are designed to help restore schedule reliability and manage disruptions within the carrier's regional network amid persistent port bottlenecks.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/maersk-reintroduces-temporary-adjustments-to-qilin-service/"
-  },
-  {
-    "headline": "Predictability Outweighs Speed in Modern Supply Chain Logistics",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-18",
-    "summary": "Reliability in shipment arrival times increasingly holds more value for supply chain operations than raw transit speed. Despite ongoing advancements in digitalization and visibility tools, achieving consistent accuracy in shipment data remains a persistent operational hurdle for companies across the industry. Enhancing data reliability is critical for optimizing planning and meeting delivery expectations, shifting competitive priorities away from mere velocity toward dependable scheduling and transparent tracking capabilities throughout the distribution network.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/interview-with-hans-elmegaard-ceo-of-moddule-why-predictability-matters-more-than-speed/"
   },
   {
     "headline": "YILPORT takes legal action over Port of Taranto dredging delays",
@@ -3928,75 +3948,5 @@
     "summary": "Hapag-Lloyd and private equity firm FIMI have submitted a revised takeover proposal for shipping company Zim to the Israeli government. The updated bid includes a significantly expanded fleet for the newly formed entity and incorporates financial guarantees secured from the German government. A previous iteration of the agreement faced political obstacles due to domestic concerns regarding maritime security and supply chain independence for the region, prompting the consortium to restructure the terms of the transaction to address these strategic vulnerabilities.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/germany-to-provide-state-guarantee-to-new-zim-under-hapags-revised-offer/"
-  },
-  {
-    "headline": "Yang Ming seeks higher contract rates for Transpacific and Asia-Europe",
-    "continent": "Asia",
-    "country": "Taiwan",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Taiwanese carrier Yang Ming anticipates securing increased pricing during upcoming contract negotiations for Transpacific and Asia-Europe trade lanes. The optimistic outlook follows strong financial results reported for the first three quarters of the year. Management notes that export volumes from Asia are currently being driven by pre-stocking demand ahead of the early February holiday period. Consequently, spot freight rates across US and European shipping routes are projected to experience gradual upward momentum as peak shipping periods approach.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/yang-ming-eyes-hike-in-transpacific-and-asia-europe-contract-rates/"
-  },
-  {
-    "headline": "EU Investigates €131M Restructuring Aid for Rail Freight Lineas",
-    "continent": "Europe",
-    "country": "Belgium",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "The European Commission has initiated a thorough review regarding a proposed financial support package of roughly €131 million from the Belgian state aimed at restructuring rail freight provider Lineas. The regulatory body seeks to determine whether this state intervention aligns with European Union guidelines governing competition and financial support for commercial enterprises within the transportation sector, ensuring market fairness across member states.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/business/2026/12/14/eu-commission-questions-e131m-belgian-restructuring-aid-for-lineas/"
-  },
-  {
-    "headline": "Romania Secures €132 Million for Rail Infrastructure Upgrades",
-    "continent": "Europe",
-    "country": "Romania",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "The Romanian Ministry of Finance has obtained over 700 million lei, equivalent to roughly €132 million, to fund four key railway modernization initiatives. The capital will be utilized to finance ongoing construction works and eliminate existing speed restrictions across the rail network. This infrastructure investment aims to enhance network reliability, improve freight and passenger transit times, and boost overall logistics efficiency within the country's national transportation corridors.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/railfreight/2026/12/14/romania-secures-e132-million-for-four-rail-modernisation-projects/"
-  },
-  {
-    "headline": "Uzbekistan carrier signs tentative deal for Boeing freighters",
-    "continent": "Asia",
-    "country": "Uzbekistan",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Uzbekistan-based logistics provider My Freighter has signed a letter of intent to acquire five Boeing 777-8 cargo aircraft. This provisional agreement strengthens Boeing's position within the large freight aviation market, narrowing the gap with its primary competitor. The transaction reflects ongoing fleet modernization and expansion efforts by international air cargo operators seeking higher capacity and greater operational efficiency for global freight networks.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/boeing-wins-tentative-777-8-order-from-uzbekistans-my-freighter"
-  },
-  {
-    "headline": "Global GSA Group renews Benelux cargo partnerships",
-    "continent": "Europe",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Global GSA Group has successfully extended its commercial partnerships with Turkish Cargo, maintaining its representation across the Benelux region. The renewal includes a continuation of the longstanding Dutch agreement, which has been in place since the 1990s, alongside a three-year contract extension covering Belgium and Luxembourg. This collaboration reinforces air cargo capacity and sales representation for the carrier within these key European markets, supporting regional logistics and international freight distribution networks.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/gssa/2026/12/global-gsa-group-renews-benelux-partnerships-with-turkish-cargo/"
-  },
-  {
-    "headline": "Astral Aviation and Oman Air Partner for Cargo Growth",
-    "continent": "Middle East",
-    "country": "Oman",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Oman Air and cargo carrier Astral Aviation have entered into a memorandum of understanding to enhance freight operations between Muscat and Nairobi. The collaboration connects Oman Air's global network and hub with Astral Aviation's regional African network and newly established freighter routes. The agreement focuses on joint commercial efforts to optimize cargo capacity and improve connectivity between the Middle East and African markets, leveraging both carriers' operational infrastructure to support growing trade volumes across the regions.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/airlines/2026/12/astral-and-oman-air-sign-cargo-mou-following-new-freighter-service/"
-  },
-  {
-    "headline": "Uzbekistan carrier My Freighter commits to five Boeing 777-8s",
-    "continent": "Asia",
-    "country": "Uzbekistan",
-    "category": "logistics",
-    "date": "2026-12-14",
-    "summary": "Uzbekistan-based cargo operator My Freighter has formalized an agreement to acquire five Boeing 777-8 freighters. This commitment follows earlier industry speculation regarding potential large-scale fleet expansion talks by its parent organization, Centrum Holding. The upcoming acquisition represents a major modernization initiative for the carrier, which currently relies on a fleet of ten Boeing 767 freighters to manage its cargo operations and meet growing international shipping demands.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/freighter-operator/2026/12/my-freighter-signs-commitment-for-five-boeing-777-8-freighters/"
   }
 ]
