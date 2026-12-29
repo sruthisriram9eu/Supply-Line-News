@@ -1,5 +1,155 @@
 [
   {
+    "headline": "PIL Expands LNG Containership Order in China",
+    "continent": "Asia",
+    "country": "China",
+    "category": "manufacturing",
+    "date": "2026-12-29",
+    "summary": "Singapore-based Pacific International Lines has increased its shipbuilding commitment in China by contracting two additional 13,000 TEU LNG dual-fuel container vessels with Hudong-Zhonghua Shipbuilding. This agreement follows an earlier order for four sister ships placed in January through the same Shanghai-based yard and China Shipbuilding Trading. The latest expansion highlights the carrier's ongoing fleet modernization and adoption of alternative marine fuels, though specific financial terms and delivery timelines for the newly ordered vessels have not been disclosed.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/"
+  },
+  {
+    "headline": "Samudera Shipping Expands Fleet with Japanese Yard Order",
+    "continent": "Asia",
+    "country": "Japan",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "Singapore-based carrier Samudera Shipping Line has contracted Japanese shipbuilder Naikai Zosen to construct two 2,900-TEU containerships. This agreement follows a similar vessel order placed in China less than two months prior. The newly commissioned container vessels are scheduled for delivery by the end of 2029 and in 2030, respectively, further expanding the company's regional maritime fleet capacity.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/"
+  },
+  {
+    "headline": "Valenciaport Reports November Container Volume Growth",
+    "continent": "Europe",
+    "country": "Spain",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "Valenciaport processed 492,241 TEUs during November, representing a 1.89 percent rise compared to the same period in the previous year. Data from the Port Authority of Valencia's Statistical Bulletin indicates that total container volume for the first eleven months reached over 5.2 million TEUs. This cumulative figure reflects a slight decline of 0.46 percent year-over-year as the port approaches the close of the annual reporting cycle.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/valenciaport-records-increased-container-handling-in-november/"
+  },
+  {
+    "headline": "Gioia Tauro port authority renews maritime concession",
+    "continent": "Europe",
+    "country": "Italy",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "The Southern Tyrrhenian and Ionian Sea Port Authority has officially signed an agreement to renew SEA WORK SERVICE Srl's maritime concession at the port of Gioia Tauro. This contract renewal strengthens the long-standing operational footprint of the business within the hub, while bolstering regional development initiatives focused on expanding local manufacturing, industrial capacity, and logistics operations.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/the-southern-tyrrhenian-and-ionian-sea-port-authority-renews-concession-at-gioia-tauro/"
+  },
+  {
+    "headline": "Medkon Lines expands container shipping network in Mediterranean",
+    "continent": "Europe",
+    "country": "Turkey",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "Medkon Lines is expanding its regional container shipping operations by introducing two new weekly routes to strengthen connectivity across the Mediterranean and Black Sea regions. The carrier plans to launch the Spain-Algeciras Express service in mid-January 2027, establishing a direct shuttle link connecting Valencia and Algiers. This addition aims to improve transit times and trade flows between Spain, Algeria, Turkey, and Georgia, addressing growing regional logistics demand.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/medkon-to-launch-two-new-services-in-the-mediterranean-and-black-sea/"
+  },
+  {
+    "headline": "DynaLiners Shares Index Recovers to Close 2026 Positive",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "The DynaLiners Shares Index finished the year with a positive trajectory despite significant volatility seen during December. The index recovered from earlier weekly losses by advancing 80 points, representing a 3.1 percent increase, to settle at 2,635 points. This late-year rebound was primarily supported by strong gains within the Carriers and Owners sector indices, which each increased by a minimum of 100 points.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/dynaliners-shares-index-ends-2026-on-a-positive-note/"
+  },
+  {
+    "headline": "US Strikes on Cuba Threaten Gulf Coast Energy Shipping",
+    "continent": "North America",
+    "country": "Cuba",
+    "category": "international_relations",
+    "date": "2026-12-29",
+    "summary": "Recent military strikes involving Cuba have introduced potential risks for energy transport along the US Gulf Coast. Energy traders are currently evaluating whether escalating tensions could jeopardize commercial vessels navigating nearby waters, potentially leading to increased freight and insurance expenses for liquefied natural gas, crude oil, and refined petroleum products. This emerging security concern poses a threat to regional trade routes well beyond the immediate local market, creating operational uncertainties for maritime logistics and regional supply chains.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/us-strikes-on-cuba-raise-risks-for-gulf-coast-energy-shipping/"
+  },
+  {
+    "headline": "US-Cuba Tensions Pose Minor Risks for Dry Bulk Shipping",
+    "continent": "North America",
+    "country": "Cuba",
+    "category": "international_relations",
+    "date": "2026-12-29",
+    "summary": "While Cuba's direct dry bulk trade remains minimal, rising geopolitical tensions between the United States and Cuba have introduced concerns regarding potential sanctions exposure. Market analysts note that shipping routes connecting the US Gulf to international markets could face security scrutiny. Despite falling direct arrivals to under one million tonnes, the diplomatic friction highlights broader regional maritime risks and compliance monitoring for operators navigating US-linked trade corridors.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/cuba-tensions-implications-for-dry-bulk-shipping/"
+  },
+  {
+    "headline": "Strait of Hormuz crisis drives tanker freight rates to historic highs",
+    "continent": "Middle East",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "The tanker market experienced an unprecedented rally in freight rates and asset values throughout 2026, driven primarily by the disruption in the Strait of Hormuz. The closure of this vital waterway in late February severely impacted crude oil flows originating from the Middle East Gulf. These disruptions fundamentally altered global fleet positioning, creating tight effective vessel supplies that reverberated across newbuilding orders, demolition activities, and overall sales and purchase dynamics.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/tankers-historic-rally-in-freight-rates-and-asset-values-amid-strait-of-hormuz-crisis/"
+  },
+  {
+    "headline": "Navigating BIMCO ETS clauses for time charters",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-29",
+    "summary": "The integration of maritime transport into the European Union Emissions Trading System has introduced critical financial questions regarding carbon allowances for time charters. With the regulatory scope expanding to include additional greenhouse gases by 2026, stakeholders face complex operational decisions over financial responsibility for emissions. Standardized contractual clauses from industry organizations aim to clarify liability distribution between shipowners and charterers as compliance obligations take effect across European ports.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/who-surrenders-the-carbon-the-bimco-ets-allowances-clause-in-plain-english/"
+  },
+  {
+    "headline": "EU-backed eWAVE project evaluates real-time maritime battery safety",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-29",
+    "summary": "A recently published scientific study from the European Union-supported eWAVE initiative investigates methods for evaluating and monitoring battery safety on electric vessels in real time. As the maritime transportation industry increasingly adopts battery power to lower greenhouse gas emissions, mitigating the risk of thermal failure and other severe hazards remains a critical operational priority for sustainable shipping operations.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/monitoring-battery-safety-at-sea/"
+  },
+  {
+    "headline": "India, Cyprus, and UAE explore maritime collaboration",
+    "continent": "Asia",
+    "country": "India",
+    "category": "international_relations",
+    "date": "2026-12-29",
+    "summary": "Leadership from Noatum CSM emphasized the potential for enhanced cooperation in international shipmanagement, technical services, and talent development between India, Cyprus, and the UAE. Following discussions at the Cyprus-India Maritime Business Forum in Mumbai, industry executives pointed out that combining the unique maritime strengths of these regions can unlock new opportunities for the global shipping sector and improve operational efficiencies across international trade routes.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/noatum-csm-highlights-opportunities-for-closer-maritime-cooperation-between-india-cyprus-and-the-uae/"
+  },
+  {
+    "headline": "Parcel carrier UniUni shuts down operations",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "UniUni has discontinued its delivery services and halted operations in the United States. A competing logistics firm, Gofo, is currently stepping in to recover and complete the delivery of stranded parcels left behind. Financial reports indicate that the collapsing carrier owes Gofo more than thirty-four million dollars as the winding-down process unfolds.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/"
+  },
+  {
+    "headline": "US hazardous materials transport rules face overhaul due to battery boom",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "United States regulations governing the transport of hazardous materials are undergoing significant updates driven by the rapid growth in battery manufacturing. Trucking operators handling chemical and battery shipments must prepare to update their current shipping documentation and operational procedures to comply with the revised safety standards.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/battery-boom-drives-overhaul-of-us-hazmat-transport-rules"
+  },
+  {
+    "headline": "English Proficiency Rules Ground Thousands of Commercial Drivers",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "Stricter enforcement of English language proficiency checks has resulted in out-of-service orders for over 38,000 commercial drivers during the past year and a half. Previously handled with minor citations, failing these roadside checks now leads to immediate vehicle grounding and stranded shipments. The enforcement relies on an inconsistent, state-by-state regulatory patchwork, creating significant compliance challenges and operational friction for freight movement across the affected regions.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/eighteen-months-in-english-out-of-service-orders-have-parked-more-than-38000-drivers-and-a-state-by-state-patchwork-decides-who-gets-stopped"
+  },
+  {
     "headline": "ONE to Exit Joint India-Mediterranean Shipping Service",
     "continent": "Asia",
     "country": "Multiple",
@@ -2190,16 +2340,6 @@
     "sourceUrl": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first"
   },
   {
-    "headline": "Amazon Partners with Zipline for Drone Delivery Expansion",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "Amazon has entered into a partnership with Zipline to utilize its drone delivery services from compact fulfillment centers. This move comes as the company's proprietary Prime Air drone initiative encounters operational headwinds and slower-than-anticipated deployment. The collaboration aims to leverage external technology and infrastructure to overcome current logistical bottlenecks and scale automated aerial fulfillment capabilities for smaller-format distribution hubs, altering Amazon's approach to final-mile delivery innovation.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/amazon-enlists-zipline-for-drone-delivery-amid-slow-prime-air-rollout"
-  },
-  {
     "headline": "Germany signs five-year LV InfraGO rail maintenance agreement",
     "continent": "Europe",
     "country": "Germany",
@@ -2220,16 +2360,6 @@
     "sourceUrl": "https://www.railfreight.com/railfreight/2026/12/21/poland-tenders-plans-for-second-rail-route-into-gdansks-deep-water-port/"
   },
   {
-    "headline": "Major Parcel Carriers Achieve High On-Time Rates in Cyber Week",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "Leading delivery providers Fedex, UPS, and the United States Postal Service all achieved on-time delivery rates of 99% or higher during the recent Cyber Week shopping period. This performance improvement followed a series of significant investments in operational networks. Industry data indicates that these upgrades successfully handled the surge in parcel volume, contrasting with past seasonal bottlenecks and demonstrating enhanced efficiency across domestic shipping networks during peak retail demand.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/"
-  },
-  {
     "headline": "Langh Ship orders three multipurpose vessels in China",
     "continent": "Europe",
     "country": "Finland",
@@ -2238,16 +2368,6 @@
     "summary": "Finnish shipping company Langh Ship has contracted three new 7,800 dwt multipurpose vessels with China's Guangji shipyard. The newbuilds are scheduled for delivery in the summer of 2029 and will replace three older ships currently operating on trade routes between Finland and the Netherlands. This fleet renewal supports the shipowner's long-term operational partnership with a major European stainless steel manufacturer.",
     "sourceName": "Splash247",
     "sourceUrl": "https://splash247.com/langh-ship-returns-to-china-for-mpp-trio/"
-  },
-  {
-    "headline": "Knutsen NYK Makes Revised Bid to Take KNOT Private",
-    "continent": "North America",
-    "country": "United States",
-    "category": "strategy",
-    "date": "2026-12-21",
-    "summary": "Knutsen NYK Offshore Tankers has submitted a significantly higher, unsolicited proposal to acquire all publicly held common units of KNOT Offshore Partners. This renewed attempt comes nine months after a previous buyout effort failed. The joint venture, involving TS Shipping Invest and Japan's NYK, aims to take the New York-listed shuttle tanker operator completely private through this updated acquisition offer.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/knutsen-nyk-sweetens-bid-to-take-knot-offshore-partners-private/"
   },
   {
     "headline": "Greek Owner Expands Container Fleet with Chinese Shipyard Order",
@@ -2290,16 +2410,6 @@
     "sourceUrl": "https://splash247.com/norway-bankrolls-hydrogen-and-ammonia-powered-sextet/"
   },
   {
-    "headline": "Cavotec Wins US Container Terminal Electrification Contracts",
-    "continent": "North America",
-    "country": "United States",
-    "category": "storage_distribution",
-    "date": "2026-12-21",
-    "summary": "Cavotec has secured three orders valued between one and two million euros to supply cable protection systems for rubber-tyred gantry cranes at two container terminals in the United States. The agreements encompass Panzerbelt protection systems, turnover anchors, and covers aimed at supporting terminal electrification initiatives. Deliveries for the contracted equipment are scheduled to take place by the middle of 2027, contributing to infrastructure upgrades at the port facilities.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/cavotec-secures-cable-protection-orders-for-us-container-terminals/"
-  },
-  {
     "headline": "Suez Canal Projects $6.4B Revenue by 2026 on Traffic Return",
     "continent": "Africa",
     "country": "Egypt",
@@ -2308,16 +2418,6 @@
     "summary": "The Suez Canal Authority projects annual revenue of US$6.4 billion by the end of 2026, driven by a rebound in vessel traffic and the anticipated return of global shipping lines. This financial outlook highlights the gradual recovery of critical maritime transit routes through Egypt following recent disruptions that impacted regional trade and international logistics networks.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/suez-canal-expects-us6-4-billion-in-2026-revenues-as-shipping-traffic-recovers/"
-  },
-  {
-    "headline": "Port of Virginia Purchases Electric Harbor Cranes",
-    "continent": "North America",
-    "country": "United States",
-    "category": "storage_distribution",
-    "date": "2026-12-21",
-    "summary": "The Port of Virginia has contracted for two fully electric Konecranes mobile harbor cranes destined for the Richmond Marine Terminal in the United States. Booked in the third quarter of 2026, the equipment delivery is planned for the first quarter of 2028. These units will primarily process containerized freight while additionally accommodating general and project cargo operations, supporting terminal handling capabilities and infrastructure efficiency.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/port-of-virginia-orders-two-all-electric-konecranes-mobile-harbor-cranes/"
   },
   {
     "headline": "KMTC Expands Red Sea Network via New Slot Agreement",
@@ -2648,16 +2748,6 @@
     "summary": "The dry bulk shipping sector experienced a clear regional divergence within the Capesize market, as strength in the Pacific and South Atlantic basins helped offset persistent weakness in the North Atlantic. Despite overall market support from these southern and eastern regions, the benchmark five-time charter index drifted downward over the course of the week, settling slightly lower by Friday as varied trade conditions weighed on the broader sector performance.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/dry-bulk-shipping-capezise-market-diverging-2o/"
-  },
-  {
-    "headline": "VLCC Market Declines Amid Mixed Rates for Clean Tankers",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-20",
-    "summary": "The very large crude carrier market experienced a downward trend recently, contrasting with mixed movements across other tanker segments. Specific clean product routes saw minor rate increases, including upward adjustments for the MEG to Japan index and associated time charter equivalents. Meanwhile, long-distance runs toward the UK-Continent and Mediterranean routes also demonstrated varying degrees of weekly gains, reflecting ongoing fluctuations in global maritime freight pricing and demand across key international shipping corridors.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/vlcc-market-in-decline/"
   },
   {
     "headline": "EU Loophole Permits Continued Russian Oil and Tanker Trade",
@@ -3848,125 +3938,5 @@
     "summary": "Investment analysts highlight the strong financial performance of a major European logistics provider's contract logistics division, pointing to consistent revenue expansion driven by recent structural growth. Despite this momentum, leadership is shifting its primary focus toward preserving operational margins and capital returns rather than purely expanding scale, which may lead to slower top-line growth moving forward.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/hidden-billions-of-pure-value-dhl-supply-chain-dsv-contract-logistics/"
-  },
-  {
-    "headline": "TotalEnergies and Sembcorp Launch Singapore LNG Bunkering JV",
-    "continent": "Asia",
-    "country": "Singapore",
-    "category": "logistics",
-    "date": "2026-12-16",
-    "summary": "Energy major TotalEnergies and Sembcorp Fuels have established a joint venture to provide liquefied natural gas marine fuel in Singapore. The newly formed entity, Sembcorp TotalEnergies LNG Bunkering, plans to operationalize an 18,600 cubic meter bunkering vessel by January 2027. This initiative aims to enhance marine fuel supply capabilities and support cleaner shipping operations at the world's largest bunkering hub.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/totalenergies-and-sembcorp-launch-singapore-lng-bunkering-venture/"
-  },
-  {
-    "headline": "Mediterranean ports compete for roles in emerging trade corridor",
-    "continent": "Europe",
-    "country": "Italy",
-    "category": "international_relations",
-    "date": "2026-12-16",
-    "summary": "Representatives from ports, logistics providers, and public institutions gathered at the Indo-Mediterranean Business Forum in Trieste to discuss the development and positioning of regional ports within the emerging India-Middle East-Europe Economic Corridor. Stakeholders across the Mediterranean are actively evaluating opportunities to capture increased trade flows and infrastructure investments associated with the multi-modal trade route connecting South Asia to Europe through the Middle East.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/imec-which-mediterranean-ports-stand-to-benefit-from-the-emerging-trade-corridor/"
-  },
-  {
-    "headline": "China to Help Shape Global Autonomous Shipping Regulations",
-    "continent": "Europe",
-    "country": "United Kingdom",
-    "category": "logistics",
-    "date": "2026-12-16",
-    "summary": "The International Maritime Organization stated that technological advancements and practical experiences from China and other nations will play a critical role in developing international safety regulations for autonomous vessels. During the opening of the Maritime Safety Committee's 112th session in London, the organization's leadership emphasized that collaborative efforts among member states are essential for integrating autonomous ships into global maritime logistics and freight operations.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/imo-chief-china-to-contribute-to-global-autonomous-shipping-rules/"
-  },
-  {
-    "headline": "DP World Doubles Jeddah Port Cold Chain Capacity",
-    "continent": "Middle East",
-    "country": "Saudi Arabia",
-    "category": "storage_distribution",
-    "date": "2026-12-16",
-    "summary": "DP World has more than doubled refrigerated container power connections at Jeddah Islamic Port's South Container Terminal, growing from 2,300 to 5,000 units. This facility expansion aims to accommodate rising demand for temperature-controlled freight, specifically supporting the import of pharmaceuticals and food products into the Kingdom. Additionally, the project includes an increase in inspection capacity to streamline the processing of sensitive cargo through the regional hub.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/dp-world-doubles-jeddah-cold-chain-capacity-to-meet-growing-demand/"
-  },
-  {
-    "headline": "Coal Prices Hit Three-Year High Amid China Weather Disruptions",
-    "continent": "Asia",
-    "country": "China",
-    "category": "procurement",
-    "date": "2026-12-16",
-    "summary": "Coal prices surged past $160 per ton, marking their highest level since May 2023, driven by increased heating demand and supply disruptions in China caused by widespread snowstorms. The severe winter weather severely impacted domestic coal production and transportation networks. At the same time, declining domestic output and mounting worries regarding potential export restrictions from Indonesia further tightened market conditions, escalating pressure on global energy supply chains and procurement operations.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/coal-hovers-over-three-year-high/"
-  },
-  {
-    "headline": "French cargo airport faces closure following parcel tax impact",
-    "continent": "Europe",
-    "country": "France",
-    "category": "logistics",
-    "date": "2026-12-16",
-    "summary": "Vatry Airport in northeastern France is planning to phase out commercial operations after new taxes on small parcels caused its air cargo volumes to plummet by 95 percent. The facility, which previously handled an average of 2,000 tonnes of freight monthly, saw volumes drop to just 100 tonnes. Consequently, the local departmental council voted unanimously to close the air cargo hub, determining it is no longer commercially viable.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/small-parcel-tax-the-death-warrant-for-french-cargo-airport/"
-  },
-  {
-    "headline": "South Korea Plans Further Northern Sea Route Trials for 2027",
-    "continent": "Asia",
-    "country": "South Korea",
-    "category": "logistics",
-    "date": "2026-12-16",
-    "summary": "Following initial trial voyages, the South Korean government intends to finance additional pilot trips along the Northern Sea Route in 2027. Officials analyzed data from a recent journey conducted by Panstar Line using a 2,758 TEU vessel traveling from Busan to European ports. The Ministry of Oceans and Fisheries determined that larger container ships ranging between 5,000 and 9,000 TEU could potentially navigate the route, prompting the continuation of the testing program despite mixed initial results.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/south-korea-to-fund-more-northern-sea-route-box-ship-trials/"
-  },
-  {
-    "headline": "FedEx and Atlas Air Partner with Vietnam Airlines for Cargo Growth",
-    "continent": "Asia",
-    "country": "Vietnam",
-    "category": "logistics",
-    "date": "2026-12-16",
-    "summary": "Major United States air carriers FedEx and Atlas Air have entered into agreements to assist Vietnam Airlines in expanding its air cargo operations. This strategic partnership aims to unlock new air freight opportunities within the region, potentially driving increased cargo business and operational development for the participating U.S. freight carriers as they collaborate with the Southeast Asian airline.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-business"
-  },
-  {
-    "headline": "ZIM restructuring enhances Israel national supply resilience",
-    "continent": "Middle East",
-    "country": "Israel",
-    "category": "international_relations",
-    "date": "2026-12-16",
-    "summary": "A significant corporate commitment involving Hapag-Lloyd transforms a standard operational separation into a vital national logistics asset for Israel. While direct commercial impacts remain minimal, the strategic implications for the country's supply chain stability and maritime network are profound, reinforcing domestic distribution capabilities and securing long-term trade continuity amidst regional geopolitical complexities.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/how-new-zim-rewires-israels-supply-resilience/"
-  },
-  {
-    "headline": "Contract Law and Maritime Insurance Shape Hormuz Shipping Routes",
-    "continent": "Middle East",
-    "country": "Multiple",
-    "category": "international_relations",
-    "date": "2026-12-16",
-    "summary": "Maritime transport through the Strait of Hormuz is increasingly dictated by contract law alongside military risks and insurance pricing. Rather than fully closing the strategic waterway, regional military pressure and calculated attacks allow operators to utilize specific contractual clauses to exit agreements and determine financial liability when vessel entry becomes unviable. This legal layer has emerged as a primary mechanism influencing commercial shipping decisions and routing strategies in the volatile region, affecting global supply chain flows and operational risk management.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/exlainer-the-clause-that-guards-the-strait/"
-  },
-  {
-    "headline": "Croatian Rail Freight Volume Rises Significantly in Q3",
-    "continent": "Europe",
-    "country": "Croatia",
-    "category": "logistics",
-    "date": "2026-12-15",
-    "summary": "Croatian railway freight operators reported a strong performance during the third quarter of 2026, successfully moving 3.39 million tonnes of cargo. This represents a substantial 16.5 percent growth compared to the figures recorded during the corresponding period in the previous year. The notable increase highlights growing momentum in the nation's rail logistics sector, reflecting higher shipping demand and improved cargo movement across the domestic rail network.",
-    "sourceName": "RailFreight.com",
-    "sourceUrl": "https://www.railfreight.com/business/2026/12/15/croatian-rail-freight-posts-strong-q3-figures/"
-  },
-  {
-    "headline": "Airbus launches test flights for second A350F freighter",
-    "continent": "Europe",
-    "country": "France",
-    "category": "manufacturing",
-    "date": "2026-12-15",
-    "summary": "Airbus has initiated flight testing for its second A350 freighter aircraft, marking a significant milestone in the development program. The second test unit completed its inaugural flight over Toulouse, France, as monitoring data confirmed the progression of the new cargo aircraft's flight testing schedule toward eventual market introduction.",
-    "sourceName": "Air Cargo News",
-    "sourceUrl": "https://www.aircargonews.net/freighter-operator/2026/12/test-flights-begin-for-second-airbus-a350f/"
   }
 ]
