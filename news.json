@@ -1,5 +1,125 @@
 [
   {
+    "headline": "ONE to Exit Joint India-Mediterranean Shipping Service",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "Ocean Network Express is reportedly planning to withdraw from the joint Far East-India-Mediterranean service, which it operates in partnership with South Korean carrier HMM. While ONE intends to discontinue its involvement in the maritime route—marketed under its own branding as the Indian Ocean Mediterranean service—HMM is expected to maintain operations on the trade lane independently. This network adjustment impacts connectivity between Asian manufacturing hubs, the Indian subcontinent, and Mediterranean markets.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/one-to-withdraw-from-joint-india-mediterranean-service-with-hmm/"
+  },
+  {
+    "headline": "YILPORT Disputes Taranto Port Concession Termination Proceedings",
+    "continent": "Europe",
+    "country": "Italy",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "Terminal operator YILPORT Holding is contesting actions by the Port System Authority of the Ionian Sea to cancel the San Cataldo Container Terminal concession at the Port of Taranto. The local authority initiated the termination process due to alleged failures regarding container throughput volumes and missed investment obligations. YILPORT has formally rejected these claims, pushing back against the port authority's assessment of its operational performance and commitment to fulfilling the terms of the terminal agreement.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/yilport-challenges-taranto-port-authority-over-concession-termination-proceedings/"
+  },
+  {
+    "headline": "Middle East Conflict Threatens Chemicals and Plastics Supply",
+    "continent": "Middle East",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2026-12-29",
+    "summary": "Escalating conflict in the Middle East has disrupted shipping through the critical Strait of Hormuz, halting vital exports of chemicals and plastics from the region. This maritime bottleneck is severely restricting trade flows, driving up energy prices, and threatening global supply chains. As international vessels are held back due to security concerns, industries worldwide face looming shortages and severe upward price pressures on key petrochemical inputs, raising questions about whether alternative producers can bridge the impending supply gap.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/strait-of-hormuz-chokepoint-to-shut-in-middle-east-chemicals-and-plastics-exports-can-the-us-help-close-the-gap/"
+  },
+  {
+    "headline": "Three oil tankers struck by sea mines in Strait of Hormuz",
+    "continent": "Middle East",
+    "country": "Iran",
+    "category": "international_relations",
+    "date": "2026-12-29",
+    "summary": "Three oil tankers suffered explosions and major fires after striking sea mines while navigating unauthorized routes through the Strait of Hormuz. The incident, announced by Iran's Islamic Revolutionary Guard Corps, occurred despite aerial support from United States military fighter jets. This critical waterway is a vital chokepoint for international crude oil shipments and global maritime freight logistics, raising immediate concerns over regional maritime security, vessel safety, and potential disruptions to Middle Eastern energy supply chains and petroleum distribution networks.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/iran-claims-three-oil-tankers-struck-mines-in-strait-of-hormuz/"
+  },
+  {
+    "headline": "Vietnam and Philippines adopt data for maritime green shipping",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-29",
+    "summary": "Vietnam and the Philippines are implementing a data-driven strategy to support maritime decarbonization efforts under the IMO-Republic of Korea SMART-C GHG Project, in partnership with the World Maritime University. The initiative focuses on building institutional capacity to establish national greenhouse gas emissions baselines, model future emissions, and formulate targeted mitigation measures adapted to local conditions across both nations, contributing to broader global supply chain sustainability goals.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/viet-nam-and-the-philippines-harness-data-to-advance-maritime-decarbonization/"
+  },
+  {
+    "headline": "Korean Shipbuilders Face Rising Long-Term Competition from China",
+    "continent": "Asia",
+    "country": "South Korea",
+    "category": "manufacturing",
+    "date": "2026-12-29",
+    "summary": "South Korean shipbuilders are projected to maintain strong earnings and healthy balance sheets through 2027, driven by a steady influx of high-value vessel orders. However, a domestic credit rating agency warns that the rapidly growing Chinese shipbuilding sector poses a significant strategic threat to South Korea's long-term market dominance. While immediate financial outlooks remain favorable, the industry must navigate increasing global competition and shifting market dynamics in the high-value maritime manufacturing sector.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/korean-shipbuilders-high-value-orders-to-offset-risks-in-2027-kis/"
+  },
+  {
+    "headline": "Aurelia joins EU project to trial hydrogen vessel fuel",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "category": "sustainability",
+    "date": "2026-12-29",
+    "summary": "Dutch ship design firm Aurelia Clean Sailing is participating in an EU-funded initiative to test onboard hydrogen generation utilizing ammonia and methanol. The GAMMA project will evaluate fuel conversion systems during commercial operations in the Mediterranean Sea using one of the company's vessels. Aurelia will manage the trial phase of the maritime technology demonstration, which aims to advance sustainable shipping practices and alternative fuel adoption within international maritime logistics and freight transport operations.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/aurelia-to-trial-hydrogen-fuel-cells-using-ammonia-and-methanol/"
+  },
+  {
+    "headline": "Saudi Ports Reshape Regional Trade Amid Shipping Disruptions",
+    "continent": "Middle East",
+    "country": "Saudi Arabia",
+    "category": "international_relations",
+    "date": "2026-12-29",
+    "summary": "Saudi Arabia's maritime sector has transformed into a vital regional trade gateway as ongoing commercial shipping pressures in the Strait of Hormuz force international carriers to find alternative corridors. This shift has accelerated logistics development, drawn new investments, and fundamentally altered cargo pathways throughout the Gulf. The Kingdom's enhanced port infrastructure is proving essential to maintaining supply chain continuity and supply chain resilience in response to evolving geopolitical and logistical challenges across the Middle East.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/saudi-ports-reshaping-regional-trade-flows-as-logistics-resilience-drives-growth/"
+  },
+  {
+    "headline": "US parcel carriers push rate hikes amid opposing market trends",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "Express carriers and parcel shippers in the United States are moving in opposite directions as escalating operational expenses reshape the market. Shippers expressed widespread frustration following the announcement of another 5.9 percent general rate increase by a major delivery provider for the upcoming year, mirroring hikes implemented over the previous three consecutive years. These persistent pricing pressures continue to strain shipping budgets and force adjustments in distribution strategies, though the long-term impact on the business-to-consumer delivery sector remains uncertain.",
+    "sourceName": "The Loadstar",
+    "sourceUrl": "https://theloadstar.com/rising-costs-drive-opposing-trends-in-the-us-parcel-market/"
+  },
+  {
+    "headline": "FMC Probes Port Gate Fees and Truck Rules in California",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "The Federal Maritime Commission has initiated an official inquiry into terminal access regulations and traffic-related fees implemented at the major Southern California port complex. The investigation focuses on practices surrounding truck appointment systems and gate charges, examining their operational and financial impacts on motor carriers and overall intermodal freight movement through the gateway.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/fmc-opens-investigation-into-truck-appointments-gate-fees-at-los-angeles-and-long-beach-ports"
+  },
+  {
+    "headline": "Holiday Shutdown Drives Truckload Spot Rates to Record High",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "Accepted truckload volumes experienced a near-historic decline due to Christmas holiday shutdowns, pushing spot rates to a record $3.92 per mile within the five-year PPI data series. Meanwhile, rail volumes followed typical seasonal downward patterns. Despite the severe holiday distortion in current metrics, the three-month forward forecast remains stable at 78, indicating a temporary disruption to overall freight network activity rather than a long-term structural shift.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/ppi-drops-to-71"
+  },
+  {
+    "headline": "Asia-ISC Container Capacity Hits Record High",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-28",
+    "summary": "Container shipping capacity deployed on the Asia-ISC route reached an unprecedented 8.81 million TEU, marking a significant year-over-year increase of 27.1 percent and surpassing prior historical peaks. Weekly deployment figures consistently outperformed historical maximums throughout the year, averaging nearly 169,000 TEU weekly. Market analysts indicate that this strong upward trajectory in deployed volume shows no indication of decelerating moving forward, reflecting continued robust growth in regional maritime trade and carrier deployment strategies.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/sea-intelligence-asia-isc-capacity-shows-no-signs-of-slowing/"
+  },
+  {
     "headline": "Cyan Sentinel expands fleet with four new vessels in China",
     "continent": "Asia",
     "country": "China",
@@ -2230,16 +2350,6 @@
     "sourceUrl": "https://container-news.com/nx-group-and-aramex-explore-international-logistics-alliance/"
   },
   {
-    "headline": "Panama Canal delivers record financial contribution to national treasury",
-    "continent": "North America",
-    "country": "Panama",
-    "category": "international_relations",
-    "date": "2026-12-21",
-    "summary": "The Panama Canal has transferred approximately 3.73 billion US dollars in direct contributions to the national treasury covering the 2026 fiscal year. This financial performance was achieved despite operational hurdles caused by the El Niño weather pattern. The waterway operator finalized and approved its annual financial results, highlighting the strategic trade corridor's resilience and continued economic impact on global shipping lanes and regional public finances.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/panama-canal-contributes-us3-73-billion-to-national-treasury/"
-  },
-  {
     "headline": "Greek Tanker Owners Focus on Suezmax Vessels Amid High Rates",
     "continent": "Global",
     "country": "Multiple",
@@ -2298,26 +2408,6 @@
     "summary": "Danish shipping giant Maersk has awarded a major shipbuilding contract to China-based Hengli Heavy Industries for twelve ultra-large container vessels, each with a capacity of 24,000 TEU. South Korean shipbuilders also participated in the competitive bidding process but ultimately lost the contract due to higher pricing structures. This significant fleet expansion order highlights shifting competitive dynamics within the global commercial shipbuilding sector and underscores the growing manufacturing capabilities of Chinese heavy industries in meeting the massive capacity demands of major ocean carriers.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/chinas-hengli-wins-32-maersk-ship-orders-worth-an-estimated-9-trillion-won/"
-  },
-  {
-    "headline": "Union Pacific and Norfolk Southern merger faces intense regulatory scrutiny",
-    "continent": "North America",
-    "country": "United States",
-    "category": "strategy",
-    "date": "2026-12-21",
-    "summary": "Union Pacific and Norfolk Southern have withdrawn three letters of support following inquiries from the US Surface Transportation Board. The controversy highlights broader regulatory hurdles for a proposed transcontinental rail network, with dozens of pending applications threatening to complicate track usage rights and disrupt the carriers' merger strategy as authorities closely vet the partnership.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/union-pacifics-transcontinental-railroad-is-being-picked-apart-before-it-exists/"
-  },
-  {
-    "headline": "Chipotle Implements AI Forecasting Tool to Optimize Kitchen Operations",
-    "continent": "North America",
-    "country": "United States",
-    "category": "manufacturing",
-    "date": "2026-12-21",
-    "summary": "Chipotle has integrated an artificial intelligence forecasting tool, named Cook to Needs, designed to provide staff with precise predictions for ingredient preparation based on historical sales data and upcoming catering requests. Alongside this technology rollout, the restaurant chain has established a new executive position dedicated to artificial intelligence strategy to further drive operational efficiency and streamline restaurant inventory management across its supply chain.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/"
   },
   {
     "headline": "Freightos Forecasts Ocean Rate Declines and Steady Air Cargo for 2027",
@@ -3878,75 +3968,5 @@
     "summary": "Airbus has initiated flight testing for its second A350 freighter aircraft, marking a significant milestone in the development program. The second test unit completed its inaugural flight over Toulouse, France, as monitoring data confirmed the progression of the new cargo aircraft's flight testing schedule toward eventual market introduction.",
     "sourceName": "Air Cargo News",
     "sourceUrl": "https://www.aircargonews.net/freighter-operator/2026/12/test-flights-begin-for-second-airbus-a350f/"
-  },
-  {
-    "headline": "Baltic Exchange wins legal dispute over VLCC freight benchmark",
-    "continent": "Europe",
-    "country": "United Kingdom",
-    "category": "international_relations",
-    "date": "2026-12-15",
-    "summary": "London's High Court ruled in favor of the Baltic Exchange, dismissing a legal challenge from Swiss commodities trader Mercuria. The trader had argued that the exchange should have suspended its TD3C index following the outbreak of conflict in the Middle East. The court's decision allows the continued publication of this critical very large crude carrier freight benchmark, providing stability and legal clarity for maritime logistics and energy shipping markets operating amidst ongoing geopolitical disruptions.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle/"
-  },
-  {
-    "headline": "Cosco and CNOOC venture awards $154m tanker contract to GSI",
-    "continent": "Asia",
-    "country": "China",
-    "category": "logistics",
-    "date": "2026-12-15",
-    "summary": "Shanghai Beihai Shipping, a joint venture between state-owned enterprises CNOOC and Cosco, has awarded a contract to Guangzhou Shipyard International for the construction of two LNG dual-fuel tankers. The agreement, valued at approximately $154 million, follows a competitive tender process in which the shipbuilder outbid Dalian Cosco Shipping Heavy Industry. The vessels, featuring a 65,000 deadweight tonnage capacity, represent a significant investment in alternative-fuel maritime transport capacity to support the partners' logistics and energy supply chain operations.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/cosco-and-cnooc-venture-picks-gsi-for-154m-tanker-pair/"
-  },
-  {
-    "headline": "C3is Secures High Rates for Tanker Voyage Charters",
-    "continent": "Europe",
-    "country": "Greece",
-    "category": "logistics",
-    "date": "2026-12-15",
-    "summary": "Greek shipowner C3is has successfully finalized new employment contracts for two of its tankers, achieving lucrative voyage charter rates reaching up to $127,000 daily. A Nasdaq-listed vessel, the Afrapearl II, was committed for a multi-week deployment spanning over a month at premium pricing tiers. This operational update highlights strong current demand in the maritime freight sector, allowing vessel operators to capture substantial revenue on short-to-medium-term voyages amid fluctuating global shipping market conditions.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/vafias-backed-c3is-locks-in-bumper-rates-for-tanker-duo/"
-  },
-  {
-    "headline": "Belships Expands Fleet With Japanese Bulker Orders",
-    "continent": "Asia",
-    "country": "Japan",
-    "category": "logistics",
-    "date": "2026-12-15",
-    "summary": "Norwegian dry bulk shipping company Belships has expanded its fleet renewal strategy by placing an order for two additional ultramax newbuild vessels with Imabari Shipbuilding in Japan. The 64,000 dwt ships are scheduled for delivery in the year 2030, further extending the company's maritime transport capacity well into the next decade. Financial terms and construction financing details for the newly commissioned vessels were not disclosed.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/belships-builds-up-japanese-bulker-orderbook/"
-  },
-  {
-    "headline": "Centrofin expands tanker fleet with Chinese shipbuilder order",
-    "continent": "Asia",
-    "country": "China",
-    "category": "logistics",
-    "date": "2026-12-15",
-    "summary": "Greek shipowner Centrofin Management has committed to six additional LR1 tanker newbuilds with Titan Wind Energy in China. This latest contract brings the company's total commitments with the shipbuilder to twelve vessels, representing an investment valued at up to $830 million. The agreement highlights ongoing fleet expansion strategies within the maritime logistics sector and reflects continued reliance on Chinese shipbuilding capacity to meet growing global demand for product tanker tonnage.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/centrofin-steps-up-tanker-expansion-with-lr1-sextet/"
-  },
-  {
-    "headline": "Eidesvik secures multi-vessel contract with Aker BP",
-    "continent": "Europe",
-    "country": "Norway",
-    "category": "logistics",
-    "date": "2026-12-15",
-    "summary": "Norwegian vessel operator Eidesvik Offshore has expanded its operational backlog through a three-ship agreement with energy company Aker BP. The arrangement encompasses two platform supply vessels alongside an offshore wind operations vessel. This multi-vessel commitment highlights ongoing maritime logistics demand within the energy sector, securing utilization for the shipowner's fleet across both traditional oil and gas support and renewable energy deployment.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/eidesvik-bolsters-offshore-wind-backlog/"
-  },
-  {
-    "headline": "DHL launches weekly Nairobi-Liège air cargo route",
-    "continent": "Africa",
-    "country": "Kenya",
-    "category": "logistics",
-    "date": "2026-12-15",
-    "summary": "DHL Global Forwarding has launched a weekly air freight route connecting Nairobi, Kenya, and Liège, Belgium, to increase cargo capacity between East Africa and Europe. Operational since November 3, 2026, the service provides approximately 100 tonnes of capacity per flight and operates every Tuesday, integrating into the company's broader international air freight network.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/dhl-expands-africa-europe-air-freight-capacity-with-nairobi-liege-service/"
   }
 ]
