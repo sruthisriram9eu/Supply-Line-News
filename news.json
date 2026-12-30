@@ -1,5 +1,95 @@
 [
   {
+    "headline": "Geopolitics Shape 2026 Panama Canal Port Shortlists",
+    "continent": "North America",
+    "country": "Panama",
+    "category": "international_relations",
+    "date": "2026-12-30",
+    "summary": "Port investments are increasingly dictated by geopolitical alignment as nations navigate tensions between Washington and Beijing. The Panama Canal Authority released a crucial shortlist for two new terminal projects, Corozal on the Pacific and Telfers, highlighting how maritime infrastructure development is influenced by global diplomatic and economic friction rather than traditional trade dynamics alone.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/explainer-how-ports-and-geopolitics-collide/"
+  },
+  {
+    "headline": "Container freight rates reach four-year high amid lingering worries",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "Global container shipping costs have sustained their upward momentum during the typically sluggish fourth quarter, hitting a four-year peak. This unexpected strength is bolstering carrier earnings in the short term and enhancing their leverage in upcoming long-term contract discussions, significantly boosting financial results. Despite these positive immediate gains, the maritime transport sector remains cautious about potential oversupply issues that could impact future market stability and disrupt equilibrium across major international trade routes in the coming periods.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/container-freight-rates-stay-high-as-shipping-industry-fears-oversupply/"
+  },
+  {
+    "headline": "South Korea, China, and Japan Compete in Growing LNG Carrier Market",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "Despite a projected twenty percent contraction in the overall global shipbuilding order market by 2027, demand for liquefied natural gas carriers is anticipated to rise by roughly seven and a half percent to one hundred fifteen vessels. Major shipbuilders in South Korea, China, and Japan are actively competing for dominance within this expanding maritime logistics and transport sector as energy supply chain requirements evolve globally.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/south-korea-china-and-japan-vie-for-control-of-growing-lng-carrier-market/"
+  },
+  {
+    "headline": "China ship exports poised for strong growth on clean fuel demand",
+    "continent": "Asia",
+    "country": "China",
+    "category": "manufacturing",
+    "date": "2026-12-29",
+    "summary": "Chinese shipbuilding exports anticipate robust growth through 2027, driven by global maritime fleet renewal and increasing demand for alternative fuel, high-end vessels. Industry experts project that a strategic shift toward technologically advanced segments will enable export earnings to outpace overall shipment volume growth as international buyers upgrade their fleets to meet evolving environmental standards.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/china-high-end-vessels-to-lift-ship-exports/"
+  },
+  {
+    "headline": "South Korea November Bunker Sales Reach 678,000 Metric Tonnes",
+    "continent": "Asia",
+    "country": "South Korea",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "Provisional figures from the Korea National Oil Corporation indicate that South Korean bunker sales for both domestic and international vessels engaged in global voyages reached 678,000 metric tonnes in November. Direct comparisons with the previous year are unavailable due to a methodological change implemented at the start of the year that expanded tracking to include Korean-flagged ships. This metric reflects ongoing maritime fuel demand and activity levels within the region's shipping sector.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/south-koreas-bunker-sales-total-678000-mt-in-november/"
+  },
+  {
+    "headline": "Barcelona Port Joins SAFE-PORT Project for Alternative Fuels",
+    "continent": "Europe",
+    "country": "Spain",
+    "category": "sustainability",
+    "date": "2026-12-29",
+    "summary": "The Port of Barcelona is set to serve as a European testing ground for alternative marine fuels as part of the SAFE-PORT initiative. Over a three-year period, the project will focus on creating specialized protocols, safety tools, and personnel training programs to support the transition toward renewable and low-emission energy sources in maritime logistics.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/barcelona-port-to-test-the-safety-of-new-maritime-fuels-in-european-safe-port-project/"
+  },
+  {
+    "headline": "ARA Region Fuel Oil and Gasoil Inventories Shift in December",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "storage_distribution",
+    "date": "2026-12-29",
+    "summary": "Data from Insights Global indicates a slight increase in independently held fuel oil inventories within the ARA region for December compared to the previous month's averages. Meanwhile, gasoil stock levels experienced a decline over the same period. These inventory fluctuations highlight ongoing supply and demand adjustments for refined petroleum products in the key European trading hub.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/ara-fuel-oil-stocks-edge-up-1-so-far-in-december/"
+  },
+  {
+    "headline": "Diesel Prices Surge by $1.50 per Gallon Throughout 2026",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-29",
+    "summary": "The national average benchmark retail diesel price concluded 2026 with a substantial year-over-year increase of approximately $1.50 per gallon. According to federal energy data, the weekly price index finished the final reporting period of the year at $4.708 per gallon. This closing figure represented a modest weekly decline of just under eight cents compared to the preceding period, yet it underscored a significant upward shift in fuel costs impacting freight transportation and logistics operations over the twelve-month cycle.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/final-number-diesel-rose-about-1-50-g-over-the-course-of-2026"
+  },
+  {
+    "headline": "Desan and East Coast Repair Partner for US Navy Contract",
+    "continent": "North America",
+    "country": "United States",
+    "category": "manufacturing",
+    "date": "2026-12-29",
+    "summary": "Turkish shipbuilder Desan has formed a strategic partnership with United States-based East Coast Repair & Fabrication to expand domestic shipbuilding capabilities. The collaboration aims to pursue an upcoming U.S. Navy frigate contract by leveraging shared manufacturing expertise and expanding operational capacity in Virginia. This defense sector alliance highlights cross-border cooperation in military procurement and supply chain reinforcement to meet growing naval production demands.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/us-shipbuilding-capacity-targeted-by-turkeys-desan-in-virginia-defense-partnership"
+  },
+  {
     "headline": "PIL Expands LNG Containership Order in China",
     "continent": "Asia",
     "country": "China",
@@ -2310,36 +2400,6 @@
     "sourceUrl": "https://www.aircargonews.net/interviews/2026/12/perishables-steer-growth-at-avianca-cargo/"
   },
   {
-    "headline": "Trade Court Extends IEEPA Tariff Refunds to Non-Litigants",
-    "continent": "North America",
-    "country": "United States",
-    "category": "international_relations",
-    "date": "2026-12-21",
-    "summary": "A federal trade judge has mandated that Customs issue refunds for IEEPA tariffs deemed illegally collected. The ruling extends repayment eligibility to importers that did not previously file individual lawsuits, potentially opening the door to roughly $30 billion in returned duties. This decision significantly broadens the financial relief available across the importing sector, easing prior barriers that limited reimbursement strictly to those engaged in direct legal challenges.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion"
-  },
-  {
-    "headline": "Carrier Vetting and Cargo Theft Prevention",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "Recent data highlights massive financial losses from cargo thefts, exposing significant vulnerabilities in standard carrier vetting processes. Industry experts emphasize that many victims of freight theft struggle to understand how their shipments vanish. To combat sophisticated theft rings, proactive measures such as rigorous identity verification by trained warehouse personnel during pickups are becoming essential. These insights underscore the urgent need for enhanced security protocols and stricter screening procedures across the transportation and logistics sector to protect valuable freight in transit.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/110-6-million-in-cargo-thefts-and-what-two-cases-reveal-about-carrier-vetting"
-  },
-  {
-    "headline": "Logistics AI transforms routine freight and planning tasks",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "Artificial intelligence is reshaping supply chain operations by automating administrative tasks such as freight auditing and bill payment, alongside empty-mile route optimization. Industry experts suggest enterprises begin AI implementation at the operational edge rather than core systems to effectively eliminate repetitive workflows. Employee engagement plays a significant role in identifying hundreds of practical applications, streamlining daily logistics duties and altering workforce demands across the sector.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first"
-  },
-  {
     "headline": "Germany signs five-year LV InfraGO rail maintenance agreement",
     "continent": "Europe",
     "country": "Germany",
@@ -2738,16 +2798,6 @@
     "summary": "Natural gas prices experienced a decline following reports of a potential peace agreement between the United States and Iran, which could potentially restore vital oil and gas export flows through the Strait of Hormuz. Despite this market relief, liquefied natural gas traders remain cautious due to the lingering risk that geopolitical negotiations might collapse during the upcoming shoulder season. Markets continue to monitor the situation closely amid ongoing uncertainties surrounding regional transit routes.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/strait-of-hormuz-crisis-lng-traders-expect-shoulder-season-demand-crunch/"
-  },
-  {
-    "headline": "Capesize Dry Bulk Market Splits Along Regional Lines",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-20",
-    "summary": "The dry bulk shipping sector experienced a clear regional divergence within the Capesize market, as strength in the Pacific and South Atlantic basins helped offset persistent weakness in the North Atlantic. Despite overall market support from these southern and eastern regions, the benchmark five-time charter index drifted downward over the course of the week, settling slightly lower by Friday as varied trade conditions weighed on the broader sector performance.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/dry-bulk-shipping-capezise-market-diverging-2o/"
   },
   {
     "headline": "EU Loophole Permits Continued Russian Oil and Tanker Trade",
@@ -3908,35 +3958,5 @@
     "summary": "The ship recycling market in the Indian subcontinent is experiencing renewed momentum, driven by higher scrap prices and positive seasonal conditions. Regulatory developments from the European Union have provided a significant boost to India's breaking yards, enhancing the sector's outlook. Industry reports highlight increased activity and strengthening fundamentals across key regional facilities, signaling improved operational prospects for ship dismantlers in the area as compliance standards gain wider recognition.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/ship-recycling-market-gains-momentum-as-eu-approval-boosts-alang-prospects/"
-  },
-  {
-    "headline": "Berlin logistics unicorn Forto files for insolvency",
-    "continent": "Europe",
-    "country": "Germany",
-    "category": "logistics",
-    "date": "2026-12-16",
-    "summary": "Prominent European freight forwarding and digital logistics startup Forto has filed for insolvency at a Berlin court. Once valued at over two billion dollars, the company has exhausted its funding, leading to the appointment of a provisional administrator. Despite the financial collapse, management stated that ongoing shipments and confirmed customer bookings will continue to be handled as operations temporarily persist across the group.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/trending-topics-once-worth-2-1bn-berlin-logistics-unicorn-forto-files-for-insolvency/"
-  },
-  {
-    "headline": "US Cargo Carriers Partner With Vietnam Airlines Amid AI Export Boom",
-    "continent": "Asia",
-    "country": "Vietnam",
-    "category": "logistics",
-    "date": "2026-12-16",
-    "summary": "Vietnam has experienced a massive surge in AI-related airfreight exports destined for the United States, prompting major US cargo operators to establish partnerships with the country's national carrier. While domestic airlines currently lack dedicated long-haul freighter capacity to fully capture this rapidly expanding market, agreements signed by Atlas Air and FedEx with Vietnam Airlines aim to enhance local logistics capabilities and secure a larger share of the booming export volume.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/"
-  },
-  {
-    "headline": "DSV Contract Logistics Unit Praised by Analysts for Growth",
-    "continent": "Europe",
-    "country": "Denmark",
-    "category": "storage_distribution",
-    "date": "2026-12-16",
-    "summary": "Investment analysts highlight the strong financial performance of a major European logistics provider's contract logistics division, pointing to consistent revenue expansion driven by recent structural growth. Despite this momentum, leadership is shifting its primary focus toward preserving operational margins and capital returns rather than purely expanding scale, which may lead to slower top-line growth moving forward.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/hidden-billions-of-pure-value-dhl-supply-chain-dsv-contract-logistics/"
   }
 ]
