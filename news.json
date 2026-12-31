@@ -1,5 +1,55 @@
 [
   {
+    "headline": "COSCO invests $1 billion in 12 new containerships",
+    "continent": "Asia",
+    "country": "China",
+    "category": "logistics",
+    "date": "2026-12-31",
+    "summary": "China-based COSCO Shipping has finalized an agreement to construct 12 new containerships, each with a capacity of 6,000 TEU, through a wholly owned subsidiary. The billion-dollar order has been placed with domestic shipbuilder Huangpu Wenchong Shipbuilding, concluding a high-activity year of vessel contracting for the major liner company. This capital investment adds significant capacity to the carrier's maritime fleet, reflecting ongoing fleet modernization and expansion strategies within the global container shipping sector.",
+    "sourceName": "Splash247",
+    "sourceUrl": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/"
+  },
+  {
+    "headline": "Kazakhstan projects 23% growth in Caspian Sea container traffic by 2026",
+    "continent": "Asia",
+    "country": "Kazakhstan",
+    "category": "logistics",
+    "date": "2026-12-31",
+    "summary": "Kazakhstan anticipates a significant surge in containerized cargo movement through its Caspian Sea maritime hubs, forecasting a 23 percent increase by 2026. This projected expansion is driven by ongoing investments in port modernization and efforts to broaden the nation's transit capacity. As traditional Eurasian trade corridors face disruptions, Central Asian logistics networks are seeing enhanced development to accommodate rising freight volumes and improve regional supply chain connectivity.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/kazakhstan-expects-container-traffic-growth-across-caspian-sea-ports/"
+  },
+  {
+    "headline": "US-China trade truce extended to July amid frontloading",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2026-12-31",
+    "summary": "The United States and China have agreed to extend their current trade truce by six months, shifting the expiration date to July 10. Despite the extension, ongoing tensions persist regarding Chinese rare earth magnet exports and tightening American controls on advanced semiconductor shipments. Market participants continue to monitor the situation as cargo frontloading remains a significant factor influencing shipping dynamics.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/freightos-weekly-update-us-cn-truce-extended-to-july-but-frontloading-still-a-factor/"
+  },
+  {
+    "headline": "Gofo clears half of abandoned UniUni packages",
+    "continent": "North America",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-31",
+    "summary": "Logistics provider Gofo has successfully redelivered half of the undelivered parcels left behind following the bankruptcy of UniUni, addressing backlogs requested by affected merchants. This intervention aims to clear accumulated backlogs and stabilize network performance across the delivery operations, mitigating disruptions for retailers who faced sudden service interruptions due to the carrier's sudden collapse. The recovery effort highlights ongoing challenges in the final-mile sector regarding carrier stability and merchant risk management.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/gofo-redelivers-50-of-abandoned-uniuni-packages-requested-by-retailers"
+  },
+  {
+    "headline": "Appellate Court Backs TQL in Broker Transparency Legal Battle",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-31",
+    "summary": "A federal appeals court has ruled in favor of Total Quality Logistics in a legal dispute regarding data disclosure requirements to hired carriers. The decision comes shortly after the Federal Motor Carrier Safety Administration introduced a proposed regulatory rule concerning broker transparency. The appellate court's decision reinforces the current legal standing of freight brokers regarding what operational and financial information they must share with motor carriers they contract with, potentially impacting future transparency practices across the freight brokerage industry.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/tql-backed-by-appellate-court-in-transparency-fight-with-pink-cheetah"
+  },
+  {
     "headline": "Maersk and Hapag-Lloyd Adjust Rhine Waterway Surcharges",
     "continent": "Europe",
     "country": "Multiple",
@@ -2260,16 +2310,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/chinese-state-ships-now-spend-six-times-longer-on-luzon-strait-subsea-cables/"
   },
   {
-    "headline": "Balboa Hi5 spread reaches five-year peak on tight VLSFO supply",
-    "continent": "North America",
-    "country": "Panama",
-    "category": "logistics",
-    "date": "2026-12-23",
-    "summary": "The price gap between very low sulfur fuel oil and high sulfur fuel oil at the Panama Canal port of Balboa widened significantly at the end of November, creating the largest savings for scrubber-equipped vessels since at least 2021. This surge follows months of much lower averages earlier in the year, driven by tightening regional fuel supplies that dramatically increased the cost advantage of running high sulfur bunkers.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/balboas-hi5-spread-hits-five-year-high-amid-tight-vlsfo-supply/"
-  },
-  {
     "headline": "Mitigating operational challenges in ice-affected waters",
     "continent": "Global",
     "country": "Multiple",
@@ -2308,16 +2348,6 @@
     "summary": "Despite significant additions to global fleet capacity, cargo space on eastbound voyages from Asia to North America remains tight for importers and freight forwarders. Following a period of depressed demand after earlier restocking initiatives, ongoing robust demand has driven a substantial increase in transpacific fleet capacity. However, shippers continue to face difficulties securing container space on these key routes as market pressures persist.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity/"
-  },
-  {
-    "headline": "Logistics SMEs face growing data gap in freight visibility",
-    "continent": "North America",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-23",
-    "summary": "Smaller logistics businesses and independent shippers are struggling to access critical freight intelligence as industry data initiatives focus primarily on major ports, ocean carriers, rail networks, and large retail importers. According to supply chain experts, government-backed efforts to enhance real-time visibility risk leaving smaller enterprises behind. This widening information gap makes it increasingly difficult for independent cargo owners to compete and optimize their shipping operations effectively within the modern freight landscape.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/logistics-smes-facing-an-information-gap-in-freight-intelligence/"
   },
   {
     "headline": "FedEx and UPS secure expanded Hong Kong air traffic rights",
@@ -2948,16 +2978,6 @@
     "summary": "Nippon Express Holdings and Dubai-based logistics provider Aramex have signed a memorandum of understanding to investigate a potential international logistics alliance. The partnership seeks to leverage both companies' operational strengths and global networks to enhance international freight forwarding and supply chain operations. During the initial phase, the firms will collaborate to evaluate joint business opportunities and integrate service offerings across key markets, aiming to strengthen their competitive positioning in the global transport sector.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/nx-group-and-aramex-explore-international-logistics-alliance/"
-  },
-  {
-    "headline": "Greek Tanker Owners Focus on Suezmax Vessels Amid High Rates",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "Greek shipowners are increasing investments in Suezmax tankers, driven by strong Atlantic freight rates and steady crude oil flows originating from the Americas. According to industry reports, Suezmaxes have emerged as a primary focus within Greek maritime portfolios. Despite this current investment surge, market participants note that potential headwinds remain on the horizon, specifically stemming from accelerating vessel deliveries and ongoing geopolitical uncertainties that could impact future trade dynamics and sector profitability.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/suezmaxes-take-centre-stage-in-greek-tanker-investment-as-atlantic-freight-rates-surge/"
   },
   {
     "headline": "Panamax Vessel Ballasters Rise as Indonesian Cargo Loadings Slow",
