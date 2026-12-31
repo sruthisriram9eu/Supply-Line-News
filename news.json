@@ -1,5 +1,125 @@
 [
   {
+    "headline": "CLdN and HD Hyundai partner on battery-hybrid RoRo project",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-30",
+    "summary": "Maritime operator CLdN has collaborated with three HD Hyundai entities to initiate a nine-month development project examining battery-electric propulsion options for two large hybrid RoRo ships. The initiative targets the G9e-class vessels Chaumine and Leonine, each offering a capacity of 8,000 lane metres. The partnership aims to evaluate and advance the sustainability and operational efficiency of these European freight carriers through integrated energy storage solutions.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/cldn-and-hd-hyundai-launch-battery-hybrid-roro-development-project/"
+  },
+  {
+    "headline": "Maersk sets new UK port fees starting 2027",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "Container carrier Maersk has revealed plans to introduce updated import and export port charges throughout the United Kingdom, taking effect on January 1, 2027. These fees stem from adjustments initiated by multiple British ports and will apply to customers utilizing Maersk customs clearance services. The new tariffs encompass various operational costs, including port inventory management, infrastructure updates, security measures, energy transition initiatives, and fuel-related expenses.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersk-announces-new-uk-import-and-export-port-charges/"
+  },
+  {
+    "headline": "Yang Ming introduces electronic bill of lading services",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "Yang Ming Marine Transport Corporation is launching electronic bill of lading services in late December 2026 through partnerships with WaveBL and CargoX. Designed to align with Digital Container Shipping Association standards, the new capability facilitates the secure and real-time exchange of trade documents. This digital transformation aims to drastically accelerate document processing times from multiple days down to minutes, improving overall efficiency in ocean freight operations and documentation workflows.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/yang-ming-partners-with-wavebl-and-cargox-to-launch-ebl-services/"
+  },
+  {
+    "headline": "MABUX forecasts decline in global bunker prices by 2027",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "MABUX reports that geopolitical tensions in the Middle East, including navigation disruptions in the Strait of Hormuz and restrictions on energy exports, heavily influenced global bunker market dynamics throughout the past year. Industry experts point to these ongoing regional conflicts and subsequent supply route alterations as critical factors reshaping the bunkering sector. Looking ahead, market analysis indicates that bunker prices are anticipated to experience a downward trend by the year 2027, driven by evolving market conditions and the stabilization of energy flows.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/mabux-bunker-prices-expected-to-decline-in-2027/"
+  },
+  {
+    "headline": "Dry Bulk Secondhand Market Shows Evolving Investment Trends",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "Recent data from the dry bulk secondhand market indicates notable shifts in buyer preferences regarding vessel age, size, and construction origins for 2026. While transaction volumes experienced a modest rise, the underlying dynamics point toward changing strategic investment priorities within maritime freight and logistics as operators adjust their fleet compositions and operational strategies to navigate the current shipping landscape.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/dry-bulk-sp-activity-reveals-shifting-investment-priorities-in-2026/"
+  },
+  {
+    "headline": "Container Shipping Faces Oversupply Risks Amid High Rates",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "Container shipping experiences tight capacity and elevated freight rates driven by strong demand, particularly along the Asia-Europe route. Ongoing voyages around the Cape of Good Hope continue to stretch the active fleet thin. However, rising newbuilding activity is triggering growing concern regarding future market oversupply, as expanding vessel orders threaten to outpace long-term demand and disrupt the current balance in global maritime logistics.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/containers-strong-freight-rates-and-rising-newbuilding-activity-fuel-oversupply-concerns/"
+  },
+  {
+    "headline": "Crude Tanker Freight Faces Persistent Volatility in 2027",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "The global dirty tanker market is entering 2027 facing structural volatility that extends across multiple vessel classes and trade lanes. Disruptions originating in the Middle East during the previous year have permanently altered crude oil routing strategies and vessel selection processes. As regional supply chain constraints rapidly spread on a global scale, maritime operators are forced to adapt to shifting vessel economics and continuous route diversification efforts designed to maintain uninterrupted petroleum flows.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/from-hormuz-to-houston-embedded-volatility-shapes-dirty-tanker-freight/"
+  },
+  {
+    "headline": "Panama Canal Reduces Daily Ship Transits Due to Drought",
+    "continent": "North America",
+    "country": "Panama",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "The Panama Canal operator announced a reduction in the number of vessel transits starting next month, driven by insufficient rainfall from the El Nino weather pattern. This critical maritime trade route, which connects the Atlantic and Pacific Oceans and handles approximately five percent of global shipping, faces severe water shortages that threaten operational capacity and international trade flows.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/panama-canal-to-cap-ship-transits-due-to-el-nino-drought/"
+  },
+  {
+    "headline": "Singapore Marine Fuel Lead Times Extend Due to Holiday Demand",
+    "continent": "Asia",
+    "country": "Singapore",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "Bunker fuel supply conditions in Singapore show mixed lead times, with high-sulfur fuel oil stretching to nearly three weeks. Very low-sulfur fuel oil holds steady, while low-sulfur marine gasoil delivery windows contract slightly. Tightness in residual fuel grades persists as maritime buyers proactively secure supplies ahead of upcoming holidays, impacting regional availability and vessel turnaround planning across major bunkering hubs.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/global-fuel-availability-outlook-2/"
+  },
+  {
+    "headline": "Caribbean security risks threaten to raise LNG shipping costs",
+    "continent": "North America",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "Growing maritime security concerns in the Caribbean, following recent military actions near Cuba, threaten to increase liquefied natural gas shipping expenses and insurance rates, according to maritime analytics experts. While the near-term consequences for worldwide energy supplies appear contained, the situation highlights the critical supply chain vulnerability of the Florida Strait and surrounding trade routes, which serve as vital conduits for regional and international maritime freight movement.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/rising-caribbean-security-risks-could-drive-up-lng-shipping-costs-marinetraffic/"
+  },
+  {
+    "headline": "US rail traffic increases 6.1% led by intermodal growth",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "United States rail traffic experienced a 6.1 percent year-over-year increase during the latest weekly reporting period. The upward movement in freight volumes was primarily supported by significant double-digit gains within the intermodal sector, alongside steady performance in metals transportation. This weekly metric highlights continued demand for rail freight services, reflecting broader patterns in domestic logistics and intermodal shipping activity.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/weekly-rail-traffic-climbs-6-1-led-by-intermodal-and-metals"
+  },
+  {
+    "headline": "U.S. Logistics Industry Faces Over 1,750 Job Cuts",
+    "continent": "North America",
+    "country": "United States",
+    "category": "storage_distribution",
+    "date": "2026-12-30",
+    "summary": "Recent distribution center shutdowns, corporate restructuring, and industry acquisitions have resulted in more than 1,750 layoffs within the American transportation and logistics sector. These workforce reductions highlight ongoing adjustments and consolidation trends across domestic supply chain operations as companies streamline their networks and face evolving market pressures.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms"
+  },
+  {
     "headline": "Seatrium secures $2.3bn Mexican FLNG barge construction contract",
     "continent": "North America",
     "country": "Mexico",
@@ -2100,16 +2220,6 @@
     "sourceUrl": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis"
   },
   {
-    "headline": "Heniff Transportation secures investment from Davidson Kempner",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-22",
-    "summary": "Bulk freight carrier Heniff Transportation Systems has secured financial backing from investment firm Davidson Kempner. The transaction is part of a comprehensive balance sheet recapitalization initiative that also involves current stakeholder Olympus Partners. This strategic financial maneuver aims to restructure the transportation provider's capital structure and support ongoing operations within the logistics sector.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/bulk-hauler-heniff-lands-additional-investor"
-  },
-  {
     "headline": "Jiangsu Zhiyuan Secures Chemical Tanker Order",
     "continent": "Asia",
     "country": "China",
@@ -2288,36 +2398,6 @@
     "summary": "Despite the European Union placing eleven shadow fleet tankers on a restricted list to block them from entering ports and accessing essential maritime services such as insurance and bunkering, ten of these vessels continue operating with suspicious behavior. The sanctions framework aims to disrupt the commercial infrastructure these tankers rely upon. However, the ongoing movement of the delisted ships highlights the persistent challenges regulatory bodies face in enforcing maritime restrictions and curbing illicit trade networks within global shipping lanes.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/the-eu-delisted-11-shadow-fleet-tankers-yet-10-continue-exhibiting-shadow-fleet-behavior/"
-  },
-  {
-    "headline": "Perry Ellis adopts Inspectorio AI for sourcing compliance",
-    "continent": "North America",
-    "country": "United States",
-    "category": "procurement",
-    "date": "2026-12-22",
-    "summary": "Apparel company Perry Ellis has partnered with Inspectorio to modernize its sourcing compliance and risk management operations. The technology integrates data related to regulatory adherence, environmental sustainability, and end-to-end product traceability into a centralized platform. This digital transformation aims to enhance supply chain transparency and streamline vendor oversight across the brand's global network, addressing growing demands for ethical and sustainable manufacturing practices.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/"
-  },
-  {
-    "headline": "Parcel carrier UniUni enters receivership amid halted US pickups",
-    "continent": "North America",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-22",
-    "summary": "UniUni has been placed into receivership after a lender stated the parcel delivery company lacked liquidity. The sudden shutdown has left brands and third-party logistics providers scrambling to reclaim stranded shipments during the peak holiday fulfillment window, highlighting severe operational vulnerabilities and cash flow pressures within the final-mile logistics sector as companies struggle to navigate unexpected service suspensions.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/"
-  },
-  {
-    "headline": "Diesel Prices Fall for Eighth Week While Rebound Looms",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-22",
-    "summary": "Benchmark retail diesel prices dropped for the eighth consecutive week, falling below five dollars per gallon for the first time since July. According to federal energy data, the national average declined significantly to four dollars and seventy-eight cents per gallon. This continuous downward trend, which influences the majority of freight fuel surcharges, may soon conclude as market conditions shift. The recent price relief has provided temporary cost reductions for fleet operators and logistics providers across the transportation sector.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/eight-weeks-of-diesel-price-declines-may-be-coming-to-an-end"
   },
   {
     "headline": "Ocean Network Express Welcomes First Methanol-Ready Vessel",
@@ -2750,26 +2830,6 @@
     "sourceUrl": "https://container-news.com/yusen-logistics-expands-german-operations-with-new-30000-sqm-facility/"
   },
   {
-    "headline": "CMA CGM updates freight rates from Indian subcontinent",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "Container shipping carrier CMA CGM has announced adjustments to its Freight All Kinds rates covering routes originating from the Indian subcontinent and heading toward Northern Europe, the Mediterranean, North Africa, and Latin America. The new tariff structures incorporate two distinct implementation schedules and specific cargo requirements set to take effect starting in January 2027. These modifications impact shippers moving freight across multiple global trade lanes connecting South Asia to international destination markets.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/cma-cgm-revises-indian-subcontinent-freight-rates-to-europe-north-africa-and-latin-america/"
-  },
-  {
-    "headline": "Carrier rotations reshape container transit times beyond routing",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "An analysis of container shipments from China to New York demonstrates that geographical routing alone fails to fully explain transit durations. Data from a freight forwarder comparing identical cargo movements highlights how specific carrier rotations and operational schedules significantly impact overall delivery timelines, showing that vessel pathways and port call sequences are critical factors in ocean freight efficiency.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/beyond-panama-and-the-cape-how-carrier-rotations-reshape-container-transit-times/"
-  },
-  {
     "headline": "Greek shipowner Target Marine plans container fleet expansion in China",
     "continent": "Asia",
     "country": "China",
@@ -2790,16 +2850,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/baltic-dry-index-climbs-to-3251-up-79-points/"
   },
   {
-    "headline": "LNG Shipping Rates Remain Depressed Amid High Vessel Supply",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "Liquefied natural gas maritime freight rates continue to face downward pressure due to strong competition among vessel owners and subletters. Even with a seasonal rise in transport requirements leading up to the winter holidays, abundant ship availability and restricted arbitrage opportunities have blocked a meaningful market recovery. Although a minor rate uptick was recorded on the Gladstone to Tokyo corridor, overall fixing levels remain constrained across the sector.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/gas-shipping-rates-under-pressure-2/"
-  },
-  {
     "headline": "India Courts Global Shipbuilders to Boost Domestic Sector",
     "continent": "Asia",
     "country": "India",
@@ -2818,26 +2868,6 @@
     "summary": "Independent fuel oil inventories in the Amsterdam-Rotterdam-Antwerp region fell by an average of two percent in December compared to the previous month, according to data from Insights Global. Total fuel oil stocks dropped by 93,000 barrels to settle at 6.12 million barrels. Additionally, gasoil inventories experienced a larger decrease, falling by 529,000 barrels down to 12.22 million barrels, reflecting shifting regional supply and demand dynamics across key European storage and distribution hubs.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/ara-fuel-oil-stocks-dip-2-so-far-in-december/"
-  },
-  {
-    "headline": "Geopolitical shifts to impact Atlantic thermal coal trade",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "international_relations",
-    "date": "2026-12-21",
-    "summary": "Shifting energy policies, geopolitical uncertainty, and ongoing supply disruptions are projected to influence the Atlantic thermal coal market toward 2027. While renewable energy growth and high pricing continue to limit buyer enthusiasm across major import regions, European initiatives to eliminate Russian gas dependency may sustain coal-fired power generation. Meanwhile, heightened competition for South African shipments is altering traditional procurement routes and adding complexity to global commodity sourcing strategies for energy utilities.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/geopolitical-tailwinds-to-buoy-atlantic-thermal-coal-market-keeping-buyers-cautious/"
-  },
-  {
-    "headline": "Global seaborne diesel exports rebound after earlier disruptions",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "International seaborne diesel shipments experienced a recovery during October and November. This upward trend follows a prolonged period of disruption spanning from March through September, during which trade volumes dropped eleven percent below the levels recorded in the previous year. Export volumes had reached their lowest point of the year in June, driven primarily by reduced output from refinery operations in key regions such as the Middle East and Russia before stabilizing toward the end of the autumn.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/global-seaborne-diesel-exports-recovered-in-october/"
   },
   {
     "headline": "MSC swaps Felixstowe for Le Havre on Mexico Gulf service",
@@ -3878,85 +3908,5 @@
     "summary": "The world's largest container shipping line is withdrawing its direct westbound transatlantic service for British exporters, removing the Felixstowe stop from its Mexico Gulf Express route. Exporters will lose their direct maritime link to United States ports as the carrier updates its vessel rotation. The decision marks a significant retreat from historic transatlantic shipping lanes, altering supply chain pathways for cargo moving directly from the United Kingdom to North American destinations.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection/"
-  },
-  {
-    "headline": "Succession battle begins following passing of Klaus-Michael Kühne",
-    "continent": "Europe",
-    "country": "Switzerland",
-    "category": "strategy",
-    "date": "2026-12-17",
-    "summary": "Following the passing of billionaire Klaus-Michael Kühne at age 89, leadership battles are anticipated regarding his vast business empire. The holdings include controlling stakes in logistics giant Kühne+Nagel, a significant share in carrier Hapag-Lloyd, as well as investments in Brenntag and Lufthansa. While succession plans previously designated his estate to the Kühne Foundation, upcoming power struggles among key executives are expected to shape the future direction of these major global transport and supply chain entities.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/let-the-battle-for-kn-and-hapag-begin/"
-  },
-  {
-    "headline": "Circle Group prepares digital toll services for Lithuanian expansion",
-    "continent": "Europe",
-    "country": "Lithuania",
-    "category": "logistics",
-    "date": "2026-12-17",
-    "summary": "Circle Group's eXyond business is gearing up to launch its KMaster and Milos digital platforms in Lithuania. This preparation comes ahead of the nation's transition from an electronic vignette model to a distance-based electronic road tolling system, known as Via Toll, which is set to officially go live on January 1, 2027.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/circle-group-prepares-lithuanian-expansion-ahead-of-new-electronic-road-toll-system/"
-  },
-  {
-    "headline": "Port of Leith secures funding for green fuel production",
-    "continent": "Europe",
-    "country": "United Kingdom",
-    "category": "sustainability",
-    "date": "2026-12-17",
-    "summary": "A consortium featuring PlusZero, Forth Ports Group, and Waterwhelm has received UK Government grant funding via the Clean Maritime Demonstration Competition. The initiative aims to advance commercial-scale production of green hydrogen and e-methanol at the Port of Leith, supporting emissions reduction efforts within the maritime and shipping sectors through cleaner alternative fuels.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/port-of-leith-moves-closer-to-commercial-scale-green-hydrogen-and-e-methanol-production/"
-  },
-  {
-    "headline": "Hapag-Lloyd Implements Saudi Arabia Container Renomination Fees",
-    "continent": "Middle East",
-    "country": "Saudi Arabia",
-    "category": "logistics",
-    "date": "2026-12-17",
-    "summary": "Ocean carrier Hapag-Lloyd is rolling out Container Renomination Charges in Saudi Arabia starting in January 2027 to address customer-initiated cargo rollovers. The fee, set at 37 Saudi Riyals per container, targets situations where shipments experience delays after entering the gate because the cargo is unprepared for loading on the scheduled vessel. Shippers must finalize all documentation, including Bayan requirements, to avoid the penalty. This measure aims to improve port efficiency and reduce terminal congestion caused by booking changes.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/hapag-lloyd-introduces-container-renomination-charges-in-saudi-arabia/"
-  },
-  {
-    "headline": "Fujairah Oil Inventories Jump 26% to Nine-Month High",
-    "continent": "Middle East",
-    "country": "United Arab Emirates",
-    "category": "storage_distribution",
-    "date": "2026-12-16",
-    "summary": "Oil product stockpiles at the United Arab Emirates hub of Fujairah surged by 26 percent over a single week, reaching a total of 14.62 million barrels. This significant increase marks the highest inventory level recorded since March. The growth was primarily driven by a substantial 48 percent rise in middle distillate holdings, which encompass fuels such as diesel and jet fuel. The data was released by the Fujairah Oil Industry Zone.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stockpiles-climb-26-in-one-week-to-nine-month-high/"
-  },
-  {
-    "headline": "European Bunker Fuel Availability Tightens Amid Terminal Delays",
-    "continent": "Europe",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-16",
-    "summary": "Marine fuel availability has tightened across Northwest European hubs, particularly for high-sulfur and very low-sulfur fuel oils in ARA ports. Recommended lead times have extended beyond the previous week's guidance due to ongoing loading delays at regional terminals and reduced cargo inflows. In contrast, marine gasoil supplies remain relatively stable, with lead times showing little change.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/engine-europe-africa-bunker-fuel-availability-outlook-212/"
-  },
-  {
-    "headline": "TotalEnergies and Sembcorp Form LNG Bunkering JV in Singapore",
-    "continent": "Asia",
-    "country": "Singapore",
-    "category": "logistics",
-    "date": "2026-12-16",
-    "summary": "TotalEnergies and Sembcorp Fuels have established a fifty-fifty joint venture named Sembcorp TotalEnergies LNG Bunkering Pte. Ltd. to deliver liquefied natural gas bunkering services within Singapore. This collaboration combines Sembcorp's local fuel supply capabilities with TotalEnergies' global volume resources to strengthen maritime refueling operations at a key international shipping and logistics hub.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/totalenergies-and-sembcorp-partner-to-develop-lng-bunkering-in-singapore/"
-  },
-  {
-    "headline": "AET Secures Long-Term Charters for Dual-Fuel VLCCs",
-    "continent": "Europe",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-16",
-    "summary": "AET has finalized long-term time charter agreements with a major European energy company for two newly built liquefied natural gas dual-fuel Very Large Crude Carriers. Slated for delivery in 2029, the vessels support the company's ongoing fleet renewal initiative and demonstrate industry commitment to adopting lower-emission maritime transport solutions for global crude oil logistics.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/aet-secures-long-term-time-charter-agreements-for-two-newbuild-lng-dual-fuel-vlccs/"
   }
 ]

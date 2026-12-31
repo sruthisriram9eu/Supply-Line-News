@@ -1,5 +1,17 @@
 [
   {
+    "headline": "Anyware Robotics bridges the gap from AI demo to reliable factory work",
+    "continent": "North America",
+    "country": "United States",
+    "kind": "technology",
+    "status": "news",
+    "date": "2026-12-30",
+    "summary": "Anyware Robotics has developed a deployment engine that pairs foundation models with Instinct memory and Pixmo robots. This system is designed to elevate laboratory AI demonstrations from ninety percent reliability to ninety-nine point nine percent reliability in industrial environments, addressing the common challenge of turning promising robotic concepts into dependable warehouse and manufacturing labor.",
+    "whyItMatters": "This early-stage approach could help warehouses reliably deploy physical AI workers for routine tasks.",
+    "sourceName": "The Robot Report",
+    "sourceUrl": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/"
+  },
+  {
     "headline": "BayesReAct helps AI agents make better supply chain decisions",
     "continent": "Global",
     "country": "Multiple",
