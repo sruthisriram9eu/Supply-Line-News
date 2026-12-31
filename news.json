@@ -1,5 +1,105 @@
 [
   {
+    "headline": "YILPORT boosts Nordic terminal automation and electrification",
+    "continent": "Europe",
+    "country": "Norway",
+    "category": "storage_distribution",
+    "date": "2026-12-31",
+    "summary": "YILPORT has achieved operational gains at its container terminals in Oslo and Gävle, driven by investments in automated systems and electric cargo handling machinery. At the Sjursøya facility in Oslo, the integration of new electric reach stackers expands the site's zero-emission equipment fleet, supporting higher container volumes while modernizing regional port infrastructure and driving sustainable terminal operations.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/yilport-advances-electrification-and-automation-across-nordic-terminals/"
+  },
+  {
+    "headline": "Maersk schedules blank sailings following Lunar New Year",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-31",
+    "summary": "Maersk has planned two blank sailings on its Asia shuttle services for February 2027 to manage an expected drop in demand after the Lunar New Year holiday. The shipping company aims to adjust its network operations to reduce supply chain disruptions and maintain schedule predictability for customers navigating the seasonal shift in cargo volumes.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersk-announces-post-lunar-new-year-blank-sailings-on-asia-shuttle-services/"
+  },
+  {
+    "headline": "LNG Bunkering Ship Shortage Hampers Green Maritime Fleet",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "The global shipping sector faces a significant infrastructure bottleneck as the adoption of eco-friendly, liquefied natural gas-powered vessels accelerates without a matching expansion in refueling capacity. Similar to electric vehicle charging deficits on land, the maritime industry lacks sufficient liquefied natural gas bunkering vessels to service these ships at sea. This severe scarcity of specialized refueling infrastructure is driving new growth and demand within the shipbuilding sector to bridge the gap and support ongoing maritime sustainability efforts.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/lng-bunkering-ships-emerge-as-new-growth-area-for-shipbuilding/"
+  },
+  {
+    "headline": "Melting Arctic ice opens key northern shipping routes",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "Satellite observations indicate another year of below-average ice cover in the Arctic, allowing both the Northwest Passage and the Northern Sea Route to open during the summer months. This seasonal reduction in sea ice continues a trend first recorded in 2008, when both major maritime corridors became navigable simultaneously, potentially offering alternative pathways for international shipping and freight transit between major global markets.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/arctic-shipping-routes-open/"
+  },
+  {
+    "headline": "Fujairah Oil Inventories Hit Record Annual Decline in 2026",
+    "continent": "Middle East",
+    "country": "United Arab Emirates",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "Crude and refined oil product stockpiles at the major Middle Eastern bunkering hub of Fujairah decreased during the final week of December, capping a dramatic yearly reduction. Total regional inventories fell significantly over the course of twelve months, reaching their lowest levels in a month and marking the steepest annual drop on record for the storage hub. The weekly minor adjustment contributed to an unprecedented yearly contraction in available petroleum product supplies.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stockpiles-end-2026-with-record-annual-drop/"
+  },
+  {
+    "headline": "Eyesea launches platform to track marine pollution and risks",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "sustainability",
+    "date": "2026-12-30",
+    "summary": "A maritime industry nonprofit has introduced a technology ecosystem designed to integrate environmental monitoring, pollution intelligence, and response coordination. The new dashboard combines satellite data tracking oil spills, monitoring of high-risk shipwrecks, global observational inputs, and community reporting. This tool aims to assist corporate entities and governmental bodies in better identifying environmental hazards within maritime networks and streamlining their operational responses to ecological incidents.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/eyesea-launches-new-environmental-intelligence-platform-connecting-pollution-monitoring-with-action/"
+  },
+  {
+    "headline": "India Promotes $10 Billion Greenfield Shipbuilding Initiative",
+    "continent": "Asia",
+    "country": "India",
+    "category": "manufacturing",
+    "date": "2026-12-30",
+    "summary": "The Indian Ministry of Ports, Shipping and Waterways has invited international shipping lines, financiers, and shipbuilders to invest nearly $10 billion across five new Greenfield coastal shipbuilding clusters. The initiative forms part of a broader national strategy to elevate the country into the global top ten shipbuilding nations by 2030, and subsequently into the top five. This push aims to expand domestic maritime manufacturing capacity and strengthen the country's position in global supply chain infrastructure.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/sarbananda-sonowal-pitches-10-billion-shipbuilding-opportunity-to-global-maritime-leaders-2/"
+  },
+  {
+    "headline": "Saudi Arabia lifts Jazan alert as Red Sea maritime risks persist",
+    "continent": "Middle East",
+    "country": "Saudi Arabia",
+    "category": "international_relations",
+    "date": "2026-12-30",
+    "summary": "Saudi authorities lifted a safety alert in the southern region of Jazan following an unspecified security threat. Despite the clearance, ongoing risks from Yemen-based Houthi movements continue to threaten critical energy infrastructure and maritime ports along the strategic Red Sea corridor. Jazan hosts a major state-owned oil refinery, making regional security vital for maintaining steady energy exports and global supply chain stability through the vital waterway.",
+    "sourceName": "Hellenic Shipping News",
+    "sourceUrl": "https://www.hellenicshippingnews.com/jazan-danger-alert-ends-but-threats-to-saudi-oil-and-ports-remain/"
+  },
+  {
+    "headline": "UniUni liquidation sparks shipping loss fears for small brands",
+    "continent": "North America",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "As bankruptcy proceedings for delivery provider UniUni advance across the United States and Canada, small businesses and individual sellers express growing concern over potential financial and inventory losses. Merchants are rushing to recover stranded e-commerce packages before asset liquidation finalizes, highlighting the vulnerabilities smaller brands face when regional logistics partners experience sudden financial distress and operational collapse.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds"
+  },
+  {
+    "headline": "Reefer freight capacity tightens as rejection rates remain high",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-30",
+    "summary": "Refrigerated freight markets are experiencing significant divergence from dry van sectors as carriers reject nearly a quarter of contracted reefer loads. Despite rising freight rates, refrigerated truck capacity has failed to recover significantly, maintaining high rejection levels throughout the autumn season. This persistent capacity constraint highlights ongoing structural challenges within temperature-controlled logistics networks heading into the new year, separating reefer performance from broader domestic trucking trends.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/reefer-capacity-is-breaking-away-from-van-and-higher-rates-arent-bringing-trucks-back"
+  },
+  {
     "headline": "CLdN and HD Hyundai partner on battery-hybrid RoRo project",
     "continent": "Europe",
     "country": "Multiple",
@@ -2190,26 +2290,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/ocean-network-express-marks-significant-milestone-with-naming-of-first-methanol-dual-fuel-vessel-one-green/"
   },
   {
-    "headline": "CMA CGM Proposes 30% Capacity Boost at Port of LA",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-22",
-    "summary": "Ocean carrier CMA CGM and Fenix Marine Services have submitted a proposal to expand annual container handling capacity at the Port of Los Angeles. If approved, the initiative will add 600,000 TEUs to the terminal's throughput, significantly enhancing gateway capabilities for cargo moving through the crucial North American port. This expansion aims to alleviate congestion and improve overall maritime logistics efficiency at one of the busiest shipping hubs in the region.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/"
-  },
-  {
-    "headline": "Senator Demands Retailers Exclude Tariff Refunds From Executive Pay",
-    "continent": "North America",
-    "country": "United States",
-    "category": "strategy",
-    "date": "2026-12-22",
-    "summary": "A United States senator has urged major retail corporations, such as Amazon, Walmart, and Target, to ensure that upcoming tariff refunds are not funneled into executive compensation packages. Letters were dispatched to the leadership of the companies that received the largest financial reimbursements, calling for accountability and demanding that these funds be handled transparently rather than benefiting top-level management. The inquiry highlights ongoing scrutiny over how large enterprises manage trade-related financial recoveries and corporate governance practices.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/"
-  },
-  {
     "headline": "Russian Attacks on Black Sea Cargo Ships Escalate Trade Crisis",
     "continent": "Europe",
     "country": "Multiple",
@@ -2780,16 +2860,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/strait-of-hormuz-disruptions-leave-developing-economies-facing-higher-costs-and-slower-growth-in-2027/"
   },
   {
-    "headline": "Global Port Throughput Declines by 3.2 Percent",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "Global container port throughput saw a decline of 3.2 percent according to the latest data from industry tracking indices. The metrics, which are calendar adjusted to reflect volume changes, draw from a comprehensive sample of more than 400 ports across the world. Together, these locations account for over 80 percent of total worldwide container volumes. Researchers utilize specialized nowcasting models that incorporate vessel capacity metrics and terminal activity to calculate these monthly volume trends relative to established baseline figures.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/drewry-port-throughput-index-down-3-2/"
-  },
-  {
     "headline": "China's Hengli Secures Massive Maersk Container Ship Order",
     "continent": "Asia",
     "country": "China",
@@ -2798,26 +2868,6 @@
     "summary": "Danish shipping giant Maersk has awarded a major shipbuilding contract to China-based Hengli Heavy Industries for twelve ultra-large container vessels, each with a capacity of 24,000 TEU. South Korean shipbuilders also participated in the competitive bidding process but ultimately lost the contract due to higher pricing structures. This significant fleet expansion order highlights shifting competitive dynamics within the global commercial shipbuilding sector and underscores the growing manufacturing capabilities of Chinese heavy industries in meeting the massive capacity demands of major ocean carriers.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/chinas-hengli-wins-32-maersk-ship-orders-worth-an-estimated-9-trillion-won/"
-  },
-  {
-    "headline": "Freightos Forecasts Ocean Rate Declines and Steady Air Cargo for 2027",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "Industry projections indicate that maritime freight rates are likely to soften by 2027 due to anticipated fleet overcapacity and the introduction of new vessel capacity into the market. Meanwhile, pricing for air cargo operations is expected to remain relatively stable, holding close to anticipated levels seen in the preceding year. This outlook points toward shifting market dynamics across global transportation sectors as capacity adjustments influence pricing trends for international shippers.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady"
-  },
-  {
-    "headline": "Emirates SkyCargo expands freighter network to 68 destinations",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "Emirates SkyCargo is significantly expanding its global air freight network and flight frequencies across multiple continents, including Africa, Europe, Asia, and the Americas. Backed by fleet growth through 2026, the carrier has grown its dedicated freighter destination count from just over 40 in March to 68 by December. This network enhancement aims to boost international cargo capacity and improve global logistics connections.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/emirates-skycargo-expands-global-freighter-network-to-68-destinations/"
   },
   {
     "headline": "Yusen Logistics opens 30,000 sqm facility in Germany",
@@ -3898,15 +3948,5 @@
     "summary": "The Port of Klaipeda plans to implement revised infrastructure charges and a simplified calculation methodology starting January 1, 2027. Alongside these tariff adjustments, the port will introduce a modified discount system designed to incentivize the arrival of more environmentally friendly vessels. These updates aim to enhance the port's competitive appeal while promoting sustainable shipping practices among maritime operators utilizing the facility. Regulatory changes regarding the approval process for these port charges have already been established to facilitate the upcoming transition.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/klaipeda-port-to-introduce-new-infrastructure-charges-and-discounts-for-greener-ships-in-2027/"
-  },
-  {
-    "headline": "MSC cuts direct UK-US container shipping connection",
-    "continent": "Europe",
-    "country": "United Kingdom",
-    "category": "logistics",
-    "date": "2026-12-17",
-    "summary": "The world's largest container shipping line is withdrawing its direct westbound transatlantic service for British exporters, removing the Felixstowe stop from its Mexico Gulf Express route. Exporters will lose their direct maritime link to United States ports as the carrier updates its vessel rotation. The decision marks a significant retreat from historic transatlantic shipping lanes, altering supply chain pathways for cargo moving directly from the United Kingdom to North American destinations.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection/"
   }
 ]
