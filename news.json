@@ -1,5 +1,25 @@
 [
   {
+    "headline": "US Imposes New Tariffs on Refined Copper Imports",
+    "continent": "North America",
+    "country": "United States",
+    "category": "international_relations",
+    "date": "2027-01-01",
+    "summary": "The United States government announced a new fifteen percent tariff on imported refined copper, scheduled to take effect on January first. According to a presidential proclamation, the duty will step up to thirty percent by the year 2028. This measure is designed to reduce domestic supply chain vulnerability by curbing heavy reliance on foreign metal imports. The policy impacts global procurement strategies and international trade flows for manufacturers dependent on the commodity.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/"
+  },
+  {
+    "headline": "Tariffs Increased on Canadian Auto Imports",
+    "continent": "North America",
+    "country": "Canada",
+    "category": "international_relations",
+    "date": "2026-12-31",
+    "summary": "Trade policies shifted as the administration signed a proclamation raising import levies to thirty-five percent on passenger automobiles and associated components originating from the northern neighboring nation. This sudden escalation in border taxes directly impacts cross-border automotive supply chains, potentially forcing manufacturers to reevaluate sourcing strategies, production footprints, and component pricing structures across North American manufacturing networks.",
+    "sourceName": "Supply Chain Dive",
+    "sourceUrl": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/"
+  },
+  {
     "headline": "COSCO invests $1 billion in 12 new containerships",
     "continent": "Asia",
     "country": "China",
@@ -938,6 +958,26 @@
     "summary": "Accepted truckload volumes experienced a near-historic decline due to Christmas holiday shutdowns, pushing spot rates to a record $3.92 per mile within the five-year PPI data series. Meanwhile, rail volumes followed typical seasonal downward patterns. Despite the severe holiday distortion in current metrics, the three-month forward forecast remains stable at 78, indicating a temporary disruption to overall freight network activity rather than a long-term structural shift.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/ppi-drops-to-71"
+  },
+  {
+    "headline": "Wisconsin 3PL Expands in Mexico Following Revenue Surge",
+    "continent": "North America",
+    "country": "Mexico",
+    "category": "logistics",
+    "date": "2026-12-28",
+    "summary": "Evans Transportation, a Wisconsin-based third-party logistics provider, has opened a new facility in Querétaro, Mexico, following an 837 percent surge in its Mexican revenue. This rapid growth is driven by a broader manufacturing boom in the region, reflecting increased nearshoring activity as companies relocate production closer to North American markets. The expansion allows the logistics firm to better support cross-border freight operations, warehousing, and distribution needs for industrial clients capitalizing on shifting global supply chain strategies.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/wisconsin-3pls-mexico-revenue-surges-837-on-manufacturing-boom"
+  },
+  {
+    "headline": "DHL launches dedicated air freight route linking Africa and Europe",
+    "continent": "Global",
+    "country": "Kenya",
+    "category": "logistics",
+    "date": "2026-12-28",
+    "summary": "DHL Global Forwarding has introduced a new dedicated cargo flight connection linking Kenya with Europe. To operate this trade route, the forwarding provider is utilizing aircraft supplied by an affiliated sister company. This development enhances the logistics network and freight capacity between the two regions, supporting international trade and improving transit efficiency for perishable and other goods moving from the African market into European destinations.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/dhl-forwarder-adds-dedicated-africa-europe-air-freight-connection"
   },
   {
     "headline": "Slovenia advances three key rail freight infrastructure projects",
@@ -2170,26 +2210,6 @@
     "sourceUrl": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/"
   },
   {
-    "headline": "Union Pacific Fails to Comply with Surface Transportation Board",
-    "continent": "North America",
-    "country": "United States",
-    "category": "strategy",
-    "date": "2026-12-23",
-    "summary": "The Surface Transportation Board determined that Union Pacific did not completely follow a directive requiring an investigation into statements made by its chief executive concerning potential rate hikes related to a proposed merger with Norfolk Southern. Regulators are closely scrutinizing carrier communications and strategic moves as part of ongoing oversight into rail industry consolidation, pricing practices, and competitive impacts across the freight network.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/"
-  },
-  {
-    "headline": "US Rail Traffic Surges 11.3% Driven by Coal and Metals",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-23",
-    "summary": "United States railroads experienced a significant year-over-year increase in overall traffic, jumping 11.3 percent compared to the same period previously. Growth was widespread across the network, with nine out of ten carload commodity categories posting positive gains. Key drivers behind the surge included strong performance in coal and metals shipments, reflecting robust domestic freight activity and heightened demand for heavy industrial raw materials moving across the rail network.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/weekly-us-rail-traffic-jumps-11-3-as-coal-and-metals-surge"
-  },
-  {
     "headline": "Freightos shareholders reject founder's board challenge",
     "continent": "Global",
     "country": "Multiple",
@@ -2198,16 +2218,6 @@
     "summary": "Freightos investors voted down four initiatives advanced by the founder and former chief executive, preserving the current leadership and strategic direction under Chairman Udo Lange. The shareholder vote occurred amid tensions surrounding the company's expansion focus and ongoing efforts to maintain compliance with Nasdaq minimum share-price standards. Despite the defeat, every proposal secured support from over thirty percent of the voting base, reflecting notable internal division regarding the freight booking platform's future governance and growth trajectory.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/freightos-shareholders-reject-founders-board-challenge-though-each-proposal-drew-30-plus-support"
-  },
-  {
-    "headline": "US reduces offshore oil and gas bonding rules by $6.2bn",
-    "continent": "North America",
-    "country": "United States",
-    "category": "international_relations",
-    "date": "2026-12-23",
-    "summary": "Federal authorities have implemented a significant reduction in financial bonding obligations for offshore oil and gas operators, projecting a $6.2bn decrease in required guarantees. Despite this regulatory rollback, officials maintain that industry participants will still hold full legal accountability for decommissioning operations, which include plugging inactive wells and dismantling offshore platforms, pipelines, and associated infrastructure.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/us-slashes-offshore-decom-guarantees-by-6-2bn/"
   },
   {
     "headline": "Nigeria greenlights $2.5b floating LNG project",
@@ -2968,16 +2978,6 @@
     "summary": "The Port of Limburg in Belgium has introduced a new temperature-controlled container transport service that integrates inland waterway and road networks. Designed to meet Good Distribution Practice standards, the expanded terminal infrastructure features forty reefer plugs to support the safe movement of temperature-sensitive cargo throughout the region.",
     "sourceName": "Container News",
     "sourceUrl": "https://container-news.com/port-of-limburg-expands-into-temperature-controlled-container-transport/"
-  },
-  {
-    "headline": "NX Group and Aramex sign MoU for international logistics alliance",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-21",
-    "summary": "Nippon Express Holdings and Dubai-based logistics provider Aramex have signed a memorandum of understanding to investigate a potential international logistics alliance. The partnership seeks to leverage both companies' operational strengths and global networks to enhance international freight forwarding and supply chain operations. During the initial phase, the firms will collaborate to evaluate joint business opportunities and integrate service offerings across key markets, aiming to strengthen their competitive positioning in the global transport sector.",
-    "sourceName": "Container News",
-    "sourceUrl": "https://container-news.com/nx-group-and-aramex-explore-international-logistics-alliance/"
   },
   {
     "headline": "Panamax Vessel Ballasters Rise as Indonesian Cargo Loadings Slow",
