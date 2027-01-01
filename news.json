@@ -1,5 +1,45 @@
 [
   {
+    "headline": "Tropical Shipping keeps Cuba schedule stable",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2027-01-01",
+    "summary": "Tropical Shipping has announced that its maritime operations and sailing schedules connecting the Port of Palm Beach with Cuba remain fully operational. Despite monitoring recent regional developments and issuing a formal customer advisory, the carrier confirmed that no adjustments have been made to its vessel voyages. The company continues to maintain its standard service commitments for this trade lane as it evaluates ongoing conditions.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/tropical-shipping-maintains-sailing-schedule-amid-cuba-developments/"
+  },
+  {
+    "headline": "Samudera Shipping Line orders two containerships from Naikai Zosen",
+    "continent": "Asia",
+    "country": "Singapore",
+    "category": "logistics",
+    "date": "2027-01-01",
+    "summary": "Samudera Shipping Line has finalized agreements with Japanese shipbuilder Naikai Zosen Corporation to construct and acquire two 2,900 TEU container vessels. Disclosed through a regulatory filing with the Singapore Exchange, the first of the newly ordered ships is slated for delivery by late 2029, with the second vessel following afterward. This fleet investment aims to expand the company's maritime transport capacity over the coming years.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/samudera-orders-two-new-containerships-from-naikai-zosen/"
+  },
+  {
+    "headline": "Maersk Adjusts Container Protect Rates Across South America",
+    "continent": "South America",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2027-01-01",
+    "summary": "Maersk has announced upcoming adjustments to its Container Protect Essential tariff rates for cargo shipments arriving in Brazil, Argentina, Uruguay, and Paraguay, with changes scheduled to take effect in February 2027. The updated schedule features fee increases across Brazil, Argentina, and Uruguay, while simultaneously introducing the Container Protect charge to Paraguay for the first time. These mandatory per-container fees apply to all qualifying shipments within the specified South American trade lanes.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersk-revises-container-protect-essential-rates-in-south-america/"
+  },
+  {
+    "headline": "Middle East container shipping faces sustained freight premiums",
+    "continent": "Middle East",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2027-01-01",
+    "summary": "Container shipping markets are experiencing heightened fragmentation heading into 2027, driven largely by regional operational challenges and ongoing geopolitical tensions in the Middle East. These local conditions have established a persistent freight premium, separating trade lanes in the region from broader global supply and demand trends. This environment highlights a shift toward localized cost structures in international maritime logistics, forcing stakeholders to adapt to structurally higher transportation expenses across specific corridors as maritime networks continue to adjust to complex regional risks.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/the-middle-east-freight-premium-a-new-reality-for-container-shipping-in-2027/"
+  },
+  {
     "headline": "US Imposes New Tariffs on Refined Copper Imports",
     "continent": "North America",
     "country": "United States",
@@ -958,6 +998,16 @@
     "summary": "Accepted truckload volumes experienced a near-historic decline due to Christmas holiday shutdowns, pushing spot rates to a record $3.92 per mile within the five-year PPI data series. Meanwhile, rail volumes followed typical seasonal downward patterns. Despite the severe holiday distortion in current metrics, the three-month forward forecast remains stable at 78, indicating a temporary disruption to overall freight network activity rather than a long-term structural shift.",
     "sourceName": "FreightWaves",
     "sourceUrl": "https://www.freightwaves.com/news/ppi-drops-to-71"
+  },
+  {
+    "headline": "Port of NY & NJ awards $126M contract for bulk cargo upgrade",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2026-12-28",
+    "summary": "The Port of New York and New Jersey has issued a $126 million contract to reconstruct a major berth. The infrastructure project aims to restore heavy bulk cargo capabilities while simultaneously freeing up much-needed capacity for expanding container shipping operations at the leading East Coast gateway.",
+    "sourceName": "FreightWaves",
+    "sourceUrl": "https://www.freightwaves.com/news/port-of-new-york-and-new-jersey-awards-126m-contract-for-bulk-cargo-rebuild-project"
   },
   {
     "headline": "Wisconsin 3PL Expands in Mexico Following Revenue Surge",
@@ -2040,16 +2090,6 @@
     "sourceUrl": "https://splash247.com/yantian-breaks-17m-teu-barrier-amid-inland-cargo-surge/"
   },
   {
-    "headline": "US enforcement risks mount for shipping lines trading with Cuba",
-    "continent": "North America",
-    "country": "Cuba",
-    "category": "international_relations",
-    "date": "2026-12-23",
-    "summary": "Maritime security warnings indicate rising exposure to vessel interdictions, sanctions enforcement, and operational disruptions for commercial fleets trading with Cuba amid escalating geopolitical tensions with Washington. Security analysts highlight that US enforcement activities are expanding past traditional oil tanker operations to encompass containerized fuel shipments, creating broader compliance and regulatory vulnerabilities for international shipowners operating in the region.",
-    "sourceName": "Splash247",
-    "sourceUrl": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/"
-  },
-  {
     "headline": "Abu Dhabi Investor Acquires Controlling Stake in GEM",
     "continent": "Middle East",
     "country": "United Arab Emirates",
@@ -2198,16 +2238,6 @@
     "summary": "Recent failures in the digital freight sector have prompted a strategic shift among artificial intelligence startups. Rather than competing directly with established freight forwarders, new technology ventures are increasingly focusing on selling software solutions to them. While advanced automation tools have successfully reduced software development expenses, industry observers question whether these innovations can fundamentally improve the challenging economics of B2B sales within the traditional freight and logistics market.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/after-forto-has-ai-changed-the-economics-of-freight-technology/"
-  },
-  {
-    "headline": "Visualizing 2026 supply chains: tariffs, conflict, and automation",
-    "continent": "North America",
-    "country": "United States",
-    "category": "international_relations",
-    "date": "2026-12-23",
-    "summary": "A comprehensive visual review of the year highlights the major forces reshaping global supply networks. Fuel price instability, shifting United States trade policies, ongoing geopolitical conflicts, and evolving inventory management strategies emerged as the dominant themes influencing operational decisions, procurement tactics, and long-term planning across international trade corridors throughout the period.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/"
   },
   {
     "headline": "Freightos shareholders reject founder's board challenge",
