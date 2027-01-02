@@ -1,5 +1,45 @@
 [
   {
+    "headline": "US and Israel strikes on Iran escalate Gulf shipping disruptions",
+    "continent": "Middle East",
+    "country": "Multiple",
+    "category": "international_relations",
+    "date": "2027-01-02",
+    "summary": "Recent military strikes by the United States and Israel against Iran have triggered retaliatory actions throughout the Middle East, escalating risks for commercial shipping in the region. The security situation in the critical Strait of Hormuz has deteriorated significantly, putting global supply chains on high alert as vessels face mounting navigational hazards. This geopolitical escalation disrupts key maritime trade corridors at the start of 2027, compounding months of prior diplomatic tensions and threatening flows of energy and containerized cargo passing through the Gulf.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/us-and-israel-strike-iran-as-gulf-shipping-disruptions-intensify/"
+  },
+  {
+    "headline": "Maersk adjusts peak season surcharge for Asia-Europe LCL shipments",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2027-01-02",
+    "summary": "Carrier Maersk has announced an upcoming adjustment to its peak season surcharge targeting less-than-container-load freight moving from Far East Asia to North Europe. The revised fee structure is scheduled to take effect at the beginning of January 2027, determined by the scheduled date of departure. This change impacts pricing for shippers utilizing this major international trade corridor during high-demand periods.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersk-revises-peak-season-surcharge-on-far-east-asia-north-europe-trade/"
+  },
+  {
+    "headline": "SOHAR and Gwadar Ports Form Strategic Maritime Alliance",
+    "continent": "Asia",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2027-01-02",
+    "summary": "SOHAR Port and Freezone has entered into a five-year memorandum of understanding with the Gwadar Port Authority to create a sister-port relationship. The agreement, finalized during the Oman-Pakistan Business Forum, aims to enhance maritime connectivity and trade links between the Gulf region and South Asia. Leaders from both nations witnessed the signing, which focuses on strengthening cooperation and operational ties between the two key international maritime hubs.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/sohar-and-gwadar-ports-establish-strategic-partnership/"
+  },
+  {
+    "headline": "WEC Lines expands fleet with new containership acquisition",
+    "continent": "Europe",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2027-01-02",
+    "summary": "Maritime carrier WEC Lines has integrated the 1,084 TEU containership WEC de Kooning into its operational fleet. Previously operating under the name Nordic Italia, the vessel has been officially renamed to align with the company's tradition of honoring celebrated artists. The newly added ship is scheduled for deployment on the shipping route connecting the North West Continent with the Canary Islands, enhancing the carrier's maritime transport capacity and service network in the region.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/wec-lines-expands-fleet-with-wec-de-kooning/"
+  },
+  {
     "headline": "Maersk Updates Storage and D&D Policies at Puerto Quetzal",
     "continent": "North America",
     "country": "Guatemala",
@@ -2810,16 +2850,6 @@
     "sourceUrl": "https://www.hellenicshippingnews.com/dassault-systemes-and-hanwha-ocean-to-develop-ai-for-shipbuilding/"
   },
   {
-    "headline": "MSC Transforms Zephyr Service for Asia-West Africa Trade",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-22",
-    "summary": "Mediterranean Shipping Company is restructuring its Asia-Mediterranean service into an expanded Asia-Europe-West Africa trade route starting in February. The updated Zephyr service will incorporate three West African port calls during its backhaul journey. Rather than utilizing the Suez Canal, the vessels will be routed via the Cape of Good Hope, diverging from the broader industry trend of carriers attempting to resume Red Sea transits. This strategic adjustment aims to capture expanding export volumes between the regions.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/mscs-zephyr-service-to-become-asia-europe-west-africa-string/"
-  },
-  {
     "headline": "Maersk adds Rhine surcharges as low water threatens barge route",
     "continent": "Europe",
     "country": "Germany",
@@ -3958,15 +3988,5 @@
     "summary": "Technology group Wärtsilä has reached an agreement to acquire engine block machining operations from Finland-based Konepaja Häkkinen. This strategic move aims to bolster internal manufacturing capabilities and secure essential expertise to manage rising production volumes and support ongoing industrial capacity expansions. The transaction is designed to ensure the reliable delivery of growing order pipelines in the coming years.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/wartsila-to-acquire-machining-operations-from-konepaja-hakkinen-to-support-the-company-growth/"
-  },
-  {
-    "headline": "Two Tankers Hit Mines in Strait of Hormuz During Transfers",
-    "continent": "Middle East",
-    "country": "Iran",
-    "category": "international_relations",
-    "date": "2026-12-17",
-    "summary": "Two oil tankers suffered explosions and fires after striking naval mines in the eastern Strait of Hormuz. The incident occurred during ship-to-ship oil transfers and was characterized by naval authorities as part of an updated phase of maritime traffic control and management within the strategic waterway. The event threatens vital maritime trade routes and international energy supply chains flowing through the region.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/"
   }
 ]
