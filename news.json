@@ -1,5 +1,35 @@
 [
   {
+    "headline": "Maersk Updates Storage and D&D Policies at Puerto Quetzal",
+    "continent": "North America",
+    "country": "Guatemala",
+    "category": "storage_distribution",
+    "date": "2027-01-02",
+    "summary": "Maersk has announced updates to its import and export storage and demurrage and detention policies for shipments through Puerto Quetzal in Guatemala. Scheduled to take effect for new contracts with an origin Price Calculation Date starting February 1, 2027, the carrier stated the revisions are a direct response to rising terminal fees, which encompass higher electricity and general storage expenses at the facility.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersk-revises-storage-and-dd-policy-at-puerto-quetzal/"
+  },
+  {
+    "headline": "Port Freeport handles heavy-lift engines for Texas plant",
+    "continent": "North America",
+    "country": "United States",
+    "category": "logistics",
+    "date": "2027-01-02",
+    "summary": "Port Freeport successfully managed a significant heavy-lift cargo arrival consisting of six natural gas-powered generation engines alongside related equipment destined for an upcoming energy facility close to Rock Island, Texas. The vessel carrying the shipment docked in November, transporting components manufactured by Everllence for the Kerrville Public Utility Board. Each individual generator weighs roughly several hundred tons, presenting notable logistics and port handling requirements for the infrastructure project.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/port-freeport-handles-heavy-lift-shipment-for-texas-power-project/"
+  },
+  {
+    "headline": "Maersk announces blank sailing for Asia-Oceania Qilin service",
+    "continent": "Global",
+    "country": "Multiple",
+    "category": "logistics",
+    "date": "2027-01-01",
+    "summary": "Maersk has scheduled a blank sailing for its Asia-Oceania Qilin network due to ongoing operational adjustments. The service disruption impacts the containership JPO Aquarius, resulting in the cancellation of both its southbound and northbound voyages originating from Ningbo in January 2027. This decision reflects carriers' continued management of capacity and scheduling within key maritime trade lanes to align with network requirements.",
+    "sourceName": "Container News",
+    "sourceUrl": "https://container-news.com/maersk-announces-blank-sailing-on-asia-oceania-qilin-service/"
+  },
+  {
     "headline": "Tropical Shipping keeps Cuba schedule stable",
     "continent": "North America",
     "country": "United States",
@@ -2060,26 +2090,6 @@
     "sourceUrl": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/"
   },
   {
-    "headline": "US Court Directs Customs to Issue Billions in Tariff Refunds",
-    "continent": "North America",
-    "country": "United States",
-    "category": "international_relations",
-    "date": "2026-12-23",
-    "summary": "The Court of International Trade ordered Customs and Border Protection to process refunds for importers affected by a class-action lawsuit concerning unlawful tariffs. This decision opens the way for approximately thirty billion dollars in funds to be returned to eligible companies, resolving a significant trade dispute regarding improper tariff collections.",
-    "sourceName": "Supply Chain Dive",
-    "sourceUrl": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/"
-  },
-  {
-    "headline": "National Truckload Index reaches $5.03 amid holiday data shifts",
-    "continent": "North America",
-    "country": "United States",
-    "category": "logistics",
-    "date": "2026-12-23",
-    "summary": "The National Truckload Index has climbed to $5.03 as freight markets process holiday week data fluctuations. Observers are closely monitoring shifting metrics regarding spot rates and truckload rejections. This milestone follows previous record highs for the index, which occurred despite recent sharp declines in diesel fuel prices. Industry participants continue to evaluate these evolving conditions across North American road freight networks as seasonal shipping patterns influence capacity and pricing dynamics.",
-    "sourceName": "FreightWaves",
-    "sourceUrl": "https://www.freightwaves.com/news/nti-hits-5-03"
-  },
-  {
     "headline": "Yantian Terminal Surpasses 17M TEU Amid Inland Logistics Growth",
     "continent": "Asia",
     "country": "China",
@@ -2818,16 +2828,6 @@
     "summary": "Carrier Maersk has implemented a progressive surcharge structure reaching up to €1,400 for forty-foot containers transported along the Rhine river. The adjustment comes as declining water levels at the Kaub gauge increasingly threaten the viability of barge operations as a dependable freight route. The carrier's tariff updates are designed to scale directly in response to the worsening river conditions, signaling significant disruption to regional inland waterway logistics networks.",
     "sourceName": "The Loadstar",
     "sourceUrl": "https://theloadstar.com/concern-grows-that-low-water-on-the-rhine-is-making-barges-unviable/"
-  },
-  {
-    "headline": "Freighter fleet expansions threaten smaller forwarder capacity",
-    "continent": "Global",
-    "country": "Multiple",
-    "category": "logistics",
-    "date": "2026-12-22",
-    "summary": "Major logistics providers and integrated carriers are aggressively securing dedicated freighter capacity through acquisitions and long-term charters, despite predictions of a softening air cargo market. Industry giants such as UPS, FedEx, and DSV are actively expanding their aircraft fleets. This trend threatens to marginalize smaller freight forwarders, who may struggle to compete for main-deck capacity as major players lock up available resources.",
-    "sourceName": "The Loadstar",
-    "sourceUrl": "https://theloadstar.com/freighter-spending-spree-could-squeeze-out-smaller-forwarders/"
   },
   {
     "headline": "Chinese EVs and Auto Parts Drive Asia-Europe Shipping Growth",
@@ -3968,15 +3968,5 @@
     "summary": "Two oil tankers suffered explosions and fires after striking naval mines in the eastern Strait of Hormuz. The incident occurred during ship-to-ship oil transfers and was characterized by naval authorities as part of an updated phase of maritime traffic control and management within the strategic waterway. The event threatens vital maritime trade routes and international energy supply chains flowing through the region.",
     "sourceName": "Hellenic Shipping News",
     "sourceUrl": "https://www.hellenicshippingnews.com/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/"
-  },
-  {
-    "headline": "LSCT begins production of new cranes for Ravano terminal",
-    "continent": "Europe",
-    "country": "Italy",
-    "category": "storage_distribution",
-    "date": "2026-12-17",
-    "summary": "La Spezia Container Terminal has advanced its Ravano quay expansion project, initiating the manufacturing phase for 22 new port handling cranes. A significant investment of approximately ninety million euros backs the initiative. The heavy equipment is currently being produced at specialized manufacturing facilities located in China by the designated contractor, ZPMC. This infrastructure upgrade aims to boost operational capacity and efficiency at the terminal upon completion.",
-    "sourceName": "Hellenic Shipping News",
-    "sourceUrl": "https://www.hellenicshippingnews.com/lsct-ravano-terminals-development-plan-enters-a-new-phase/"
   }
 ]
